@@ -1,0 +1,28 @@
+{
+  "id": "godot-3",
+  "track": "godot",
+  "language": "gdscript",
+  "title": "Count a pickup",
+  "instructions": "Extend Area2D, connect body_entered, and free the pickup after a player touches it.",
+  "position": 2,
+  "pro": false,
+  "starter": "# Extend Area2D, connect body_entered, and free the pickup after a player touches it.\n",
+  "tests": [
+    {
+      "token": "Area2D",
+      "label": "Contains Area2D"
+    },
+    {
+      "token": "body_entered",
+      "label": "Contains body_entered"
+    },
+    {
+      "token": "queue_free",
+      "label": "Contains queue_free"
+    }
+  ],
+  "hints": [
+    "Group membership identifies the player without a hardcoded node path."
+  ],
+  "solution": "extends Area2D\n\nfunc _ready():\n    body_entered.connect(_on_body_entered)\n\nfunc _on_body_entered(body):\n    if body.is_in_group(\"player\"):\n        queue_free()"
+}

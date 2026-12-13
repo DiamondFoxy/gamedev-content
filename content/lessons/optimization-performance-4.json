@@ -1,0 +1,34 @@
+{
+  "id": "optimization-performance-4",
+  "path_id": "optimization-performance",
+  "title": "Document a regression",
+  "position": 3,
+  "duration": 21,
+  "pro": true,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Save the scene and compare before and after percentile timings.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for document a regression twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Document a regression”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

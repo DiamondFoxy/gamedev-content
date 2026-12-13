@@ -1,0 +1,28 @@
+{
+  "id": "unity-1",
+  "track": "unity",
+  "language": "csharp",
+  "title": "Move a 2D character",
+  "instructions": "Declare a Rigidbody2D, read a horizontal axis, and use it to set the velocity without replacing the vertical component.",
+  "position": 0,
+  "pro": false,
+  "starter": "// Declare a Rigidbody2D, read a horizontal axis, and use it to set the velocity without replacing the vertical component.\n",
+  "tests": [
+    {
+      "token": "Rigidbody2D",
+      "label": "Contains Rigidbody2D"
+    },
+    {
+      "token": "FixedUpdate",
+      "label": "Contains FixedUpdate"
+    },
+    {
+      "token": "GetAxisRaw",
+      "label": "Contains GetAxisRaw"
+    }
+  ],
+  "hints": [
+    "Preserve the existing Y velocity in the new Vector2."
+  ],
+  "solution": "using UnityEngine;\npublic class Movement : MonoBehaviour {\n Rigidbody2D body;\n void Awake() { body = GetComponent<Rigidbody2D>(); }\n void FixedUpdate() { body.velocity = new Vector2(Input.GetAxisRaw(\"Horizontal\") * 4f, body.velocity.y); }\n}"
+}

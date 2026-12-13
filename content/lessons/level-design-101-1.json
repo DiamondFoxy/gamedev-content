@@ -1,0 +1,34 @@
+{
+  "id": "level-design-101-1",
+  "path_id": "level-design-101",
+  "title": "Graybox a route",
+  "position": 0,
+  "duration": 12,
+  "pro": false,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Use rectangles to build a start, a challenge, and an exit.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for graybox a route twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Graybox a route”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

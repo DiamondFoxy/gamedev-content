@@ -1,0 +1,36 @@
+{
+  "id": "game-audio-basics",
+  "title": "Game Audio Basics",
+  "category": "Audio",
+  "description": "Record, mix, and vary basic game sounds.",
+  "pro": false,
+  "position": 8,
+  "difficulty": "Beginner",
+  "cover": "",
+  "lessons": [
+    {
+      "id": "game-audio-basics-1",
+      "path_id": "game-audio-basics",
+      "title": "Record a sound",
+      "position": 0,
+      "duration": 12,
+      "pro": false
+    },
+    {
+      "id": "game-audio-basics-2",
+      "path_id": "game-audio-basics",
+      "title": "Balance the mix",
+      "position": 1,
+      "duration": 15,
+      "pro": false
+    },
+    {
+      "id": "game-audio-basics-3",
+      "path_id": "game-audio-basics",
+      "title": "Add variation",
+      "position": 2,
+      "duration": 18,
+      "pro": false
+    }
+  ]
+}

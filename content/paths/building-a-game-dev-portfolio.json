@@ -1,0 +1,44 @@
+{
+  "id": "building-a-game-dev-portfolio",
+  "title": "Building a Game Dev Portfolio",
+  "category": "Publishing",
+  "description": "Show evidence of your work and explain your decisions.",
+  "pro": true,
+  "position": 18,
+  "difficulty": "Intermediate",
+  "cover": "",
+  "lessons": [
+    {
+      "id": "building-a-game-dev-portfolio-1",
+      "path_id": "building-a-game-dev-portfolio",
+      "title": "Select projects",
+      "position": 0,
+      "duration": 12,
+      "pro": true
+    },
+    {
+      "id": "building-a-game-dev-portfolio-2",
+      "path_id": "building-a-game-dev-portfolio",
+      "title": "Capture evidence",
+      "position": 1,
+      "duration": 15,
+      "pro": true
+    },
+    {
+      "id": "building-a-game-dev-portfolio-3",
+      "path_id": "building-a-game-dev-portfolio",
+      "title": "Write a case study",
+      "position": 2,
+      "duration": 18,
+      "pro": true
+    },
+    {
+      "id": "building-a-game-dev-portfolio-4",
+      "path_id": "building-a-game-dev-portfolio",
+      "title": "Publish a portfolio",
+      "position": 3,
+      "duration": 21,
+      "pro": true
+    }
+  ]
+}

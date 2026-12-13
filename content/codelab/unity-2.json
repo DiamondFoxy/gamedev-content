@@ -1,0 +1,28 @@
+{
+  "id": "unity-2",
+  "track": "unity",
+  "language": "csharp",
+  "title": "Collect a coin",
+  "instructions": "Use a 2D trigger and destroy the coin when the Player tag enters.",
+  "position": 1,
+  "pro": false,
+  "starter": "// Use a 2D trigger and destroy the coin when the Player tag enters.\n",
+  "tests": [
+    {
+      "token": "OnTriggerEnter2D",
+      "label": "Contains OnTriggerEnter2D"
+    },
+    {
+      "token": "CompareTag",
+      "label": "Contains CompareTag"
+    },
+    {
+      "token": "Destroy",
+      "label": "Contains Destroy"
+    }
+  ],
+  "hints": [
+    "Put the trigger collider on the coin and match the Player tag."
+  ],
+  "solution": "using UnityEngine;\npublic class Coin : MonoBehaviour {\n void OnTriggerEnter2D(Collider2D other) { if (other.CompareTag(\"Player\")) Destroy(gameObject); }\n}"
+}

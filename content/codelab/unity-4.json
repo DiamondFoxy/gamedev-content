@@ -1,0 +1,28 @@
+{
+  "id": "unity-4",
+  "track": "unity",
+  "language": "csharp",
+  "title": "Follow the player",
+  "instructions": "Move a camera toward a target in LateUpdate using a smooth interpolation.",
+  "position": 3,
+  "pro": true,
+  "starter": "// Move a camera toward a target in LateUpdate using a smooth interpolation.\n",
+  "tests": [
+    {
+      "token": "LateUpdate",
+      "label": "Contains LateUpdate"
+    },
+    {
+      "token": "Vector3.Lerp",
+      "label": "Contains Vector3.Lerp"
+    },
+    {
+      "token": "Time.deltaTime",
+      "label": "Contains Time.deltaTime"
+    }
+  ],
+  "hints": [
+    "Use a negative Z offset for a typical 2D camera."
+  ],
+  "solution": "using UnityEngine;\npublic class Follow : MonoBehaviour {\n [SerializeField] Transform target;\n void LateUpdate() { var offset = new Vector3(0,0,-10); transform.position = Vector3.Lerp(transform.position,target.position+offset,Time.deltaTime*8); }\n}"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "unreal-4",
+  "track": "unreal",
+  "language": "blueprint",
+  "title": "Change material on hit",
+  "instructions": "Write an event graph that changes the mesh material after a blocking hit.",
+  "position": 3,
+  "pro": true,
+  "starter": "// Write an event graph that changes the mesh material after a blocking hit.\n",
+  "tests": [
+    {
+      "token": "Event Hit",
+      "label": "Contains Event Hit"
+    },
+    {
+      "token": "Set Material",
+      "label": "Contains Set Material"
+    }
+  ],
+  "hints": [
+    "Name which mesh component receives the material."
+  ],
+  "solution": "Event Hit -> Set Material(Element Index 0, ImpactMaterial)"
+}

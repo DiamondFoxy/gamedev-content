@@ -1,0 +1,34 @@
+{
+  "id": "2d-game-art-animation-3",
+  "path_id": "2d-game-art-animation",
+  "title": "Pack sprites",
+  "position": 2,
+  "duration": 18,
+  "pro": true,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Use a Texture atlas with padding to prevent neighboring sprites bleeding.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for pack sprites twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Pack sprites”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

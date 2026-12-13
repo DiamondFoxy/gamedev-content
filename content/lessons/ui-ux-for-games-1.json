@@ -1,0 +1,34 @@
+{
+  "id": "ui-ux-for-games-1",
+  "path_id": "ui-ux-for-games",
+  "title": "Map a player task",
+  "position": 0,
+  "duration": 12,
+  "pro": true,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Sketch the shortest path from pause to changing volume.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for map a player task twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Map a player task”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

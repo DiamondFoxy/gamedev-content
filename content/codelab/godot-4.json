@@ -1,0 +1,28 @@
+{
+  "id": "godot-4",
+  "track": "godot",
+  "language": "gdscript",
+  "title": "Update a label",
+  "instructions": "Store a score, increase it, and display it in a child Label.",
+  "position": 3,
+  "pro": true,
+  "starter": "# Store a score, increase it, and display it in a child Label.\n",
+  "tests": [
+    {
+      "token": "score",
+      "label": "Contains score"
+    },
+    {
+      "token": "$Label.text",
+      "label": "Contains $Label.text"
+    },
+    {
+      "token": "str",
+      "label": "Contains str"
+    }
+  ],
+  "hints": [
+    "Label.text uses a string."
+  ],
+  "solution": "extends Node\n\nvar score: int = 0\n\nfunc add_point():\n    score += 1\n    $Label.text = str(score)"
+}

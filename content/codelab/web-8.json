@@ -1,0 +1,24 @@
+{
+  "id": "web-8",
+  "track": "web",
+  "language": "javascript",
+  "title": "Make the ground distinctive",
+  "instructions": "Set the ground color and a slightly lower gravity.",
+  "position": 7,
+  "pro": false,
+  "starter": "// Set the ground color and a slightly lower gravity.\n",
+  "tests": [
+    {
+      "token": "game.world.ground",
+      "label": "Contains game.world.ground"
+    },
+    {
+      "token": "game.world.gravity",
+      "label": "Contains game.world.gravity"
+    }
+  ],
+  "hints": [
+    "Change only the ground property when comparing colors."
+  ],
+  "solution": "game.world.ground = \"#936AE8\";\ngame.world.gravity = 450;"
+}

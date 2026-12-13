@@ -1,0 +1,28 @@
+{
+  "id": "unity-8",
+  "track": "unity",
+  "language": "csharp",
+  "title": "Change scenes",
+  "instructions": "Use the SceneManager to load a named level when a UI button calls a public method.",
+  "position": 7,
+  "pro": true,
+  "starter": "// Use the SceneManager to load a named level when a UI button calls a public method.\n",
+  "tests": [
+    {
+      "token": "SceneManager",
+      "label": "Contains SceneManager"
+    },
+    {
+      "token": "LoadScene",
+      "label": "Contains LoadScene"
+    },
+    {
+      "token": "public void",
+      "label": "Contains public void"
+    }
+  ],
+  "hints": [
+    "Register the scene in build settings before testing."
+  ],
+  "solution": "using UnityEngine;\nusing UnityEngine.SceneManagement;\npublic class LevelMenu : MonoBehaviour {\n public void NextLevel(){ SceneManager.LoadScene(\"Level2\"); }\n}"
+}

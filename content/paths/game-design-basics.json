@@ -1,0 +1,36 @@
+{
+  "id": "game-design-basics",
+  "title": "Game Design Basics",
+  "category": "Game Design",
+  "description": "Practice core mechanics, player feedback, and rapid paper prototyping.",
+  "pro": false,
+  "position": 2,
+  "difficulty": "Beginner",
+  "cover": "",
+  "lessons": [
+    {
+      "id": "game-design-basics-1",
+      "path_id": "game-design-basics",
+      "title": "Core loops",
+      "position": 0,
+      "duration": 12,
+      "pro": false
+    },
+    {
+      "id": "game-design-basics-2",
+      "path_id": "game-design-basics",
+      "title": "Rules and feedback",
+      "position": 1,
+      "duration": 15,
+      "pro": false
+    },
+    {
+      "id": "game-design-basics-3",
+      "path_id": "game-design-basics",
+      "title": "Playtest a prototype",
+      "position": 2,
+      "duration": 18,
+      "pro": false
+    }
+  ]
+}

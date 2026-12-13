@@ -1,0 +1,24 @@
+{
+  "id": "web-4",
+  "track": "web",
+  "language": "javascript",
+  "title": "Set scene gravity",
+  "instructions": "Increase world gravity to 900 and describe how the jump changes.",
+  "position": 3,
+  "pro": false,
+  "starter": "// Increase world gravity to 900 and describe how the jump changes.\n",
+  "tests": [
+    {
+      "token": "game.world.gravity",
+      "label": "Contains game.world.gravity"
+    },
+    {
+      "token": "900",
+      "label": "Contains 900"
+    }
+  ],
+  "hints": [
+    "Gravity pulls the player back down after jumping."
+  ],
+  "solution": "game.world.gravity = 900;"
+}

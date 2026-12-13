@@ -1,0 +1,24 @@
+{
+  "id": "web-6",
+  "track": "web",
+  "language": "javascript",
+  "title": "Scale up the character",
+  "instructions": "Set player size to 40 so the collider and visual grow together.",
+  "position": 5,
+  "pro": false,
+  "starter": "// Set player size to 40 so the collider and visual grow together.\n",
+  "tests": [
+    {
+      "token": "game.player.size",
+      "label": "Contains game.player.size"
+    },
+    {
+      "token": "40",
+      "label": "Contains 40"
+    }
+  ],
+  "hints": [
+    "Choose an integer size in pixels."
+  ],
+  "solution": "game.player.size = 40;"
+}

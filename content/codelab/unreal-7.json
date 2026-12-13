@@ -1,0 +1,28 @@
+{
+  "id": "unreal-7",
+  "track": "unreal",
+  "language": "cpp",
+  "title": "Read an actor location",
+  "instructions": "Write a snippet that reads position, adds a horizontal offset, and assigns it back.",
+  "position": 6,
+  "pro": true,
+  "starter": "// Write a snippet that reads position, adds a horizontal offset, and assigns it back.\n",
+  "tests": [
+    {
+      "token": "GetActorLocation",
+      "label": "Contains GetActorLocation"
+    },
+    {
+      "token": "FVector",
+      "label": "Contains FVector"
+    },
+    {
+      "token": "SetActorLocation",
+      "label": "Contains SetActorLocation"
+    }
+  ],
+  "hints": [
+    "Positions in Unreal are represented by FVector."
+  ],
+  "solution": "void ATrainingActor::Nudge() {\n const FVector Target = GetActorLocation() + FVector(50,0,0);\n SetActorLocation(Target);\n}"
+}

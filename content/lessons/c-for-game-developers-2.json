@@ -1,0 +1,34 @@
+{
+  "id": "c-for-game-developers-2",
+  "path_id": "c-for-game-developers",
+  "title": "Conditions and loops",
+  "position": 1,
+  "duration": 15,
+  "pro": false,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Use a loop to inspect three inventory slots without repeating code.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for conditions and loops twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Conditions and loops”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

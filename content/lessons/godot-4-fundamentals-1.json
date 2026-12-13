@@ -1,0 +1,34 @@
+{
+  "id": "godot-4-fundamentals-1",
+  "path_id": "godot-4-fundamentals",
+  "title": "Build a node tree",
+  "position": 0,
+  "duration": 12,
+  "pro": false,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Create a Node2D root with a Sprite2D child and save the Scene.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for build a node tree twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Build a node tree”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

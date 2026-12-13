@@ -1,0 +1,34 @@
+{
+  "id": "shaders-vfx-1",
+  "path_id": "shaders-vfx",
+  "title": "Read texture coordinates",
+  "position": 0,
+  "duration": 12,
+  "pro": true,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Visualize UV coordinates with red and green channels.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for read texture coordinates twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Read texture coordinates”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

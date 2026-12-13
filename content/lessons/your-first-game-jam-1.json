@@ -1,0 +1,34 @@
+{
+  "id": "your-first-game-jam-1",
+  "path_id": "your-first-game-jam",
+  "title": "Scope a weekend game",
+  "position": 0,
+  "duration": 12,
+  "pro": false,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Choose one mechanic and list three features you can cut.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for scope a weekend game twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Scope a weekend game”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

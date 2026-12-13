@@ -1,0 +1,24 @@
+{
+  "id": "web-5",
+  "track": "web",
+  "language": "javascript",
+  "title": "Change the scene background",
+  "instructions": "Set a new background color and keep the player visible against it.",
+  "position": 4,
+  "pro": false,
+  "starter": "// Set a new background color and keep the player visible against it.\n",
+  "tests": [
+    {
+      "token": "game.world.background",
+      "label": "Contains game.world.background"
+    },
+    {
+      "token": "#203047",
+      "label": "Contains #203047"
+    }
+  ],
+  "hints": [
+    "Use enough contrast to keep the player easy to see."
+  ],
+  "solution": "game.world.background = \"#203047\";"
+}

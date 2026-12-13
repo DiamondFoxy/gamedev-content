@@ -1,0 +1,28 @@
+{
+  "id": "unity-3",
+  "track": "unity",
+  "language": "csharp",
+  "title": "Jump on command",
+  "instructions": "Read the jump button and apply an impulse to a Rigidbody2D. Test while grounded and while already airborne.",
+  "position": 2,
+  "pro": false,
+  "starter": "// Read the jump button and apply an impulse to a Rigidbody2D. Test while grounded and while already airborne.\n",
+  "tests": [
+    {
+      "token": "GetButtonDown",
+      "label": "Contains GetButtonDown"
+    },
+    {
+      "token": "AddForce",
+      "label": "Contains AddForce"
+    },
+    {
+      "token": "ForceMode2D.Impulse",
+      "label": "Contains ForceMode2D.Impulse"
+    }
+  ],
+  "hints": [
+    "The button down event represents one press."
+  ],
+  "solution": "using UnityEngine;\npublic class Jump : MonoBehaviour {\n [SerializeField] Rigidbody2D body;\n [SerializeField] bool grounded;\n void Update() { if (grounded && Input.GetButtonDown(\"Jump\")) body.AddForce(Vector2.up * 6f, ForceMode2D.Impulse); }\n}"
+}

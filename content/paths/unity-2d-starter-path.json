@@ -1,0 +1,36 @@
+{
+  "id": "unity-2d-starter-path",
+  "title": "Unity 2D Starter Path",
+  "category": "Unity",
+  "description": "Create a 2D platformer with sprites, physics, and reusable pickups.",
+  "pro": false,
+  "position": 0,
+  "difficulty": "Beginner",
+  "cover": "",
+  "lessons": [
+    {
+      "id": "unity-2d-starter-path-1",
+      "path_id": "unity-2d-starter-path",
+      "title": "Setting Up Your First 2D Scene",
+      "position": 0,
+      "duration": 12,
+      "pro": false
+    },
+    {
+      "id": "unity-2d-starter-path-2",
+      "path_id": "unity-2d-starter-path",
+      "title": "Player Movement & Physics",
+      "position": 1,
+      "duration": 15,
+      "pro": false
+    },
+    {
+      "id": "unity-2d-starter-path-3",
+      "path_id": "unity-2d-starter-path",
+      "title": "Collectible Coins & Prefabs",
+      "position": 2,
+      "duration": 18,
+      "pro": false
+    }
+  ]
+}

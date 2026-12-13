@@ -1,0 +1,28 @@
+{
+  "id": "godot-2",
+  "track": "godot",
+  "language": "gdscript",
+  "title": "Connect a signal",
+  "instructions": "Connect a button's pressed signal when the scene is ready and respond to it.",
+  "position": 1,
+  "pro": false,
+  "starter": "# Connect a button's pressed signal when the scene is ready and respond to it.\n",
+  "tests": [
+    {
+      "token": "_ready",
+      "label": "Contains _ready"
+    },
+    {
+      "token": "pressed.connect",
+      "label": "Contains pressed.connect"
+    },
+    {
+      "token": "print",
+      "label": "Contains print"
+    }
+  ],
+  "hints": [
+    "Connect to the callback by name without parentheses."
+  ],
+  "solution": "extends Control\n\nfunc _ready():\n    $Button.pressed.connect(_on_pressed)\n\nfunc _on_pressed():\n    print(\"Pressed\")"
+}

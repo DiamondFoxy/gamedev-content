@@ -1,0 +1,44 @@
+{
+  "id": "unreal-engine-5-blueprints",
+  "title": "Unreal Engine 5 Blueprints",
+  "category": "Unreal",
+  "description": "Create a small 3D adventure with visual scripting.",
+  "pro": true,
+  "position": 1,
+  "difficulty": "Intermediate",
+  "cover": "",
+  "lessons": [
+    {
+      "id": "unreal-engine-5-blueprints-1",
+      "path_id": "unreal-engine-5-blueprints",
+      "title": "Intro to UE5 & Blueprints",
+      "position": 0,
+      "duration": 12,
+      "pro": true
+    },
+    {
+      "id": "unreal-engine-5-blueprints-2",
+      "path_id": "unreal-engine-5-blueprints",
+      "title": "Third-Person Character Blueprint",
+      "position": 1,
+      "duration": 15,
+      "pro": true
+    },
+    {
+      "id": "unreal-engine-5-blueprints-3",
+      "path_id": "unreal-engine-5-blueprints",
+      "title": "Interactive Doors & Raycast Traces",
+      "position": 2,
+      "duration": 18,
+      "pro": true
+    },
+    {
+      "id": "unreal-engine-5-blueprints-4",
+      "path_id": "unreal-engine-5-blueprints",
+      "title": "Debug Blueprint Flow",
+      "position": 3,
+      "duration": 21,
+      "pro": true
+    }
+  ]
+}

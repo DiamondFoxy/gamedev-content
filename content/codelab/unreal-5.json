@@ -1,0 +1,28 @@
+{
+  "id": "unreal-5",
+  "track": "unreal",
+  "language": "cpp",
+  "title": "Log from an actor",
+  "instructions": "Write an Unreal C++ BeginPlay implementation that calls its parent and logs a message.",
+  "position": 4,
+  "pro": true,
+  "starter": "// Write an Unreal C++ BeginPlay implementation that calls its parent and logs a message.\n",
+  "tests": [
+    {
+      "token": "BeginPlay",
+      "label": "Contains BeginPlay"
+    },
+    {
+      "token": "Super::BeginPlay",
+      "label": "Contains Super::BeginPlay"
+    },
+    {
+      "token": "UE_LOG",
+      "label": "Contains UE_LOG"
+    }
+  ],
+  "hints": [
+    "Call the base implementation before adding behavior."
+  ],
+  "solution": "void ATrainingActor::BeginPlay() {\n Super::BeginPlay();\n UE_LOG(LogTemp, Display, TEXT(\"Actor ready\"));\n}"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "unreal-2",
+  "track": "unreal",
+  "language": "blueprint",
+  "title": "Respond to overlap",
+  "instructions": "Describe the graph that checks the entering actor before opening a door.",
+  "position": 1,
+  "pro": false,
+  "starter": "// Describe the graph that checks the entering actor before opening a door.\n",
+  "tests": [
+    {
+      "token": "BeginOverlap",
+      "label": "Contains BeginOverlap"
+    },
+    {
+      "token": "Cast To",
+      "label": "Contains Cast To"
+    },
+    {
+      "token": "Set Relative Rotation",
+      "label": "Contains Set Relative Rotation"
+    }
+  ],
+  "hints": [
+    "Connect the cast’s success output to the door movement."
+  ],
+  "solution": "BeginOverlap -> Cast To PlayerCharacter -> Set Relative Rotation(0,90,0)"
+}

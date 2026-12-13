@@ -1,0 +1,28 @@
+{
+  "id": "unity-6",
+  "track": "unity",
+  "language": "csharp",
+  "title": "Wait before spawning",
+  "instructions": "Use an IEnumerator coroutine and WaitForSeconds before instantiating a prefab.",
+  "position": 5,
+  "pro": true,
+  "starter": "// Use an IEnumerator coroutine and WaitForSeconds before instantiating a prefab.\n",
+  "tests": [
+    {
+      "token": "IEnumerator",
+      "label": "Contains IEnumerator"
+    },
+    {
+      "token": "WaitForSeconds",
+      "label": "Contains WaitForSeconds"
+    },
+    {
+      "token": "StartCoroutine",
+      "label": "Contains StartCoroutine"
+    }
+  ],
+  "hints": [
+    "A coroutine pauses at a yield statement."
+  ],
+  "solution": "using UnityEngine;\nusing System.Collections;\npublic class Spawner : MonoBehaviour {\n [SerializeField] GameObject prefab;\n void Start(){ StartCoroutine(Spawn()); }\n IEnumerator Spawn(){ yield return new WaitForSeconds(2); Instantiate(prefab,transform.position,Quaternion.identity); }\n}"
+}

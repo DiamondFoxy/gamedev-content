@@ -1,0 +1,44 @@
+{
+  "id": "unity-3d-third-person-game",
+  "title": "Unity 3D Third-Person Game",
+  "category": "Unity",
+  "description": "Build a character controller, orbit camera, and checkpoint.",
+  "pro": true,
+  "position": 11,
+  "difficulty": "Intermediate",
+  "cover": "",
+  "lessons": [
+    {
+      "id": "unity-3d-third-person-game-1",
+      "path_id": "unity-3d-third-person-game",
+      "title": "Set up a controller",
+      "position": 0,
+      "duration": 12,
+      "pro": true
+    },
+    {
+      "id": "unity-3d-third-person-game-2",
+      "path_id": "unity-3d-third-person-game",
+      "title": "Orbit a camera",
+      "position": 1,
+      "duration": 15,
+      "pro": true
+    },
+    {
+      "id": "unity-3d-third-person-game-3",
+      "path_id": "unity-3d-third-person-game",
+      "title": "Build a jump",
+      "position": 2,
+      "duration": 18,
+      "pro": true
+    },
+    {
+      "id": "unity-3d-third-person-game-4",
+      "path_id": "unity-3d-third-person-game",
+      "title": "Finish a checkpoint",
+      "position": 3,
+      "duration": 21,
+      "pro": true
+    }
+  ]
+}

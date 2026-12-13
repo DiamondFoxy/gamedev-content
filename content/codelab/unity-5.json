@@ -1,0 +1,28 @@
+{
+  "id": "unity-5",
+  "track": "unity",
+  "language": "csharp",
+  "title": "Start a projectile",
+  "instructions": "Instantiate a projectile prefab and give its rigidbody a direction.",
+  "position": 4,
+  "pro": true,
+  "starter": "// Instantiate a projectile prefab and give its rigidbody a direction.\n",
+  "tests": [
+    {
+      "token": "Instantiate",
+      "label": "Contains Instantiate"
+    },
+    {
+      "token": "Rigidbody2D",
+      "label": "Contains Rigidbody2D"
+    },
+    {
+      "token": "Vector2.right",
+      "label": "Contains Vector2.right"
+    }
+  ],
+  "hints": [
+    "Instantiate can return the same component type as its input."
+  ],
+  "solution": "using UnityEngine;\npublic class Shooter : MonoBehaviour {\n [SerializeField] Rigidbody2D prefab;\n public void Shoot() { var instance=Instantiate(prefab,transform.position,Quaternion.identity); instance.velocity=Vector2.right*8f; }\n}"
+}

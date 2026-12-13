@@ -1,0 +1,44 @@
+{
+  "id": "enemy-ai-behavior-trees",
+  "title": "Enemy AI & Behavior Trees",
+  "category": "Unreal",
+  "description": "Build a patrol and chase behavior with a reusable decision tree.",
+  "pro": true,
+  "position": 13,
+  "difficulty": "Intermediate",
+  "cover": "",
+  "lessons": [
+    {
+      "id": "enemy-ai-behavior-trees-1",
+      "path_id": "enemy-ai-behavior-trees",
+      "title": "Design states",
+      "position": 0,
+      "duration": 12,
+      "pro": true
+    },
+    {
+      "id": "enemy-ai-behavior-trees-2",
+      "path_id": "enemy-ai-behavior-trees",
+      "title": "Store blackboard clues",
+      "position": 1,
+      "duration": 15,
+      "pro": true
+    },
+    {
+      "id": "enemy-ai-behavior-trees-3",
+      "path_id": "enemy-ai-behavior-trees",
+      "title": "Build a selector",
+      "position": 2,
+      "duration": 18,
+      "pro": true
+    },
+    {
+      "id": "enemy-ai-behavior-trees-4",
+      "path_id": "enemy-ai-behavior-trees",
+      "title": "Tune perception",
+      "position": 3,
+      "duration": 21,
+      "pro": true
+    }
+  ]
+}

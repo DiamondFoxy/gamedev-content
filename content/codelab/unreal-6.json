@@ -1,0 +1,28 @@
+{
+  "id": "unreal-6",
+  "track": "unreal",
+  "language": "cpp",
+  "title": "Clamp an input value",
+  "instructions": "Write a C++ function that limits an input axis to minus one through one.",
+  "position": 5,
+  "pro": true,
+  "starter": "// Write a C++ function that limits an input axis to minus one through one.\n",
+  "tests": [
+    {
+      "token": "FMath::Clamp",
+      "label": "Contains FMath::Clamp"
+    },
+    {
+      "token": "-1.0f",
+      "label": "Contains -1.0f"
+    },
+    {
+      "token": "1.0f",
+      "label": "Contains 1.0f"
+    }
+  ],
+  "hints": [
+    "Use all float literals so the template types match."
+  ],
+  "solution": "float ClampInput(float Axis) {\n return FMath::Clamp(Axis, -1.0f, 1.0f);\n}"
+}

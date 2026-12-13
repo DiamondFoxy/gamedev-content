@@ -1,0 +1,34 @@
+{
+  "id": "unreal-engine-5-blueprints-2",
+  "path_id": "unreal-engine-5-blueprints",
+  "title": "Third-Person Character Blueprint",
+  "position": 1,
+  "duration": 15,
+  "pro": true,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Map movement input and feed the forward and right vectors into Add Movement Input.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for third-person character blueprint twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Third-Person Character Blueprint”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

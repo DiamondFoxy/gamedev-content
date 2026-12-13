@@ -1,0 +1,28 @@
+{
+  "id": "godot-7",
+  "track": "godot",
+  "language": "gdscript",
+  "title": "Clamp the camera",
+  "instructions": "Use clampf to prevent a camera from moving past two horizontal bounds.",
+  "position": 6,
+  "pro": true,
+  "starter": "# Use clampf to prevent a camera from moving past two horizontal bounds.\n",
+  "tests": [
+    {
+      "token": "Camera2D",
+      "label": "Contains Camera2D"
+    },
+    {
+      "token": "clampf",
+      "label": "Contains clampf"
+    },
+    {
+      "token": "position.x",
+      "label": "Contains position.x"
+    }
+  ],
+  "hints": [
+    "Clamp the value before assigning it to position."
+  ],
+  "solution": "extends Camera2D\n\nfunc follow_x(target_x: float):\n    position.x = clampf(target_x, 0.0, 800.0)"
+}

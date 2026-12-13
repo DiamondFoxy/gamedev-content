@@ -1,0 +1,28 @@
+{
+  "id": "godot-1",
+  "track": "godot",
+  "language": "gdscript",
+  "title": "Move with input",
+  "instructions": "Extend CharacterBody2D, read the input axes, and move the body in a physics step.",
+  "position": 0,
+  "pro": false,
+  "starter": "# Extend CharacterBody2D, read the input axes, and move the body in a physics step.\n",
+  "tests": [
+    {
+      "token": "CharacterBody2D",
+      "label": "Contains CharacterBody2D"
+    },
+    {
+      "token": "Input.get_vector",
+      "label": "Contains Input.get_vector"
+    },
+    {
+      "token": "move_and_slide",
+      "label": "Contains move_and_slide"
+    }
+  ],
+  "hints": [
+    "The body already has a velocity property."
+  ],
+  "solution": "extends CharacterBody2D\n\nfunc _physics_process(_delta):\n    velocity = Input.get_vector(\"left\", \"right\", \"up\", \"down\") * 160.0\n    move_and_slide()"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "optimization-performance-2",
+  "path_id": "optimization-performance",
+  "title": "Find the bottleneck",
+  "position": 1,
+  "duration": 15,
+  "pro": true,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Compare CPU and GPU timings before choosing a fix.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for find the bottleneck twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Find the bottleneck”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

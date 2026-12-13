@@ -1,0 +1,34 @@
+{
+  "id": "2d-game-art-animation-1",
+  "path_id": "2d-game-art-animation",
+  "title": "Silhouette studies",
+  "position": 0,
+  "duration": 12,
+  "pro": true,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Draw three poses at game scale and compare readability.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for silhouette studies twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Silhouette studies”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

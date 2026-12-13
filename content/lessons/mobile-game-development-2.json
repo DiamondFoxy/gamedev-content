@@ -1,0 +1,34 @@
+{
+  "id": "mobile-game-development-2",
+  "path_id": "mobile-game-development",
+  "title": "Respect safe areas",
+  "position": 1,
+  "duration": 15,
+  "pro": true,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Keep actionable controls away from cutouts and gesture bars.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for respect safe areas twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Respect safe areas”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

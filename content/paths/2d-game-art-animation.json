@@ -1,0 +1,44 @@
+{
+  "id": "2d-game-art-animation",
+  "title": "2D Game Art & Animation",
+  "category": "Art",
+  "description": "Draw readable characters, plan poses, and test animations.",
+  "pro": true,
+  "position": 4,
+  "difficulty": "Intermediate",
+  "cover": "",
+  "lessons": [
+    {
+      "id": "2d-game-art-animation-1",
+      "path_id": "2d-game-art-animation",
+      "title": "Silhouette studies",
+      "position": 0,
+      "duration": 12,
+      "pro": true
+    },
+    {
+      "id": "2d-game-art-animation-2",
+      "path_id": "2d-game-art-animation",
+      "title": "Plan keyframes",
+      "position": 1,
+      "duration": 15,
+      "pro": true
+    },
+    {
+      "id": "2d-game-art-animation-3",
+      "path_id": "2d-game-art-animation",
+      "title": "Pack sprites",
+      "position": 2,
+      "duration": 18,
+      "pro": true
+    },
+    {
+      "id": "2d-game-art-animation-4",
+      "path_id": "2d-game-art-animation",
+      "title": "Review in-engine",
+      "position": 3,
+      "duration": 21,
+      "pro": true
+    }
+  ]
+}

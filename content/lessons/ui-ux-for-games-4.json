@@ -1,0 +1,34 @@
+{
+  "id": "ui-ux-for-games-4",
+  "path_id": "ui-ux-for-games",
+  "title": "Test accessibility",
+  "position": 3,
+  "duration": 21,
+  "pro": true,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Check focus order, contrast, and whether information survives without color.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for test accessibility twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Test accessibility”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

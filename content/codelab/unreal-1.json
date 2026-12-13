@@ -1,0 +1,24 @@
+{
+  "id": "unreal-1",
+  "track": "unreal",
+  "language": "blueprint",
+  "title": "Print on BeginPlay",
+  "instructions": "Write the event graph as a node plan. Connect BeginPlay to Print String and set a readable message.",
+  "position": 0,
+  "pro": false,
+  "starter": "// Write the event graph as a node plan. Connect BeginPlay to Print String and set a readable message.\n",
+  "tests": [
+    {
+      "token": "BeginPlay",
+      "label": "Contains BeginPlay"
+    },
+    {
+      "token": "Print String",
+      "label": "Contains Print String"
+    }
+  ],
+  "hints": [
+    "Print String is useful while testing an event."
+  ],
+  "solution": "BeginPlay -> Print String(\"Level ready\")"
+}

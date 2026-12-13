@@ -1,0 +1,34 @@
+{
+  "id": "ui-ux-for-games-2",
+  "path_id": "ui-ux-for-games",
+  "title": "Establish hierarchy",
+  "position": 1,
+  "duration": 15,
+  "pro": true,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Give the next action a readable label and consistent visual prominence.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for establish hierarchy twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Establish hierarchy”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

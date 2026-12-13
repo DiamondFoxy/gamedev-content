@@ -1,0 +1,34 @@
+{
+  "id": "building-a-game-dev-portfolio-4",
+  "path_id": "building-a-game-dev-portfolio",
+  "title": "Publish a portfolio",
+  "position": 3,
+  "duration": 21,
+  "pro": true,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Test every build link and ask someone to locate your strongest project.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for publish a portfolio twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Publish a portfolio”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

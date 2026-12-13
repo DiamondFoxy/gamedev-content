@@ -1,0 +1,28 @@
+{
+  "id": "godot-6",
+  "track": "godot",
+  "language": "gdscript",
+  "title": "Instantiate a scene",
+  "instructions": "Export a PackedScene, instantiate it, and add the result as a child.",
+  "position": 5,
+  "pro": true,
+  "starter": "# Export a PackedScene, instantiate it, and add the result as a child.\n",
+  "tests": [
+    {
+      "token": "PackedScene",
+      "label": "Contains PackedScene"
+    },
+    {
+      "token": "instantiate",
+      "label": "Contains instantiate"
+    },
+    {
+      "token": "add_child",
+      "label": "Contains add_child"
+    }
+  ],
+  "hints": [
+    "Instantiate returns a node tree that still needs a parent."
+  ],
+  "solution": "extends Node2D\n\n@export var prefab: PackedScene\n\nfunc spawn():\n    var actor = prefab.instantiate()\n    add_child(actor)"
+}

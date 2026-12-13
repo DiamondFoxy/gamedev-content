@@ -1,0 +1,44 @@
+{
+  "id": "ui-ux-for-games",
+  "title": "UI/UX for Games",
+  "category": "Game Design",
+  "description": "Design and test an accessible game menu.",
+  "pro": true,
+  "position": 16,
+  "difficulty": "Intermediate",
+  "cover": "",
+  "lessons": [
+    {
+      "id": "ui-ux-for-games-1",
+      "path_id": "ui-ux-for-games",
+      "title": "Map a player task",
+      "position": 0,
+      "duration": 12,
+      "pro": true
+    },
+    {
+      "id": "ui-ux-for-games-2",
+      "path_id": "ui-ux-for-games",
+      "title": "Establish hierarchy",
+      "position": 1,
+      "duration": 15,
+      "pro": true
+    },
+    {
+      "id": "ui-ux-for-games-3",
+      "path_id": "ui-ux-for-games",
+      "title": "Support input methods",
+      "position": 2,
+      "duration": 18,
+      "pro": true
+    },
+    {
+      "id": "ui-ux-for-games-4",
+      "path_id": "ui-ux-for-games",
+      "title": "Test accessibility",
+      "position": 3,
+      "duration": 21,
+      "pro": true
+    }
+  ]
+}

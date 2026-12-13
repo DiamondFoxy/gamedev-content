@@ -1,0 +1,34 @@
+{
+  "id": "unreal-engine-5-blueprints-3",
+  "path_id": "unreal-engine-5-blueprints",
+  "title": "Interactive Doors & Raycast Traces",
+  "position": 2,
+  "duration": 18,
+  "pro": true,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Cast from the camera and open the door only when the trace hits the interaction component.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for interactive doors & raycast traces twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Interactive Doors & Raycast Traces”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

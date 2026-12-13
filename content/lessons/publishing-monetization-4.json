@@ -1,0 +1,34 @@
+{
+  "id": "publishing-monetization-4",
+  "path_id": "publishing-monetization",
+  "title": "Support players",
+  "position": 3,
+  "duration": 21,
+  "pro": true,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Prepare support contact details and a reproducible bug report template.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for support players twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Support players”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

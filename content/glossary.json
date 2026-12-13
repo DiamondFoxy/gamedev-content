@@ -1,0 +1,345 @@
+[
+  {
+    "id": "actor",
+    "term": "Actor",
+    "definition": "An Unreal object that can be placed in a level.",
+    "category": "Engines",
+    "image": ""
+  },
+  {
+    "id": "attack",
+    "term": "Attack",
+    "definition": "The beginning of a sound as it reaches peak level.",
+    "category": "Audio",
+    "image": ""
+  },
+  {
+    "id": "authority",
+    "term": "Authority",
+    "definition": "The participant that decides shared state.",
+    "category": "Programming",
+    "image": ""
+  },
+  {
+    "id": "blueprint",
+    "term": "Blueprint",
+    "definition": "Unreal's visual scripting asset.",
+    "category": "Engines",
+    "image": ""
+  },
+  {
+    "id": "boolean",
+    "term": "Boolean",
+    "definition": "A value that is either true or false.",
+    "category": "Programming",
+    "image": ""
+  },
+  {
+    "id": "build",
+    "term": "Build",
+    "definition": "An exported version of a game.",
+    "category": "Publishing",
+    "image": ""
+  },
+  {
+    "id": "clip",
+    "term": "Clip",
+    "definition": "A saved audio recording or segment.",
+    "category": "Audio",
+    "image": ""
+  },
+  {
+    "id": "collider",
+    "term": "Collider",
+    "definition": "A shape used for collision or overlap tests.",
+    "category": "Engines",
+    "image": ""
+  },
+  {
+    "id": "condition",
+    "term": "Condition",
+    "definition": "An expression that controls whether code runs.",
+    "category": "Programming",
+    "image": ""
+  },
+  {
+    "id": "contrast",
+    "term": "Contrast",
+    "definition": "The difference in brightness or color between details.",
+    "category": "Art",
+    "image": ""
+  },
+  {
+    "id": "core-loop",
+    "term": "Core loop",
+    "definition": "A sequence of player actions and outcomes that repeats.",
+    "category": "Design",
+    "image": ""
+  },
+  {
+    "id": "credits",
+    "term": "Credits",
+    "definition": "A record of contributors and sources.",
+    "category": "Publishing",
+    "image": ""
+  },
+  {
+    "id": "difficulty-curve",
+    "term": "Difficulty curve",
+    "definition": "How challenge changes over the course of a game.",
+    "category": "Design",
+    "image": ""
+  },
+  {
+    "id": "ducking",
+    "term": "Ducking",
+    "definition": "Temporarily lowering one sound when another needs attention.",
+    "category": "Audio",
+    "image": ""
+  },
+  {
+    "id": "feedback",
+    "term": "Feedback",
+    "definition": "A cue that tells the player what an action accomplished.",
+    "category": "Design",
+    "image": ""
+  },
+  {
+    "id": "frame-time",
+    "term": "Frame time",
+    "definition": "The elapsed time needed to produce a frame.",
+    "category": "Programming",
+    "image": ""
+  },
+  {
+    "id": "game-jam",
+    "term": "Game jam",
+    "definition": "A time-limited event for making a game.",
+    "category": "Publishing",
+    "image": ""
+  },
+  {
+    "id": "game-loop",
+    "term": "Game loop",
+    "definition": "The cycle that reads input, updates state, and draws a frame.",
+    "category": "Programming",
+    "image": ""
+  },
+  {
+    "id": "graybox",
+    "term": "Graybox",
+    "definition": "A test level made with temporary geometry.",
+    "category": "Design",
+    "image": ""
+  },
+  {
+    "id": "keyframe",
+    "term": "Keyframe",
+    "definition": "A pose or value that anchors an animation.",
+    "category": "Art",
+    "image": ""
+  },
+  {
+    "id": "landmark",
+    "term": "Landmark",
+    "definition": "A recognizable point that helps players orient themselves.",
+    "category": "Design",
+    "image": ""
+  },
+  {
+    "id": "latency",
+    "term": "Latency",
+    "definition": "Delay between an action and its observable result.",
+    "category": "Programming",
+    "image": ""
+  },
+  {
+    "id": "loop",
+    "term": "Loop",
+    "definition": "Instructions that repeat until their condition changes.",
+    "category": "Programming",
+    "image": ""
+  },
+  {
+    "id": "mechanic",
+    "term": "Mechanic",
+    "definition": "A rule or action that changes game state.",
+    "category": "Design",
+    "image": ""
+  },
+  {
+    "id": "method",
+    "term": "Method",
+    "definition": "A named block of code attached to a type or object.",
+    "category": "Programming",
+    "image": ""
+  },
+  {
+    "id": "milestone",
+    "term": "Milestone",
+    "definition": "A scheduled checkpoint with a defined outcome.",
+    "category": "Publishing",
+    "image": ""
+  },
+  {
+    "id": "mix",
+    "term": "Mix",
+    "definition": "The balance between audio sources.",
+    "category": "Audio",
+    "image": ""
+  },
+  {
+    "id": "node",
+    "term": "Node",
+    "definition": "A building block in a Godot scene.",
+    "category": "Engines",
+    "image": ""
+  },
+  {
+    "id": "object-pool",
+    "term": "Object pool",
+    "definition": "A collection of reusable instances.",
+    "category": "Programming",
+    "image": ""
+  },
+  {
+    "id": "palette",
+    "term": "Palette",
+    "definition": "A selected set of colors.",
+    "category": "Art",
+    "image": ""
+  },
+  {
+    "id": "particle",
+    "term": "Particle",
+    "definition": "A small visual element used in a larger effect.",
+    "category": "Art",
+    "image": ""
+  },
+  {
+    "id": "playtest",
+    "term": "Playtest",
+    "definition": "A session in which players try a game and share feedback.",
+    "category": "Design",
+    "image": ""
+  },
+  {
+    "id": "prefab",
+    "term": "Prefab",
+    "definition": "A reusable Unity object setup saved as an asset.",
+    "category": "Engines",
+    "image": ""
+  },
+  {
+    "id": "prototype",
+    "term": "Prototype",
+    "definition": "A quick model used to test an idea.",
+    "category": "Design",
+    "image": ""
+  },
+  {
+    "id": "raycast",
+    "term": "Raycast",
+    "definition": "A line test that finds what its path intersects.",
+    "category": "Engines",
+    "image": ""
+  },
+  {
+    "id": "regression",
+    "term": "Regression",
+    "definition": "A problem introduced after a change.",
+    "category": "Publishing",
+    "image": ""
+  },
+  {
+    "id": "replication",
+    "term": "Replication",
+    "definition": "Copying relevant state between network participants.",
+    "category": "Programming",
+    "image": ""
+  },
+  {
+    "id": "rigidbody",
+    "term": "Rigidbody",
+    "definition": "An object whose movement is simulated by the physics engine.",
+    "category": "Engines",
+    "image": ""
+  },
+  {
+    "id": "safe-area",
+    "term": "Safe area",
+    "definition": "The part of a display clear of cutouts and system gestures.",
+    "category": "Design",
+    "image": ""
+  },
+  {
+    "id": "scene",
+    "term": "Scene",
+    "definition": "A saved collection of objects or nodes.",
+    "category": "Engines",
+    "image": ""
+  },
+  {
+    "id": "shader",
+    "term": "Shader",
+    "definition": "A program that determines rendering output.",
+    "category": "Art",
+    "image": ""
+  },
+  {
+    "id": "signal",
+    "term": "Signal",
+    "definition": "A Godot notification emitted when something happens.",
+    "category": "Engines",
+    "image": ""
+  },
+  {
+    "id": "silhouette",
+    "term": "Silhouette",
+    "definition": "The outline of a shape without its internal details.",
+    "category": "Art",
+    "image": ""
+  },
+  {
+    "id": "sprite",
+    "term": "Sprite",
+    "definition": "A two-dimensional image used in a game.",
+    "category": "Engines",
+    "image": ""
+  },
+  {
+    "id": "texture-atlas",
+    "term": "Texture atlas",
+    "definition": "One image holding several smaller textures.",
+    "category": "Art",
+    "image": ""
+  },
+  {
+    "id": "transform",
+    "term": "Transform",
+    "definition": "Position, rotation, and scale of an object.",
+    "category": "Engines",
+    "image": ""
+  },
+  {
+    "id": "trigger",
+    "term": "Trigger",
+    "definition": "A collider that reports overlaps without physically blocking movement.",
+    "category": "Engines",
+    "image": ""
+  },
+  {
+    "id": "uv-coordinates",
+    "term": "UV coordinates",
+    "definition": "Two-dimensional coordinates that locate a point on a texture.",
+    "category": "Art",
+    "image": ""
+  },
+  {
+    "id": "variable",
+    "term": "Variable",
+    "definition": "A named value stored by a program.",
+    "category": "Programming",
+    "image": ""
+  }
+]

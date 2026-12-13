@@ -1,0 +1,44 @@
+{
+  "id": "optimization-performance",
+  "title": "Optimization & Performance",
+  "category": "Programming",
+  "description": "Measure, diagnose, and fix a performance bottleneck.",
+  "pro": true,
+  "position": 17,
+  "difficulty": "Intermediate",
+  "cover": "",
+  "lessons": [
+    {
+      "id": "optimization-performance-1",
+      "path_id": "optimization-performance",
+      "title": "Measure a baseline",
+      "position": 0,
+      "duration": 12,
+      "pro": true
+    },
+    {
+      "id": "optimization-performance-2",
+      "path_id": "optimization-performance",
+      "title": "Find the bottleneck",
+      "position": 1,
+      "duration": 15,
+      "pro": true
+    },
+    {
+      "id": "optimization-performance-3",
+      "path_id": "optimization-performance",
+      "title": "Reduce allocations",
+      "position": 2,
+      "duration": 18,
+      "pro": true
+    },
+    {
+      "id": "optimization-performance-4",
+      "path_id": "optimization-performance",
+      "title": "Document a regression",
+      "position": 3,
+      "duration": 21,
+      "pro": true
+    }
+  ]
+}

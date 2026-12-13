@@ -1,0 +1,28 @@
+{
+  "id": "godot-5",
+  "track": "godot",
+  "language": "gdscript",
+  "title": "Wait for a timer",
+  "instructions": "Use a SceneTree timer and await its timeout before printing a message.",
+  "position": 4,
+  "pro": true,
+  "starter": "# Use a SceneTree timer and await its timeout before printing a message.\n",
+  "tests": [
+    {
+      "token": "await",
+      "label": "Contains await"
+    },
+    {
+      "token": "create_timer",
+      "label": "Contains create_timer"
+    },
+    {
+      "token": "timeout",
+      "label": "Contains timeout"
+    }
+  ],
+  "hints": [
+    "A SceneTreeTimer can be created without adding a node."
+  ],
+  "solution": "extends Node\n\nfunc _ready():\n    await get_tree().create_timer(1.0).timeout\n    print(\"Time is up\")"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "unity-3d-third-person-game-2",
+  "path_id": "unity-3d-third-person-game",
+  "title": "Orbit a camera",
+  "position": 1,
+  "duration": 15,
+  "pro": true,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Clamp vertical orbit and make the camera pivot follow the player.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for orbit a camera twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Orbit a camera”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

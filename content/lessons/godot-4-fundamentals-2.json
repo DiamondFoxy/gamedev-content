@@ -1,0 +1,34 @@
+{
+  "id": "godot-4-fundamentals-2",
+  "path_id": "godot-4-fundamentals",
+  "title": "Connect a signal",
+  "position": 1,
+  "duration": 15,
+  "pro": false,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Connect a Button pressed Signal to a script and update a Label.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for connect a signal twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Connect a signal”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

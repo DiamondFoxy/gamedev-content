@@ -1,0 +1,44 @@
+{
+  "id": "shaders-vfx",
+  "title": "Shaders & VFX",
+  "category": "Art",
+  "description": "Use coordinates, time, and particles to build effects.",
+  "pro": true,
+  "position": 12,
+  "difficulty": "Intermediate",
+  "cover": "",
+  "lessons": [
+    {
+      "id": "shaders-vfx-1",
+      "path_id": "shaders-vfx",
+      "title": "Read texture coordinates",
+      "position": 0,
+      "duration": 12,
+      "pro": true
+    },
+    {
+      "id": "shaders-vfx-2",
+      "path_id": "shaders-vfx",
+      "title": "Animate a parameter",
+      "position": 1,
+      "duration": 15,
+      "pro": true
+    },
+    {
+      "id": "shaders-vfx-3",
+      "path_id": "shaders-vfx",
+      "title": "Build particles",
+      "position": 2,
+      "duration": 18,
+      "pro": true
+    },
+    {
+      "id": "shaders-vfx-4",
+      "path_id": "shaders-vfx",
+      "title": "Set a VFX budget",
+      "position": 3,
+      "duration": 21,
+      "pro": true
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "godot-4-fundamentals",
+  "title": "Godot 4 Fundamentals",
+  "category": "Godot",
+  "description": "Build a small game with nodes, scenes, and GDScript.",
+  "pro": false,
+  "position": 3,
+  "difficulty": "Beginner",
+  "cover": "",
+  "lessons": [
+    {
+      "id": "godot-4-fundamentals-1",
+      "path_id": "godot-4-fundamentals",
+      "title": "Build a node tree",
+      "position": 0,
+      "duration": 12,
+      "pro": false
+    },
+    {
+      "id": "godot-4-fundamentals-2",
+      "path_id": "godot-4-fundamentals",
+      "title": "Connect a signal",
+      "position": 1,
+      "duration": 15,
+      "pro": false
+    },
+    {
+      "id": "godot-4-fundamentals-3",
+      "path_id": "godot-4-fundamentals",
+      "title": "Move a CharacterBody2D",
+      "position": 2,
+      "duration": 18,
+      "pro": false
+    }
+  ]
+}

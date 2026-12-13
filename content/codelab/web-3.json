@@ -1,0 +1,24 @@
+{
+  "id": "web-3",
+  "track": "web",
+  "language": "javascript",
+  "title": "Build a stronger jump",
+  "instructions": "Set a larger jump value and compare the jump with the starting one.",
+  "position": 2,
+  "pro": false,
+  "starter": "// Set a larger jump value and compare the jump with the starting one.\n",
+  "tests": [
+    {
+      "token": "game.player.jump",
+      "label": "Contains game.player.jump"
+    },
+    {
+      "token": "520",
+      "label": "Contains 520"
+    }
+  ],
+  "hints": [
+    "The preview converts this positive value into upward velocity."
+  ],
+  "solution": "game.player.jump = 520;"
+}

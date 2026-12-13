@@ -1,0 +1,24 @@
+{
+  "id": "web-1",
+  "track": "web",
+  "language": "javascript",
+  "title": "Set movement speed",
+  "instructions": "Set player speed to 160 and use the arrow keys in the live preview.",
+  "position": 0,
+  "pro": false,
+  "starter": "// Set player speed to 160 and use the arrow keys in the live preview.\n",
+  "tests": [
+    {
+      "token": "game.player.speed",
+      "label": "Contains game.player.speed"
+    },
+    {
+      "token": "160",
+      "label": "Contains 160"
+    }
+  ],
+  "hints": [
+    "The preview uses pixels per second for speed."
+  ],
+  "solution": "game.player.speed = 160;"
+}

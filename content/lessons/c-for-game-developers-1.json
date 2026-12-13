@@ -1,0 +1,34 @@
+{
+  "id": "c-for-game-developers-1",
+  "path_id": "c-for-game-developers",
+  "title": "Variables and state",
+  "position": 0,
+  "duration": 12,
+  "pro": false,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Use an int for score and a Boolean for whether the round ended.",
+      "image": "",
+      "code": "int score = 0;\nbool roundEnded = false;\nscore += 10;",
+      "language": "csharp"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for variables and state twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Variables and state”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

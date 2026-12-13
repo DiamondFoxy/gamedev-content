@@ -1,0 +1,28 @@
+{
+  "id": "godot-8",
+  "track": "godot",
+  "language": "gdscript",
+  "title": "Start an animation",
+  "instructions": "Play an AnimatedSprite2D animation when a directional action is held.",
+  "position": 7,
+  "pro": true,
+  "starter": "# Play an AnimatedSprite2D animation when a directional action is held.\n",
+  "tests": [
+    {
+      "token": "AnimatedSprite2D",
+      "label": "Contains AnimatedSprite2D"
+    },
+    {
+      "token": "is_action_pressed",
+      "label": "Contains is_action_pressed"
+    },
+    {
+      "token": "play",
+      "label": "Contains play"
+    }
+  ],
+  "hints": [
+    "Use the Input Map action, not a specific physical key."
+  ],
+  "solution": "extends Node2D\n\nfunc _process(_delta):\n    var sprite: AnimatedSprite2D = $AnimatedSprite2D\n    if Input.is_action_pressed(\"right\"):\n        sprite.play(\"run\")\n    else:\n        sprite.play(\"idle\")"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "unreal-3",
+  "track": "unreal",
+  "language": "blueprint",
+  "title": "Apply a movement vector",
+  "instructions": "Write a node plan from an enhanced input action to movement with a forward direction.",
+  "position": 2,
+  "pro": false,
+  "starter": "// Write a node plan from an enhanced input action to movement with a forward direction.\n",
+  "tests": [
+    {
+      "token": "Enhanced Input",
+      "label": "Contains Enhanced Input"
+    },
+    {
+      "token": "Get Forward Vector",
+      "label": "Contains Get Forward Vector"
+    },
+    {
+      "token": "Add Movement Input",
+      "label": "Contains Add Movement Input"
+    }
+  ],
+  "hints": [
+    "Forward direction and input magnitude are separate inputs."
+  ],
+  "solution": "Enhanced Input Move -> Get Forward Vector -> Add Movement Input"
+}

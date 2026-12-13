@@ -1,0 +1,24 @@
+{
+  "id": "web-7",
+  "track": "web",
+  "language": "javascript",
+  "title": "Tune a fast jumping character",
+  "instructions": "Adjust both speed and jump height. Compare one value at a time.",
+  "position": 6,
+  "pro": false,
+  "starter": "// Adjust both speed and jump height. Compare one value at a time.\n",
+  "tests": [
+    {
+      "token": "game.player.speed",
+      "label": "Contains game.player.speed"
+    },
+    {
+      "token": "game.player.jump",
+      "label": "Contains game.player.jump"
+    }
+  ],
+  "hints": [
+    "Use separate assignments so you can change them independently."
+  ],
+  "solution": "game.player.speed = 230;\ngame.player.jump = 500;"
+}

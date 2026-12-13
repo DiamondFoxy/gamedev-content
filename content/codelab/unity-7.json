@@ -1,0 +1,28 @@
+{
+  "id": "unity-7",
+  "track": "unity",
+  "language": "csharp",
+  "title": "Play impact audio",
+  "instructions": "Play a short impact clip through an AudioSource when a collider hits the object.",
+  "position": 6,
+  "pro": true,
+  "starter": "// Play a short impact clip through an AudioSource when a collider hits the object.\n",
+  "tests": [
+    {
+      "token": "AudioSource",
+      "label": "Contains AudioSource"
+    },
+    {
+      "token": "OnCollisionEnter2D",
+      "label": "Contains OnCollisionEnter2D"
+    },
+    {
+      "token": "PlayOneShot",
+      "label": "Contains PlayOneShot"
+    }
+  ],
+  "hints": [
+    "PlayOneShot suits brief effects that may overlap."
+  ],
+  "solution": "using UnityEngine;\npublic class Impact : MonoBehaviour {\n [SerializeField] AudioSource audioSource;\n [SerializeField] AudioClip clip;\n void OnCollisionEnter2D(Collision2D collision){ audioSource.PlayOneShot(clip); }\n}"
+}

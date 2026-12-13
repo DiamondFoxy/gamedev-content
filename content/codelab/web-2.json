@@ -1,0 +1,24 @@
+{
+  "id": "web-2",
+  "track": "web",
+  "language": "javascript",
+  "title": "Change the player color",
+  "instructions": "Set the player color to teal using a hex color string.",
+  "position": 1,
+  "pro": false,
+  "starter": "// Set the player color to teal using a hex color string.\n",
+  "tests": [
+    {
+      "token": "game.player.color",
+      "label": "Contains game.player.color"
+    },
+    {
+      "token": "#00cec9",
+      "label": "Contains #00cec9"
+    }
+  ],
+  "hints": [
+    "Quote the color, including its # prefix."
+  ],
+  "solution": "game.player.color = \"#00cec9\";"
+}

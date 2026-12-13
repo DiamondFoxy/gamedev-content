@@ -1,0 +1,34 @@
+{
+  "id": "unity-2d-starter-path-1",
+  "path_id": "unity-2d-starter-path",
+  "title": "Setting Up Your First 2D Scene",
+  "position": 0,
+  "duration": 12,
+  "pro": false,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Create a 2D scene. Add a Sprite for the player, create a ground object, and give it a Collider.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for setting up your first 2d scene twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Setting Up Your First 2D Scene”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

@@ -1,0 +1,24 @@
+{
+  "id": "unreal-8",
+  "track": "unreal",
+  "language": "cpp",
+  "title": "Move a character with an axis",
+  "instructions": "In an Unreal Character method, apply a forward movement request scaled by the value of the input axis.",
+  "position": 7,
+  "pro": true,
+  "starter": "// In an Unreal Character method, apply a forward movement request scaled by the value of the input axis.\n",
+  "tests": [
+    {
+      "token": "AddMovementInput",
+      "label": "Contains AddMovementInput"
+    },
+    {
+      "token": "GetActorForwardVector",
+      "label": "Contains GetActorForwardVector"
+    }
+  ],
+  "hints": [
+    "Movement input uses a world-space direction."
+  ],
+  "solution": "void ATrainingCharacter::Move(float Axis) {\n AddMovementInput(GetActorForwardVector(), Axis);\n}"
+}
