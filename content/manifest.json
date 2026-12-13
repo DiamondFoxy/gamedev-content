@@ -1,8 +1,9 @@
 {
-  "version": 1,
+  "version": 2,
   "sha256": {
+    "content/ui/strings.json": "7da2ac0dd3286c31202dd15b1fb07d2e7cce73d30c32728f8173166a619920d7",
     "content/glossary.json": "064c174240601f253867d1cc6d2a3a8a4c63ffce40ba10bd76be049fc0ddad07",
-    "content/settings.json": "42f9ff4c598bfe8c86e597c95508b087a24e1665cbb13ca37aae242a7e16a90f",
+    "content/settings.json": "94d6e4642c022a20f678f7b1d064b45aec4b4b9f1b77e39038c495280b684fd5",
     "content/paths/unity-2d-starter-path.json": "e05a5b200a44f2ea0afc4892c38dce5a2c6bcfd7b7dbb1bdff4a933a966bd11b",
     "content/paths/unreal-engine-5-blueprints.json": "beb8587e08f65bd9ad5480fa57fa0cb01acd1b8e75a5468f261fd7a9607c69ed",
     "content/paths/game-design-basics.json": "814a35cb5f21f138d7a440a60e92d8373a09a8597725885750047150c3e06a55",
