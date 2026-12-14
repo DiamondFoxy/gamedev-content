@@ -422,7 +422,127 @@
     "term": "Sprite",
     "definition": "A two-dimensional image used in a game.",
     "category": "Engines",
-    "image": ""
+    "image": "",
+    "brief": {
+      "description": "A sprite is a flat image displayed in a game world. A character, coin or plant can use a sprite while movement and collision remain separate. Use a small licensed PNG with a transparent background for the external engines.",
+      "setup": [
+        "Open a 2D project and keep a single PNG ready to import.",
+        "Use a Platformer project in our Visual Editor to generate a practice sprite without importing a file."
+      ],
+      "steps": [
+        "Follow the engine tab to create or assign the sprite.",
+        "Place the sprite where the camera can see it.",
+        "Run the preview and look for the artwork at that position."
+      ]
+    },
+    "engines": [
+      {
+        "engine": "visual",
+        "version": "Visual Editor",
+        "where": [
+          "Create",
+          "Platformer",
+          "Generate placeholder sprite"
+        ],
+        "panel": "Project editor",
+        "steps": [
+          "Open a Platformer project.",
+          "Select Generate placeholder sprite.",
+          "Run the preview and compare the player’s appearance."
+        ],
+        "check": "The player shows custom pixel art and can still move.",
+        "mistakes": [
+          "Generating art changes the player’s appearance. Movement still comes from the project’s existing nodes."
+        ],
+        "code": {
+          "lang": "text",
+          "text": "Generate placeholder sprite → Preview → Move player"
+        },
+        "verified": true
+      },
+      {
+        "engine": "unity",
+        "version": "Unity 6 LTS",
+        "where": [
+          "Project",
+          "Image asset",
+          "Inspector",
+          "Texture Type",
+          "Sprite (2D and UI)"
+        ],
+        "panel": "Project and Inspector",
+        "steps": [
+          "Import the PNG into the Assets folder.",
+          "Select the PNG in the Project window.",
+          "Set Texture Type to Sprite (2D and UI) and apply the import settings.",
+          "Drag the sprite into the Scene view."
+        ],
+        "check": "A GameObject with a Sprite Renderer displays the image.",
+        "mistakes": [
+          "If you imported a single image as Multiple, change Sprite Mode to Single."
+        ],
+        "code": {
+          "lang": "csharp",
+          "text": "// Inside a MonoBehaviour with an assigned Sprite field.\nGetComponent<SpriteRenderer>().sprite = playerImage;"
+        },
+        "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/texture-type-sprite.html",
+        "verified": true
+      },
+      {
+        "engine": "unreal",
+        "version": "Unreal Engine 5.4+",
+        "where": [
+          "Content Browser",
+          "Texture asset",
+          "Sprite Actions",
+          "Create Sprite"
+        ],
+        "panel": "Content Browser with Paper 2D enabled",
+        "steps": [
+          "Enable Paper 2D for the practice project.",
+          "Import the PNG into the Content Browser.",
+          "Create a sprite from the imported texture using Sprite Actions.",
+          "Drag the sprite asset into the level."
+        ],
+        "check": "The new sprite appears in the level viewport.",
+        "mistakes": [
+          "If Sprite Actions is absent, confirm the Paper 2D plugin is enabled and the selected asset is an imported texture."
+        ],
+        "code": {
+          "lang": "text",
+          "text": "Texture asset → Create Sprite → Place the sprite in the level"
+        },
+        "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/how-to-import-and-use-paper-2d-sprites-in-unreal-engine",
+        "verified": false
+      },
+      {
+        "engine": "godot",
+        "version": "Godot 4.3+",
+        "where": [
+          "Scene dock",
+          "Sprite2D",
+          "Inspector",
+          "Texture"
+        ],
+        "panel": "Scene dock, FileSystem and Inspector",
+        "steps": [
+          "Copy the PNG into the project folder.",
+          "Add a Sprite2D node to your scene.",
+          "Assign the PNG from FileSystem to the Texture property.",
+          "Move the node into the camera view and run the scene."
+        ],
+        "check": "The Sprite2D draws the image at its position.",
+        "mistakes": [
+          "If the node is present but invisible, confirm its Texture property contains the image."
+        ],
+        "code": {
+          "lang": "gdscript",
+          "text": "# Example script on a Sprite2D.\nextends Sprite2D\n\nfunc _ready():\n    texture = preload(\"res://player.png\")"
+        },
+        "docs": "https://docs.godotengine.org/en/4.3/classes/class_sprite2d.html",
+        "verified": true
+      }
+    ]
   },
   {
     "id": "texture-atlas",
