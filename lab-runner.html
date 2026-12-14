@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Game canvas</title>
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' blob:; worker-src blob:; img-src data: blob:; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <style>
+      body {
+        margin: 0;
+        background: #151524;
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+        color: #fff;
+        font: 14px system-ui;
+      }
+      canvas {
+        max-width: 100%;
+        max-height: 100vh;
+      }
+      #message {
+        position: absolute;
+        top: 4px;
+        left: 8px;
+        margin: 0;
+      }
+    </style>
+    <script defer src="./lab-phaser.js"></script>
+    <script defer src="./lab-runner.js"></script>
+  </head>
+  <body>
+    <div id="game"></div>
+    <p id="message"></p>
+  </body>
+</html>

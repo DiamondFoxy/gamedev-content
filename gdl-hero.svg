@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600">
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#201d39"/><stop offset="1" stop-color="#3a3266"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M0 48V0h48" stroke="#a29bfe" opacity=".15" fill="none"/></pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1200v600H0z"/>
+  <path fill="url(#grid)" d="M0 0h1200v600H0z"/>
+  <path fill="none" stroke="#a29bfe" stroke-width="4" stroke-dasharray="9 14" d="M290 372Q475 72 689 325Q841 102 1002 242"/>
+  <path fill="#53498d" d="M125 411h279v39H125zM556 350h252v39H556zM899 270h190v39H899z"/>
+  <path fill="#8c7df3" d="M125 411h279v8H125zM556 350h252v8H556zM899 270h190v8H899z"/>
+  <g fill="#fdcb6e"><circle cx="480" cy="196" r="24"/><circle cx="751" cy="260" r="24"/><circle cx="1002" cy="191" r="24"/></g>
+  <rect x="264" y="347" width="63" height="64" rx="13" fill="#00cec9"/>
+  <path d="M282 369v10m23-10v10" stroke="#172631" stroke-width="6" stroke-linecap="round"/>
+  <path d="m182 120 7 19 20 7-20 7-7 19-7-19-20-7 20-7zm859-40 7 19 20 7-20 7-7 19-7-19-20-7 20-7z" fill="#a29bfe"/>
+</svg>
