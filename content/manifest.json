@@ -1,8 +1,9 @@
 {
-  "version": 6,
+  "version": 7,
   "sha256": {
     "content/ui/strings.json": "7da2ac0dd3286c31202dd15b1fb07d2e7cce73d30c32728f8173166a619920d7",
     "content/glossary.json": "9b4cece33200f143aaa4fcd270d6fe3d5a63951d9ec507ce6dccfdcb787bef28",
+    "content/chapters/2d-4.json": "a39fb5b1bfc5dd385866977c3d74fbfb35c4198a5221a62d3fd0c59ce5bb400c",
     "content/settings.json": "94d6e4642c022a20f678f7b1d064b45aec4b4b9f1b77e39038c495280b684fd5",
     "content/paths/unity-2d-starter-path.json": "e05a5b200a44f2ea0afc4892c38dce5a2c6bcfd7b7dbb1bdff4a933a966bd11b",
     "content/paths/unreal-engine-5-blueprints.json": "beb8587e08f65bd9ad5480fa57fa0cb01acd1b8e75a5468f261fd7a9607c69ed",
