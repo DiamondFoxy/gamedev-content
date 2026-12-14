@@ -159,7 +159,18 @@
         "docs": "https://docs.godotengine.org/en/4.3/tutorials/physics/physics_introduction.html",
         "verified": true
       }
-    ]
+    ],
+    "brief": {
+      "description": "A collider is the shape an engine uses to detect contact or overlap. A visible sprite can be larger or smaller than its collider. Start with an object you can see and a second object that can move into contact with it.",
+      "setup": [
+        "Open a practice project with a platform and a player, or choose the Visual Editor’s Platformer template."
+      ],
+      "steps": [
+        "Choose an engine below and locate the collision shape.",
+        "Check that the shape covers the intended part of the platform.",
+        "Preview the scene and watch whether the player stops at its surface."
+      ]
+    }
   },
   {
     "id": "condition",

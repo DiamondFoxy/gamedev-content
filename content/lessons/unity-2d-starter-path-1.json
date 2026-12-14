@@ -117,7 +117,21 @@
           "docs": "https://docs.godotengine.org/en/4.3/tutorials/physics/physics_introduction.html",
           "verified": true
         }
-      ]
+      ],
+      "brief": {
+        "description": "Build a simple ground platform that stops the player from falling. A visible sprite defines what the learner sees, while collision geometry defines where the player can stand. Start with a project where you can already run a preview.",
+        "setup": [
+          "Open a 2D Unity or Godot project, or open the Platformer template in our Visual Editor.",
+          "In Unreal, use a project with a playable character and use its 3D box-collision equivalent.",
+          "Keep a player object and a flat platform visible before starting."
+        ],
+        "steps": [
+          "Select the ground or platform object.",
+          "Follow the selected engine tab to fit a collision shape to the platform.",
+          "Run the preview with the player above the platform.",
+          "Check that the player stops at the top of the platform."
+        ]
+      }
     },
     {
       "title": "Review your result",
