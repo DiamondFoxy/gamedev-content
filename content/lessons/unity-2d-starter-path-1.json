@@ -11,7 +11,113 @@
       "text": "Create a 2D scene. Add a Sprite for the player, create a ground object, and give it a Collider.",
       "image": "",
       "code": "",
-      "language": "plaintext"
+      "language": "plaintext",
+      "engines": [
+        {
+          "engine": "visual",
+          "version": "Visual Editor",
+          "where": [
+            "Create",
+            "New project",
+            "Platformer"
+          ],
+          "panel": "Game canvas",
+          "steps": [
+            "Open Create.",
+            "Choose Platformer to start a practice project.",
+            "Run the preview.",
+            "Move the player onto a platform and observe where the fall stops."
+          ],
+          "check": "The player lands on the platform instead of falling through it.",
+          "mistakes": [
+            "Use the Platformer template to test gravity and ground contact."
+          ],
+          "code": {
+            "lang": "text",
+            "text": "Player falls → platform contact → player stands on platform"
+          },
+          "verified": true
+        },
+        {
+          "engine": "unity",
+          "version": "Unity 6 LTS",
+          "where": [
+            "Inspector",
+            "Add Component",
+            "Box Collider 2D"
+          ],
+          "panel": "Inspector",
+          "steps": [
+            "Select the ground object in the Hierarchy.",
+            "Use Add Component to find Box Collider 2D.",
+            "Leave Is Trigger unchecked.",
+            "Give the player a Collider 2D and a dynamic Rigidbody 2D, then enter Play mode."
+          ],
+          "check": "The player stops falling when its collider reaches the ground.",
+          "mistakes": [
+            "Use 2D physics components on both objects.",
+            "If the player passes through, check the collider bounds and make sure Is Trigger is off."
+          ],
+          "code": {
+            "lang": "csharp",
+            "text": "// Inside a MonoBehaviour on the ground\nGetComponent<BoxCollider2D>().isTrigger = false;"
+          },
+          "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-BoxCollider2D.html",
+          "verified": true
+        },
+        {
+          "engine": "unreal",
+          "version": "Unreal Engine 5.4+",
+          "where": [
+            "Actor Blueprint",
+            "Components",
+            "Box Collision"
+          ],
+          "panel": "Components and Details",
+          "steps": [
+            "Open an Actor Blueprint for a platform.",
+            "Add a Box Collision component.",
+            "In Details, fit the box to the platform mesh.",
+            "Set the collision preset to BlockAll and test the platform with a character."
+          ],
+          "check": "The character capsule stops on the box instead of passing through the platform.",
+          "mistakes": [
+            "An overlap response reports contact without blocking it. Use a blocking response for ground."
+          ],
+          "code": {
+            "lang": "blueprint",
+            "text": "Box Collision → Set Collision Profile Name (BlockAll)"
+          },
+          "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/collision-overview?application_version=5.4",
+          "verified": false
+        },
+        {
+          "engine": "godot",
+          "version": "Godot 4.3+",
+          "where": [
+            "Scene dock",
+            "StaticBody2D",
+            "CollisionShape2D"
+          ],
+          "panel": "Scene dock and Inspector",
+          "steps": [
+            "Add a StaticBody2D for the platform.",
+            "Add a CollisionShape2D child.",
+            "Assign a RectangleShape2D to Shape in the Inspector.",
+            "Resize the rectangle to cover the platform, then run the scene with a moving physics body."
+          ],
+          "check": "The moving body stops at the platform when their collision layers and masks match.",
+          "mistakes": [
+            "Assign a shape resource. An empty CollisionShape2D has no collision geometry."
+          ],
+          "code": {
+            "lang": "gdscript",
+            "text": "# From a script on the StaticBody2D\nvar rectangle = RectangleShape2D.new()\nrectangle.size = Vector2(192, 24)\n$CollisionShape2D.shape = rectangle"
+          },
+          "docs": "https://docs.godotengine.org/en/4.3/tutorials/physics/physics_introduction.html",
+          "verified": true
+        }
+      ]
     },
     {
       "title": "Review your result",

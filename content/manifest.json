@@ -1,8 +1,8 @@
 {
-  "version": 2,
+  "version": 3,
   "sha256": {
     "content/ui/strings.json": "7da2ac0dd3286c31202dd15b1fb07d2e7cce73d30c32728f8173166a619920d7",
-    "content/glossary.json": "064c174240601f253867d1cc6d2a3a8a4c63ffce40ba10bd76be049fc0ddad07",
+    "content/glossary.json": "b7cdbce9dd4cb44e0aecba10d7309b3d55030046b6431cb9955e28230c0679ad",
     "content/settings.json": "94d6e4642c022a20f678f7b1d064b45aec4b4b9f1b77e39038c495280b684fd5",
     "content/paths/unity-2d-starter-path.json": "e05a5b200a44f2ea0afc4892c38dce5a2c6bcfd7b7dbb1bdff4a933a966bd11b",
     "content/paths/unreal-engine-5-blueprints.json": "beb8587e08f65bd9ad5480fa57fa0cb01acd1b8e75a5468f261fd7a9607c69ed",
@@ -23,7 +23,7 @@
     "content/paths/ui-ux-for-games.json": "567056e95a07b66995d8afdf03cd9db603cfbec49b6199cfcebb8b5d18ed106e",
     "content/paths/optimization-performance.json": "ff2304d776449ce76e6e2de50ce5d16927df6c3e98d756c1f334dbda353248c1",
     "content/paths/building-a-game-dev-portfolio.json": "7e7908126b61e9a7656e4f4d679b3b4e244ce6945e7ebad4fb19a29746f40bab",
-    "content/lessons/unity-2d-starter-path-1.json": "1286185a6ed0ac8abdd90dfd1cc65930a367895baa39a2bdda6ea07969eb9f1f",
+    "content/lessons/unity-2d-starter-path-1.json": "d4ddd81abc12e8e96f0a5c8a91641550f3eabc50b42a845e008d1e2ed3a15667",
     "content/lessons/unity-2d-starter-path-2.json": "eb0093bbefa2cb09dbb37747de603987e2f60f661a9784a37f1d1ba3de8be70b",
     "content/lessons/unity-2d-starter-path-3.json": "b6e84a3cacc968bcb3956b244a67e2c617383a749852a6f234c269dfaee07576",
     "content/lessons/unreal-engine-5-blueprints-1.json": "95cbc715d94ace5b9ccfbb978236a812af56060d51276845e3af600e6cc0b6c7",
