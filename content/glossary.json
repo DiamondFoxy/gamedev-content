@@ -54,6 +54,26 @@
     "definition": "A shape used for collision or overlap tests.",
     "category": "Engines",
     "image": "",
+    "questions": [
+      {
+        "prompt": "What does a collider provide?",
+        "options": [
+          "A sound that plays on contact",
+          "A shape the engine tests for contact"
+        ],
+        "correct": 1,
+        "explanation": "The engine tests the shape for contact or overlap. A sprite only supplies the visible image."
+      },
+      {
+        "prompt": "Where do you add a Box Collider 2D in Unity?",
+        "options": [
+          "Inspector → Add Component",
+          "Project → Create Material"
+        ],
+        "correct": 0,
+        "explanation": "Select the ground object and use Add Component in its Inspector."
+      }
+    ],
     "engines": [
       {
         "engine": "visual",
@@ -423,6 +443,26 @@
     "definition": "A two-dimensional image used in a game.",
     "category": "Engines",
     "image": "",
+    "questions": [
+      {
+        "prompt": "What does a sprite supply?",
+        "options": [
+          "The visible image of an object",
+          "The force pulling the object down"
+        ],
+        "correct": 0,
+        "explanation": "The sprite displays artwork. Gravity and movement come from other components or code."
+      },
+      {
+        "prompt": "Where do you assign an image to a Godot Sprite2D?",
+        "options": [
+          "In the FileSystem search field",
+          "In the Sprite2D Inspector under Texture"
+        ],
+        "correct": 1,
+        "explanation": "Select the Sprite2D node and assign the image to its Texture property in the Inspector."
+      }
+    ],
     "brief": {
       "description": "A sprite is a flat image displayed in a game world. A character, coin or plant can use a sprite while movement and collision remain separate. Use a small licensed PNG with a transparent background for the external engines.",
       "setup": [
