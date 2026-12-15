@@ -1,0 +1,248 @@
+{
+  "id": "mobile-game-development-4-s1",
+  "kind": "tutorial",
+  "title": "Handle lifecycle: Handle app lifecycle",
+  "parent": "mobile-game-development-4",
+  "order": 1,
+  "what": {
+    "goal": "Pause the game and save when the app goes to the background.",
+    "why": "Phones interrupt apps with calls and app switches. Pausing and saving prevents lost progress.",
+    "result": "A game that pauses and saves on background, and resumes paused.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 13,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Profile a device"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "lifecycle events",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "Our editor has no lifecycle events. Closest alternative: keep levels short so an interruption loses little progress.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "OnApplicationPause",
+      "breadcrumb": [
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Scripting",
+          "MonoBehaviour Script"
+        ]
+      ],
+      "panel": "Code editor",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/MonoBehaviour.OnApplicationPause.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Application Lifecycle Component",
+      "breadcrumb": [
+        [
+          "Components",
+          "Add",
+          "Application Lifecycle"
+        ],
+        [
+          "Details panel",
+          "Events",
+          "Application Will Deactivate"
+        ]
+      ],
+      "panel": "Components and Details",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": true,
+      "name": "NOTIFICATION_APPLICATION_PAUSED",
+      "breadcrumb": [
+        [
+          "Script editor"
+        ]
+      ],
+      "panel": "Script editor",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_mainloop.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open your project.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Apply the alternative described above.",
+          "where": "Inspector",
+          "image": ""
+        },
+        {
+          "action": "Press Play and observe.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You can describe how the idea would apply to your project.",
+      "mistakes": [
+        {
+          "problem": "Skipping the idea.",
+          "fix": "Try it in Unity, Unreal or Godot using their tabs."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Handle pause.",
+          "where": "Code editor",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "void OnApplicationPause(bool paused)\n{\n    if (!paused) return;\n    Time.timeScale = 0;\n    PlayerPrefs.SetInt(\"score\", score);\n    PlayerPrefs.Save();\n}"
+          }
+        },
+        {
+          "action": "Build to a phone.",
+          "where": "File ▸ Build Profiles ▸ Build And Run",
+          "image": ""
+        },
+        {
+          "action": "Switch apps, come back, check it's paused and saved.",
+          "where": "Phone",
+          "image": ""
+        }
+      ],
+      "check": "Progress is saved and the game is paused on return.",
+      "mistakes": [
+        {
+          "problem": "Game keeps running in the background.",
+          "fix": "Set Time.timeScale = 0 on pause."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Add an Application Lifecycle component to the Game Mode or Player Controller.",
+          "where": "Components ▸ Add ▸ Application Lifecycle",
+          "image": ""
+        },
+        {
+          "action": "Bind Application Will Deactivate to pause and save.",
+          "where": "Details panel ▸ Events",
+          "image": "",
+          "code": {
+            "lang": "blueprint",
+            "text": "Application Will Deactivate → Set Game Paused (true) → Save Game to Slot"
+          }
+        },
+        {
+          "action": "Test on device.",
+          "where": "Platforms ▸ Android ▸ Package Project",
+          "image": ""
+        }
+      ],
+      "check": "The game pauses and saves on background.",
+      "mistakes": [
+        {
+          "problem": "Save not written.",
+          "fix": "Call Save Game to Slot before returning."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Handle notifications.",
+          "where": "Script editor",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "func _notification(what):\n\tif what == NOTIFICATION_APPLICATION_PAUSED:\n\t\tget_tree().paused = true\n\t\tsave_game()"
+          }
+        },
+        {
+          "action": "Export to a phone.",
+          "where": "Project ▸ Export… ▸ Android",
+          "image": ""
+        },
+        {
+          "action": "Switch apps and return.",
+          "where": "Phone",
+          "image": ""
+        }
+      ],
+      "check": "The game pauses and saves.",
+      "mistakes": [
+        {
+          "problem": "Pause menu frozen too.",
+          "fix": "Set the pause menu's Process Mode to When Paused."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What should happen when the app goes to the background?",
+      "options": [
+        "Pause and save",
+        "Keep playing",
+        "Delete the save"
+      ],
+      "correct": 0,
+      "explanation": "Pausing and saving protects progress.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find OnApplicationPause?",
+      "options": [
+        "Hierarchy ▸ Right-click ▸ 3D Object ▸ Cube",
+        "Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script",
+        "Project ▸ Right-click ▸ Create ▸ Input Actions"
+      ],
+      "correct": 1,
+      "explanation": "Unity: Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script. It is in the Code editor.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "Handle notifications.",
+        "Export to a phone.",
+        "Switch apps and return."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. Handle notifications. 2. Export to a phone. 3. Switch apps and return.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

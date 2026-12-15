@@ -1,0 +1,307 @@
+{
+  "id": "publishing-monetization-3-s2",
+  "kind": "tutorial",
+  "title": "Choose a pricing model: Test and improve",
+  "parent": "publishing-monetization-3",
+  "order": 2,
+  "what": {
+    "goal": "Test your “choose a pricing model” result and improve one thing.",
+    "why": "Testing straight after you build something shows whether it works the way you planned. Changing one value per run tells you exactly which change made it better.",
+    "result": "A tested choose a pricing model result, plus one improvement you noted.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 7,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Choose a pricing model: Choose a pricing model"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "Play",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "Our Visual Editor has no direct equivalent for this task. Our editor has no store or in-app purchase tools. Closest alternative: export to Web and set the price on your store page (e.g. itch.io).",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Play mode",
+      "breadcrumb": [
+        [
+          "Toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "General",
+          "Console"
+        ]
+      ],
+      "panel": "Toolbar, Game view and Console",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/GameView.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Play In Editor",
+      "breadcrumb": [
+        [
+          "Level Editor toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "Output Log"
+        ]
+      ],
+      "panel": "Level Editor toolbar and Output Log",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/playing-and-simulating-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": false,
+      "name": "Run Current Scene",
+      "breadcrumb": [
+        [
+          "Run bar",
+          "Run Current Scene (F6)"
+        ],
+        [
+          "Bottom panel",
+          "Output"
+        ]
+      ],
+      "panel": "Run bar and Output panel",
+      "image": "",
+      "notes": "Godot has no direct equivalent for this task. Godot has no built-in purchases. Closest alternative: an official store plugin (e.g. the Google Play Billing plugin) or a premium price on the store page.",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/getting_started/step_by_step/scripting_first_script.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The price and model are clear to players.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Create ▸ Your project ▸ Play.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Create toolbar",
+          "image": "",
+          "see": "The price and model are clear to players."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Store dashboard.",
+          "where": "Store dashboard",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The price and model are clear to players.",
+      "mistakes": [
+        {
+          "problem": "Price hidden.",
+          "fix": "Show what players get for the price."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: One product is defined, or a premium price is set in the store.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Toolbar ▸ Play.",
+          "where": "Toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Toolbar, Game view and Console",
+          "image": "",
+          "see": "One product is defined, or a premium price is set in the store."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in IAP Catalog.",
+          "where": "IAP Catalog",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "One product is defined, or a premium price is set in the store.",
+      "mistakes": [
+        {
+          "problem": "IDs don't match.",
+          "fix": "Use the exact product ID from the store dashboard."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The store page shows your chosen price model.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Level Editor toolbar ▸ Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Level Editor toolbar and Output Log",
+          "image": "",
+          "see": "The store page shows your chosen price model."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Store dashboard.",
+          "where": "Store dashboard",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The store page shows your chosen price model.",
+      "mistakes": [
+        {
+          "problem": "Plugin wrong for store.",
+          "fix": "Enable the subsystem for the platform you ship on."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: Your price model is set on the store.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Run bar ▸ Run Current Scene (F6).",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Run bar and Output panel",
+          "image": "",
+          "see": "Your price model is set on the store."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Store dashboard.",
+          "where": "Store dashboard",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "Your price model is set on the store.",
+      "mistakes": [
+        {
+          "problem": "Mixing too many models.",
+          "fix": "Pick one model to start."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "In Unity, what should you see when “choose a pricing model” works?",
+      "options": [
+        "IDs don't match.",
+        "One product is defined, or a premium price is set in the store.",
+        "The browser opens with the version in the address."
+      ],
+      "correct": 1,
+      "explanation": "Expected result: One product is defined, or a premium price is set in the store.",
+      "review": 3
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you start a test run?",
+      "options": [
+        "Level Editor toolbar ▸ Play",
+        "Toolbar ▸ Play",
+        "Run bar ▸ Run Current Scene (F6)"
+      ],
+      "correct": 0,
+      "explanation": "Unreal: Level Editor toolbar ▸ Play (Play In Editor).",
+      "review": 2
+    },
+    {
+      "type": "order",
+      "prompt": "Put the testing routine in order.",
+      "options": [
+        "Write what you expect to see",
+        "Start a test run",
+        "Compare the result with what you expected",
+        "Change one value and run again"
+      ],
+      "correct": 0,
+      "explanation": "Expect, run, compare, then change one value. Changing one value per run shows which change made the difference.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

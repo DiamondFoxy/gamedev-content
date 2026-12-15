@@ -1,0 +1,307 @@
+{
+  "id": "enemy-ai-behavior-trees-4-s2",
+  "kind": "tutorial",
+  "title": "Tune perception: Test and improve",
+  "parent": "enemy-ai-behavior-trees-4",
+  "order": 2,
+  "what": {
+    "goal": "Test your “tune perception” result and improve one thing.",
+    "why": "Testing straight after you build something shows whether it works the way you planned. Changing one value per run tells you exactly which change made it better.",
+    "result": "A tested tune perception result, plus one improvement you noted.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 8,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Tune perception: Tune perception"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "Play",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "Our Visual Editor has no direct equivalent for this task. Our editor has no perception. Closest alternative: use On Collision with a larger collider as a simple detection zone.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Play mode",
+      "breadcrumb": [
+        [
+          "Toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "General",
+          "Console"
+        ]
+      ],
+      "panel": "Toolbar, Game view and Console",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/GameView.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Play In Editor",
+      "breadcrumb": [
+        [
+          "Level Editor toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "Output Log"
+        ]
+      ],
+      "panel": "Level Editor toolbar and Output Log",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/playing-and-simulating-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "Run Current Scene",
+      "breadcrumb": [
+        [
+          "Run bar",
+          "Run Current Scene (F6)"
+        ],
+        [
+          "Bottom panel",
+          "Output"
+        ]
+      ],
+      "panel": "Run bar and Output panel",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/getting_started/step_by_step/scripting_first_script.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: You can describe how the idea would apply to your project.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Create ▸ Your project ▸ Play.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Create toolbar",
+          "image": "",
+          "see": "You can describe how the idea would apply to your project."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Inspector.",
+          "where": "Inspector",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You can describe how the idea would apply to your project.",
+      "mistakes": [
+        {
+          "problem": "Skipping the idea.",
+          "fix": "Try it in Unity, Unreal or Godot using their tabs."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The enemy notices you only inside its cone with clear line of sight.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Toolbar ▸ Play.",
+          "where": "Toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Toolbar, Game view and Console",
+          "image": "",
+          "see": "The enemy notices you only inside its cone with clear line of sight."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Scene view ▸ Gizmos.",
+          "where": "Scene view ▸ Gizmos",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The enemy notices you only inside its cone with clear line of sight.",
+      "mistakes": [
+        {
+          "problem": "Sees through walls.",
+          "fix": "Add the Linecast obstacle check."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The enemy senses you only within the cone.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Level Editor toolbar ▸ Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Level Editor toolbar and Output Log",
+          "image": "",
+          "see": "The enemy senses you only within the cone."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Details panel ▸ AI Perception ▸ Senses Config.",
+          "where": "Details panel ▸ AI Perception ▸ Senses Config",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The enemy senses you only within the cone.",
+      "mistakes": [
+        {
+          "problem": "Never senses.",
+          "fix": "Tick Detect Neutrals / set affiliation, or the player won't be seen."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The enemy sees you only in front and in range.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Run bar ▸ Run Current Scene (F6).",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Run bar and Output panel",
+          "image": "",
+          "see": "The enemy sees you only in front and in range."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Script editor.",
+          "where": "Script editor",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The enemy sees you only in front and in range.",
+      "mistakes": [
+        {
+          "problem": "Ray hits the enemy itself.",
+          "fix": "Add the enemy to the ray's exceptions."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "In Unreal, what should you see when “tune perception” works?",
+      "options": [
+        "Never senses.",
+        "The falling cube stops on the floor cube.",
+        "The enemy senses you only within the cone."
+      ],
+      "correct": 2,
+      "explanation": "Expected result: The enemy senses you only within the cone.",
+      "review": 3
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you start a test run?",
+      "options": [
+        "Toolbar ▸ Play",
+        "Run bar ▸ Run Current Scene (F6)",
+        "Level Editor toolbar ▸ Play"
+      ],
+      "correct": 1,
+      "explanation": "Godot: Run bar ▸ Run Current Scene (F6) (Run Current Scene).",
+      "review": 2
+    },
+    {
+      "type": "order",
+      "prompt": "Put the testing routine in order.",
+      "options": [
+        "Write what you expect to see",
+        "Start a test run",
+        "Compare the result with what you expected",
+        "Change one value and run again"
+      ],
+      "correct": 0,
+      "explanation": "Expect, run, compare, then change one value. Changing one value per run shows which change made the difference.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

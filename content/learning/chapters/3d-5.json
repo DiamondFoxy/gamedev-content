@@ -1,0 +1,245 @@
+{
+  "id": "3d-5",
+  "kind": "chapter",
+  "title": "Collectibles",
+  "parent": "3d",
+  "order": 12,
+  "what": {
+    "goal": "Make a pickup trigger that counts without blocking the player.",
+    "why": "An overlap trigger can record a pickup without blocking the player.",
+    "result": "Pickups you walk through that increase a counter.",
+    "image": "",
+    "difficulty": "Medium",
+    "minutes": 15,
+    "reward": {
+      "xp": 50,
+      "gems": 25
+    },
+    "prerequisites": [
+      "Physics"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "On Collision node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Top-down collector"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "On Collision",
+          "Add node"
+        ]
+      ],
+      "panel": "Create and Node list",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Is Trigger",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Sphere Collider",
+          "Is Trigger"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "OverlapAllDynamic",
+      "breadcrumb": [
+        [
+          "Details panel",
+          "Collision",
+          "Collision Presets",
+          "OverlapAllDynamic"
+        ]
+      ],
+      "panel": "Details panel",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "Area3D",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "Area3D"
+        ],
+        [
+          "Node dock",
+          "Signals",
+          "body_entered"
+        ]
+      ],
+      "panel": "Scene dock and Node dock",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open Top-down collector.",
+          "where": "Create ▸ Top-down collector",
+          "image": ""
+        },
+        {
+          "action": "Wire On Collision → Add Score and Destroy.",
+          "where": "Node ▸ On Collision ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Play.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Items count and disappear.",
+      "mistakes": [
+        {
+          "problem": "Counts twice.",
+          "fix": "Destroy on pickup."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Tick Is Trigger on the pickup.",
+          "where": "Inspector ▸ Sphere Collider ▸ Is Trigger",
+          "image": ""
+        },
+        {
+          "action": "Use OnTriggerEnter.",
+          "where": "Code editor",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "void OnTriggerEnter(Collider other)\n{\n    if (!other.CompareTag(\"Player\")) return;\n    Pickups.collected++;\n    Destroy(gameObject);\n}"
+          }
+        },
+        {
+          "action": "Play.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You walk through and the count rises.",
+      "mistakes": [
+        {
+          "problem": "No event.",
+          "fix": "One of the two needs a Rigidbody or CharacterController."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Set the pickup's collision to OverlapAllDynamic.",
+          "where": "Details panel ▸ Collision ▸ Collision Presets",
+          "image": ""
+        },
+        {
+          "action": "Handle On Component Begin Overlap.",
+          "where": "Details panel ▸ Events ▸ On Component Begin Overlap",
+          "image": ""
+        },
+        {
+          "action": "Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Walk through and count.",
+      "mistakes": [
+        {
+          "problem": "Blocks the player.",
+          "fix": "Use an overlap preset."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Make the pickup an Area3D.",
+          "where": "Scene dock ▸ + ▸ Area3D",
+          "image": ""
+        },
+        {
+          "action": "Connect body_entered and count.",
+          "where": "Node dock ▸ Signals ▸ body_entered ▸ Connect",
+          "image": ""
+        },
+        {
+          "action": "Run.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "Walk through and count.",
+      "mistakes": [
+        {
+          "problem": "Never fires.",
+          "fix": "Check Monitoring is on."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Which collider type counts a pickup without blocking?",
+      "options": [
+        "A wall that always blocks passage",
+        "A camera",
+        "A trigger that detects overlap"
+      ],
+      "correct": 2,
+      "explanation": "An overlap trigger can record a pickup without blocking the player.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Is Trigger?",
+      "options": [
+        "Project ▸ Right-click ▸ Create ▸ Material",
+        "Inspector ▸ Sphere Collider ▸ Is Trigger",
+        "Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script"
+      ],
+      "correct": 1,
+      "explanation": "Unity: Inspector ▸ Sphere Collider ▸ Is Trigger. It is in the Inspector.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "Make the pickup an Area3D.",
+        "Connect body_entered and count.",
+        "Run."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. Make the pickup an Area3D. 2. Connect body_entered and count. 3. Run.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

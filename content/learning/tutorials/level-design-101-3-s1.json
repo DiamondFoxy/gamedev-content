@@ -1,0 +1,253 @@
+{
+  "id": "level-design-101-3-s1",
+  "kind": "tutorial",
+  "title": "Measure traversal: Measure traversal",
+  "parent": "level-design-101-3",
+  "order": 1,
+  "what": {
+    "goal": "Measure the player's jump distance and height and build gaps that fit them.",
+    "why": "If gaps don't match the player's abilities, levels feel unfair. Measurements turn guesswork into rules.",
+    "result": "A note with max jump distance and height, and a test gap at each size.",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 11,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Guide player attention"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Jump node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Jump",
+          "Add node"
+        ],
+        [
+          "Inspector",
+          "Jump height"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Grid snapping",
+      "breadcrumb": [
+        [
+          "Scene view",
+          "Toolbar",
+          "Grid and Snap"
+        ],
+        [
+          "Inspector",
+          "Transform",
+          "Position"
+        ]
+      ],
+      "panel": "Scene view and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Measure tool",
+      "breadcrumb": [
+        [
+          "Viewport",
+          "View Mode",
+          "Top"
+        ],
+        [
+          "Viewport",
+          "Middle-mouse drag"
+        ]
+      ],
+      "panel": "Level viewport",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": true,
+      "name": "Ruler",
+      "breadcrumb": [
+        [
+          "2D viewport",
+          "Toolbar",
+          "Ruler Mode (R)"
+        ]
+      ],
+      "panel": "2D viewport",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://docs.godotengine.org/en/4.3/tutorials/editor/inspector_dock.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Note the Jump height and Move value.",
+          "where": "Inspector ▸ Jump height",
+          "image": ""
+        },
+        {
+          "action": "Place tiles at increasing gaps.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Play and find the largest gap you can clear.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You know the largest gap and highest ledge.",
+      "mistakes": [
+        {
+          "problem": "Gaps set by eye.",
+          "fix": "Count tiles."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Place blocks 2, 3, 4 and 5 units apart.",
+          "where": "Inspector ▸ Transform ▸ Position",
+          "image": ""
+        },
+        {
+          "action": "Play and try each gap.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Log the jump apex in code.",
+          "where": "Code editor",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "float apex;\nvoid Update() { apex = Mathf.Max(apex, transform.position.y); }"
+          }
+        },
+        {
+          "action": "Write down the max distance and height.",
+          "where": "Your notes",
+          "image": ""
+        }
+      ],
+      "check": "You have measured limits.",
+      "mistakes": [
+        {
+          "problem": "Speed changes later.",
+          "fix": "Re-measure after changing speed or gravity."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "In an orthographic view, middle-mouse drag to measure distances.",
+          "where": "Viewport ▸ Middle-mouse drag",
+          "image": ""
+        },
+        {
+          "action": "Place platforms at 200, 300, 400 cm gaps.",
+          "where": "Details panel ▸ Transform",
+          "image": ""
+        },
+        {
+          "action": "Play and test each gap.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You know which gaps work.",
+      "mistakes": [
+        {
+          "problem": "Mixing cm and m.",
+          "fix": "Unreal units are centimetres."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Use Ruler Mode to measure gaps.",
+          "where": "2D viewport ▸ Toolbar ▸ Ruler Mode (R)",
+          "image": ""
+        },
+        {
+          "action": "Place platforms at increasing gaps.",
+          "where": "2D viewport",
+          "image": ""
+        },
+        {
+          "action": "Run and test.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "You know the largest clearable gap.",
+      "mistakes": [
+        {
+          "problem": "Gap too tight.",
+          "fix": "Leave a small safety margin."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "truefalse",
+      "prompt": "True or false: you should re-measure jumps after changing gravity or speed.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 0,
+      "explanation": "Gravity and speed change how far the player can jump.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Grid snapping?",
+      "options": [
+        "Inspector ▸ Transform ▸ Position",
+        "Inspector ▸ Audio Source ▸ Pitch",
+        "Hierarchy ▸ Right-click ▸ 3D Object ▸ Cube"
+      ],
+      "correct": 0,
+      "explanation": "Unity: Inspector ▸ Transform ▸ Position. It is in the Scene view and Inspector.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "Use Ruler Mode to measure gaps.",
+        "Place platforms at increasing gaps.",
+        "Run and test."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. Use Ruler Mode to measure gaps. 2. Place platforms at increasing gaps. 3. Run and test.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,268 @@
+{
+  "id": "mobile-game-development-1-s1",
+  "kind": "tutorial",
+  "title": "Design touch input: Design touch input",
+  "parent": "mobile-game-development-1",
+  "order": 1,
+  "what": {
+    "goal": "Add on-screen touch buttons for move and jump with thumb-sized hit areas.",
+    "why": "Touch has no keys. Big, well-placed buttons make mobile controls feel good.",
+    "result": "Left/right and jump buttons at least 48 dp wide that work on a phone.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 7,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "None"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Button node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Button",
+          "Add node"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "On Click",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "On-Screen Button",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Right-click",
+          "UI",
+          "Button - TextMeshPro"
+        ],
+        [
+          "Inspector",
+          "Add Component",
+          "On-Screen Button"
+        ]
+      ],
+      "panel": "Hierarchy and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.11/manual/OnScreen.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Touch Interface",
+      "breadcrumb": [
+        [
+          "Edit",
+          "Project Settings",
+          "Engine",
+          "Input",
+          "Mobile",
+          "Default Touch Interface"
+        ]
+      ],
+      "panel": "Project Settings",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-touch-interface-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "TouchScreenButton",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "TouchScreenButton"
+        ],
+        [
+          "Project",
+          "Project Settings",
+          "Input Devices",
+          "Pointing",
+          "Emulate Touch From Mouse"
+        ]
+      ],
+      "panel": "Scene dock and Project Settings",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_touchscreenbutton.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add Button nodes for left, right and jump.",
+          "where": "Node ▸ Button ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Connect On Click to Move / Jump.",
+          "where": "Choose output ▸ Choose input ▸ Connect nodes",
+          "image": ""
+        },
+        {
+          "action": "Play on a phone or in the phone layout.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Buttons are easy to hit with a thumb.",
+      "mistakes": [
+        {
+          "problem": "Buttons too small.",
+          "fix": "Make them at least 48 dp."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create a UI Button for Jump.",
+          "where": "Hierarchy ▸ Right-click ▸ UI ▸ Button - TextMeshPro",
+          "image": ""
+        },
+        {
+          "action": "Add On-Screen Button and set Control Path to <Keyboard>/space.",
+          "where": "Inspector ▸ Add Component ▸ On-Screen Button",
+          "image": ""
+        },
+        {
+          "action": "Add an On-Screen Stick for movement.",
+          "where": "Inspector ▸ Add Component ▸ On-Screen Stick",
+          "image": ""
+        },
+        {
+          "action": "Test with the Device Simulator.",
+          "where": "Window ▸ General ▸ Device Simulator",
+          "image": ""
+        }
+      ],
+      "check": "Touching the buttons moves and jumps.",
+      "mistakes": [
+        {
+          "problem": "Buttons don't scale.",
+          "fix": "Set Canvas Scaler to Scale With Screen Size."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Set Default Touch Interface (e.g. DefaultVirtualJoysticks).",
+          "where": "Edit ▸ Project Settings ▸ Engine ▸ Input ▸ Mobile",
+          "image": ""
+        },
+        {
+          "action": "Tick Always Show Touch Interface to test on desktop.",
+          "where": "Edit ▸ Project Settings ▸ Engine ▸ Input ▸ Mobile",
+          "image": ""
+        },
+        {
+          "action": "Play in Mobile Preview.",
+          "where": "Play ▸ ⋮ ▸ Mobile Preview ES3.1",
+          "image": ""
+        }
+      ],
+      "check": "Virtual joysticks control the character.",
+      "mistakes": [
+        {
+          "problem": "Joysticks don't show on PC.",
+          "fix": "Tick Always Show Touch Interface."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add TouchScreenButton nodes and set Action to ui_left, ui_right, ui_accept.",
+          "where": "Scene dock ▸ + ▸ TouchScreenButton",
+          "image": ""
+        },
+        {
+          "action": "Give each a Texture Normal and a Shape.",
+          "where": "Inspector ▸ Texture Normal / Shape",
+          "image": ""
+        },
+        {
+          "action": "Turn on Emulate Touch From Mouse to test on PC.",
+          "where": "Project ▸ Project Settings ▸ Input Devices ▸ Pointing",
+          "image": ""
+        },
+        {
+          "action": "Run.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "Touch buttons trigger the actions.",
+      "mistakes": [
+        {
+          "problem": "Nothing happens.",
+          "fix": "Set the button's Action to an Input Map action."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What's a good minimum touch target size?",
+      "options": [
+        "About 48 dp",
+        "8 px",
+        "Half the screen"
+      ],
+      "correct": 0,
+      "explanation": "48 dp fits most thumbs.",
+      "review": 2
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find On-Screen Button?",
+      "options": [
+        "Hierarchy ▸ EventSystem",
+        "Inspector ▸ TextMeshPro ▸ Font Size",
+        "Inspector ▸ Add Component ▸ On-Screen Button"
+      ],
+      "correct": 2,
+      "explanation": "Unity: Inspector ▸ Add Component ▸ On-Screen Button. It is in the Hierarchy and Inspector.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "Add TouchScreenButton nodes and set Action to ui_left, ui_right, ui_accept.",
+        "Give each a Texture Normal and a Shape.",
+        "Turn on Emulate Touch From Mouse to test on PC.",
+        "Run."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. Add TouchScreenButton nodes and set Action to ui_left, ui_right, ui_accept. 2. Give each a Texture Normal and a Shape. 3. Turn on Emulate Touch From Mouse to test on PC. 4. Run.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

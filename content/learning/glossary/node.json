@@ -1,0 +1,224 @@
+{
+  "id": "node",
+  "kind": "glossary",
+  "title": "Node",
+  "parent": "Engines",
+  "order": 27,
+  "what": {
+    "goal": "A building block in a Godot scene.",
+    "why": "Godot builds everything from nodes. Choosing the right node type gives you the behaviour you need for free.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Component",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Add Component"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "Unity's building blocks are components.",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Component",
+      "breadcrumb": [
+        [
+          "Components",
+          "Add"
+        ]
+      ],
+      "panel": "Components panel",
+      "image": "",
+      "notes": "Unreal's building blocks are components inside Actors.",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "Node",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+"
+        ]
+      ],
+      "panel": "Scene dock",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/getting_started/step_by_step/nodes_and_scenes.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open the Node list.",
+          "where": "Create ▸ Node",
+          "image": ""
+        },
+        {
+          "action": "Pick a block.",
+          "where": "Node ▸ dropdown",
+          "image": ""
+        },
+        {
+          "action": "Click Add node.",
+          "where": "Add node",
+          "image": ""
+        }
+      ],
+      "check": "A node appears in the graph.",
+      "mistakes": [
+        {
+          "problem": "Wrong block.",
+          "fix": "Events start, actions do."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Select a GameObject.",
+          "where": "Hierarchy",
+          "image": ""
+        },
+        {
+          "action": "Click Add Component.",
+          "where": "Inspector ▸ Add Component",
+          "image": ""
+        },
+        {
+          "action": "Search for a component.",
+          "where": "Add Component ▸ search",
+          "image": ""
+        }
+      ],
+      "check": "The component appears.",
+      "mistakes": [
+        {
+          "problem": "Expecting nodes.",
+          "fix": "Unity uses components on GameObjects."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Open an Actor Blueprint.",
+          "where": "Content Browser",
+          "image": ""
+        },
+        {
+          "action": "Click Add in Components.",
+          "where": "Components ▸ Add",
+          "image": ""
+        },
+        {
+          "action": "Pick a component.",
+          "where": "Components ▸ search",
+          "image": ""
+        }
+      ],
+      "check": "The component appears in the tree.",
+      "mistakes": [
+        {
+          "problem": "Wrong parent.",
+          "fix": "Drag it under the right component."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Click + in the Scene dock.",
+          "where": "Scene dock ▸ +",
+          "image": ""
+        },
+        {
+          "action": "Search for a node type.",
+          "where": "Create New Node ▸ search",
+          "image": ""
+        },
+        {
+          "action": "Click Create.",
+          "where": "Create New Node ▸ Create",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "var sprite := Sprite2D.new()\nadd_child(sprite)"
+      },
+      "check": "The node appears in the tree.",
+      "mistakes": [
+        {
+          "problem": "Wrong parent.",
+          "fix": "Select the parent before adding."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a node?",
+      "options": [
+        "Copying relevant state between network participants.",
+        "An object whose movement is simulated by the physics engine.",
+        "A building block in a Godot scene."
+      ],
+      "correct": 2,
+      "explanation": "Node: A building block in a Godot scene.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In our Visual Editor, where do you find Node?",
+      "options": [
+        "Create ▸ Your project ▸ Inspector",
+        "Create ▸ Your project ▸ Node",
+        "Create ▸ Your project ▸ Node ▸ On Start ▸ Add node"
+      ],
+      "correct": 1,
+      "explanation": "Our editor: Create ▸ Your project ▸ Node. It is in the Node list.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "unity-2d-starter-path-3-s1",
+    "unreal-engine-5-blueprints-1-s1",
+    "godot-4-fundamentals-1-s1",
+    "enemy-ai-behavior-trees-4-s1",
+    "mobile-game-development-4-s1",
+    "2d-5"
+  ]
+}

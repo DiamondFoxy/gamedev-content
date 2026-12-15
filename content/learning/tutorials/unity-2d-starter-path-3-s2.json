@@ -1,0 +1,315 @@
+{
+  "id": "unity-2d-starter-path-3-s2",
+  "kind": "tutorial",
+  "title": "Collectible Coins & Prefabs: Test and improve",
+  "parent": "unity-2d-starter-path-3",
+  "order": 2,
+  "what": {
+    "goal": "Test your “make a collectible coin” result and improve one thing.",
+    "why": "Testing straight after you build something shows whether it works the way you planned. Changing one value per run tells you exactly which change made it better.",
+    "result": "A tested make a collectible coin result, plus one improvement you noted.",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 7,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Collectible Coins & Prefabs: Make a collectible coin"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Play",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Play mode",
+      "breadcrumb": [
+        [
+          "Toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "General",
+          "Console"
+        ]
+      ],
+      "panel": "Toolbar, Game view and Console",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/GameView.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Play In Editor",
+      "breadcrumb": [
+        [
+          "Level Editor toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "Output Log"
+        ]
+      ],
+      "panel": "Level Editor toolbar and Output Log",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/playing-and-simulating-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "Run Current Scene",
+      "breadcrumb": [
+        [
+          "Run bar",
+          "Run Current Scene (F6)"
+        ],
+        [
+          "Bottom panel",
+          "Output"
+        ]
+      ],
+      "panel": "Run bar and Output panel",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/getting_started/step_by_step/scripting_first_script.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: Each coin adds 1 once and then disappears.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Create ▸ Your project ▸ Play.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Create toolbar",
+          "image": "",
+          "see": "Each coin adds 1 once and then disappears."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Choose output ▸ Choose input ▸ Connect nodes.",
+          "where": "Choose output ▸ Choose input ▸ Connect nodes",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Each coin adds 1 once and then disappears.",
+      "mistakes": [
+        {
+          "problem": "The score keeps rising.",
+          "fix": "Connect Destroy so the coin can only be collected once."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: Touching a coin logs a higher score once and removes that coin.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Toolbar ▸ Play.",
+          "where": "Toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Toolbar, Game view and Console",
+          "image": "",
+          "see": "Touching a coin logs a higher score once and removes that coin."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Hierarchy ▸ drag ▸ Project window.",
+          "where": "Hierarchy ▸ drag ▸ Project window",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Touching a coin logs a higher score once and removes that coin.",
+      "mistakes": [
+        {
+          "problem": "OnTriggerEnter2D never runs.",
+          "fix": "Tick Is Trigger on the coin and make sure the Player has a Rigidbody 2D."
+        },
+        {
+          "problem": "Nothing happens on touch.",
+          "fix": "Set the Player's Tag to Player."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: Each coin disappears and adds score once.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Level Editor toolbar ▸ Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Level Editor toolbar and Output Log",
+          "image": "",
+          "see": "Each coin disappears and adds score once."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Details panel ▸ Events ▸ On Component Begin Overlap.",
+          "where": "Details panel ▸ Events ▸ On Component Begin Overlap",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Each coin disappears and adds score once.",
+      "mistakes": [
+        {
+          "problem": "The overlap never fires.",
+          "fix": "Set the sphere's Collision Presets to OverlapAllDynamic and keep Generate Overlap Events on."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: Coins vanish when touched and emit collected once.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Run bar ▸ Run Current Scene (F6).",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Run bar and Output panel",
+          "image": "",
+          "see": "Coins vanish when touched and emit collected once."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Scene dock ▸ Instantiate Child Scene (chain icon).",
+          "where": "Scene dock ▸ Instantiate Child Scene (chain icon)",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "Coins vanish when touched and emit collected once.",
+      "mistakes": [
+        {
+          "problem": "body_entered never fires.",
+          "fix": "Check the Coin's Collision Mask includes the player's layer."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "In Godot, what should you see when “make a collectible coin” works?",
+      "options": [
+        "body_entered never fires.",
+        "Coins vanish when touched and emit collected once.",
+        "Health reads first."
+      ],
+      "correct": 1,
+      "explanation": "Expected result: Coins vanish when touched and emit collected once.",
+      "review": 3
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you start a test run?",
+      "options": [
+        "Toolbar ▸ Play",
+        "Create ▸ Your project ▸ Play",
+        "Level Editor toolbar ▸ Play"
+      ],
+      "correct": 0,
+      "explanation": "Unity: Toolbar ▸ Play (Play mode).",
+      "review": 2
+    },
+    {
+      "type": "order",
+      "prompt": "Put the testing routine in order.",
+      "options": [
+        "Write what you expect to see",
+        "Start a test run",
+        "Compare the result with what you expected",
+        "Change one value and run again"
+      ],
+      "correct": 0,
+      "explanation": "Expect, run, compare, then change one value. Changing one value per run shows which change made the difference.",
+      "review": 1
+    }
+  ],
+  "practice": {
+    "label": "Practise in Code Practice: Collect a coin",
+    "to": "/code-lab?track=unity&exercise=unity-2"
+  },
+  "links": []
+}

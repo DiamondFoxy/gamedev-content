@@ -1,0 +1,297 @@
+{
+  "id": "godot-4-fundamentals-2-s1",
+  "kind": "tutorial",
+  "title": "Connect a signal: Connect a signal",
+  "parent": "godot-4-fundamentals-2",
+  "order": 1,
+  "what": {
+    "goal": "Connect a Button's pressed signal so pressing it changes a Label.",
+    "why": "Signals let nodes tell each other something happened without tight coupling. Buttons, timers and areas all use them.",
+    "result": "A button that updates a label every time you press it.",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 9,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Build a node tree"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Button node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Button",
+          "Add node"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Show Text",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list and graph",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "On Click ()",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Right-click",
+          "UI",
+          "Button - TextMeshPro"
+        ],
+        [
+          "Inspector",
+          "Button",
+          "On Click ()",
+          "+"
+        ]
+      ],
+      "panel": "Hierarchy and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/script-Button.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "On Clicked",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Add",
+          "User Interface",
+          "Widget Blueprint"
+        ],
+        [
+          "Details panel",
+          "Events",
+          "On Clicked"
+        ]
+      ],
+      "panel": "Widget Designer and Graph",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/umg-ui-designer-quick-start-guide-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "pressed signal",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "Button"
+        ],
+        [
+          "Node dock",
+          "Signals",
+          "pressed",
+          "Connect"
+        ]
+      ],
+      "panel": "Scene dock and Node dock",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/getting_started/step_by_step/signals.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add a Button and a Show Text node.",
+          "where": "Node ▸ Button ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Add On Click and connect it to Show Text.",
+          "where": "Choose output ▸ Choose input ▸ Connect nodes",
+          "image": ""
+        },
+        {
+          "action": "Press Play and click.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "nodes",
+        "text": "On Click → Show Text (\"Pressed!\")"
+      },
+      "check": "Clicking shows the text.",
+      "mistakes": [
+        {
+          "problem": "Nothing happens.",
+          "fix": "Connect On Click to the action."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create a Button.",
+          "where": "Hierarchy ▸ Right-click ▸ UI ▸ Button - TextMeshPro",
+          "image": ""
+        },
+        {
+          "action": "Write a method that changes a label.",
+          "where": "Project ▸ Create ▸ Scripting ▸ MonoBehaviour Script",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "using TMPro;\nusing UnityEngine;\n\npublic class Counter : MonoBehaviour\n{\n    [SerializeField] TMP_Text label;\n    int count;\n    public void Press() => label.text = $\"Pressed {++count}\";\n}"
+          }
+        },
+        {
+          "action": "Add an On Click () entry and pick Counter.Press.",
+          "where": "Inspector ▸ Button ▸ On Click () ▸ +",
+          "image": ""
+        },
+        {
+          "action": "Press Play and click.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Each click increases the number on the label.",
+      "mistakes": [
+        {
+          "problem": "Press isn't in the list.",
+          "fix": "Make the method public and drag the object with Counter into the slot."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create a Widget Blueprint with a Button and a Text.",
+          "where": "Content Browser ▸ Add ▸ User Interface ▸ Widget Blueprint",
+          "image": ""
+        },
+        {
+          "action": "Select the Button and click + next to On Clicked.",
+          "where": "Details panel ▸ Events ▸ On Clicked",
+          "image": "",
+          "code": {
+            "lang": "blueprint",
+            "text": "On Clicked (Button) → Set Text (Text = \"Pressed\")"
+          }
+        },
+        {
+          "action": "Add the widget to the viewport on BeginPlay.",
+          "where": "Level Blueprint ▸ Create Widget ▸ Add to Viewport",
+          "image": ""
+        },
+        {
+          "action": "Play and click.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Clicking changes the text.",
+      "mistakes": [
+        {
+          "problem": "Mouse can't click.",
+          "fix": "Set Show Mouse Cursor on the Player Controller."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add a Button and a Label under a Control.",
+          "where": "Scene dock ▸ + ▸ Button",
+          "image": ""
+        },
+        {
+          "action": "Select the Button and connect pressed to the root script.",
+          "where": "Node dock ▸ Signals ▸ pressed ▸ Connect",
+          "image": "",
+          "see": "A green connection icon appears next to the function."
+        },
+        {
+          "action": "Change the label in the new function.",
+          "where": "Script editor",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "var count := 0\n\nfunc _on_button_pressed():\n\tcount += 1\n\t$Label.text = \"Pressed %d\" % count"
+          }
+        },
+        {
+          "action": "Run and click.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "Each press increases the number on the label.",
+      "mistakes": [
+        {
+          "problem": "Function never runs.",
+          "fix": "The function name must match the one created by Connect."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What does a signal do?",
+      "options": [
+        "Tells other nodes that something happened",
+        "Draws a sprite",
+        "Saves the scene"
+      ],
+      "correct": 0,
+      "explanation": "Signals announce events like pressed or body_entered.",
+      "review": 2
+    },
+    {
+      "type": "location",
+      "prompt": "In our Visual Editor, where do you find Button node?",
+      "options": [
+        "Create ▸ Your project ▸ Node ▸ If ▸ Add node",
+        "Create ▸ Your project ▸ Node ▸ Button ▸ Add node",
+        "Create ▸ Your project ▸ Play"
+      ],
+      "correct": 1,
+      "explanation": "Our editor: Create ▸ Your project ▸ Node ▸ Button ▸ Add node. It is in the Node list and graph.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unity steps in order.",
+      "options": [
+        "Create a Button.",
+        "Write a method that changes a label.",
+        "Add an On Click () entry and pick Counter.Press.",
+        "Press Play and click."
+      ],
+      "correct": 0,
+      "explanation": "In Unity: 1. Create a Button. 2. Write a method that changes a label. 3. Add an On Click () entry and pick Counter.Press. 4. Press Play and click.",
+      "review": 1
+    }
+  ],
+  "practice": {
+    "label": "Practise in Code Practice: Connect a signal",
+    "to": "/code-lab?track=godot&exercise=godot-2"
+  },
+  "links": []
+}

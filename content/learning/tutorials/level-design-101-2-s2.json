@@ -1,0 +1,307 @@
+{
+  "id": "level-design-101-2-s2",
+  "kind": "tutorial",
+  "title": "Guide player attention: Test and improve",
+  "parent": "level-design-101-2",
+  "order": 2,
+  "what": {
+    "goal": "Test your “guide the player's attention” result and improve one thing.",
+    "why": "Testing straight after you build something shows whether it works the way you planned. Changing one value per run tells you exactly which change made it better.",
+    "result": "A tested guide the player's attention result, plus one improvement you noted.",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 6,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Guide player attention: Guide the player's attention"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Play",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Play mode",
+      "breadcrumb": [
+        [
+          "Toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "General",
+          "Console"
+        ]
+      ],
+      "panel": "Toolbar, Game view and Console",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/GameView.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Play In Editor",
+      "breadcrumb": [
+        [
+          "Level Editor toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "Output Log"
+        ]
+      ],
+      "panel": "Level Editor toolbar and Output Log",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/playing-and-simulating-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "Run Current Scene",
+      "breadcrumb": [
+        [
+          "Run bar",
+          "Run Current Scene (F6)"
+        ],
+        [
+          "Bottom panel",
+          "Output"
+        ]
+      ],
+      "panel": "Run bar and Output panel",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/getting_started/step_by_step/scripting_first_script.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The tester heads to the goal without help.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Create ▸ Your project ▸ Play.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Create toolbar",
+          "image": "",
+          "see": "The tester heads to the goal without help."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Scene preview.",
+          "where": "Scene preview",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The tester heads to the goal without help.",
+      "mistakes": [
+        {
+          "problem": "Everything is bright.",
+          "fix": "Only the goal should stand out."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: Testers head straight for the light.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Toolbar ▸ Play.",
+          "where": "Toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Toolbar, Game view and Console",
+          "image": "",
+          "see": "Testers head straight for the light."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Hierarchy ▸ 3D Object ▸ Cylinder.",
+          "where": "Hierarchy ▸ 3D Object ▸ Cylinder",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Testers head straight for the light.",
+      "mistakes": [
+        {
+          "problem": "Light too weak.",
+          "fix": "Darken the surroundings so it stands out."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: Testers find the goal.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Level Editor toolbar ▸ Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Level Editor toolbar and Output Log",
+          "image": "",
+          "see": "Testers find the goal."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Place Actors ▸ Shapes ▸ Cylinder.",
+          "where": "Place Actors ▸ Shapes ▸ Cylinder",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Testers find the goal.",
+      "mistakes": [
+        {
+          "problem": "Light not visible.",
+          "fix": "Build lighting or use movable lights."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: Testers find the goal.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Run bar ▸ Run Current Scene (F6).",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Run bar and Output panel",
+          "image": "",
+          "see": "Testers find the goal."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Scene dock ▸ + ▸ CSGCylinder3D.",
+          "where": "Scene dock ▸ + ▸ CSGCylinder3D",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "Testers find the goal.",
+      "mistakes": [
+        {
+          "problem": "Light too small.",
+          "fix": "Increase Omni Range."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "In Unreal, what should you see when “guide the player's attention” works?",
+      "options": [
+        "Testers find the goal.",
+        "Light not visible.",
+        "You know the top cost on the device."
+      ],
+      "correct": 0,
+      "explanation": "Expected result: Testers find the goal.",
+      "review": 3
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you start a test run?",
+      "options": [
+        "Run bar ▸ Run Current Scene (F6)",
+        "Toolbar ▸ Play",
+        "Level Editor toolbar ▸ Play"
+      ],
+      "correct": 0,
+      "explanation": "Godot: Run bar ▸ Run Current Scene (F6) (Run Current Scene).",
+      "review": 2
+    },
+    {
+      "type": "order",
+      "prompt": "Put the testing routine in order.",
+      "options": [
+        "Write what you expect to see",
+        "Start a test run",
+        "Compare the result with what you expected",
+        "Change one value and run again"
+      ],
+      "correct": 0,
+      "explanation": "Expect, run, compare, then change one value. Changing one value per run shows which change made the difference.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

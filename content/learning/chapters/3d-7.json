@@ -1,0 +1,258 @@
+{
+  "id": "3d-7",
+  "kind": "chapter",
+  "title": "Lighting and UI",
+  "parent": "3d",
+  "order": 14,
+  "what": {
+    "goal": "Place a key light near the goal and show a coins counter in the HUD.",
+    "why": "Light shapes how objects look. The HUD shows information such as health or collectibles.",
+    "result": "A lit goal and a HUD reading Coins: 0/5.",
+    "image": "",
+    "difficulty": "Hard",
+    "minutes": 15,
+    "reward": {
+      "xp": 100,
+      "gems": 50
+    },
+    "prerequisites": [
+      "Simple enemy"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Score Label node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Score Label",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Point Light + UI Text",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Right-click",
+          "Light",
+          "Point Light"
+        ],
+        [
+          "Hierarchy",
+          "Right-click",
+          "UI",
+          "Text - TextMeshPro"
+        ]
+      ],
+      "panel": "Hierarchy",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Point Light + Widget",
+      "breadcrumb": [
+        [
+          "Quickly Add to the Project",
+          "Place Actors",
+          "Lights",
+          "Point Light"
+        ],
+        [
+          "Content Browser",
+          "Add",
+          "User Interface",
+          "Widget Blueprint"
+        ]
+      ],
+      "panel": "Place Actors and Content Browser",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "OmniLight3D + Label",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "OmniLight3D"
+        ],
+        [
+          "Scene dock",
+          "+",
+          "Label"
+        ]
+      ],
+      "panel": "Scene dock",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add a Score Label.",
+          "where": "Node ▸ Score Label ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Place a bright item near the goal.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Play.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Score is visible; goal stands out.",
+      "mistakes": [
+        {
+          "problem": "HUD covers the action.",
+          "fix": "Keep it in a corner."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Add a Point Light at the goal.",
+          "where": "Hierarchy ▸ Right-click ▸ Light ▸ Point Light",
+          "image": ""
+        },
+        {
+          "action": "Add a HUD text.",
+          "where": "Hierarchy ▸ Right-click ▸ UI ▸ Text - TextMeshPro",
+          "image": ""
+        },
+        {
+          "action": "Update it.",
+          "where": "Code editor",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "hud.text = $\"Coins: {count}/{total}\";"
+          }
+        }
+      ],
+      "check": "Lit goal and correct counter.",
+      "mistakes": [
+        {
+          "problem": "Light too dim.",
+          "fix": "Raise Intensity or Range."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Place a Point Light at the goal.",
+          "where": "Quickly Add to the Project ▸ Place Actors ▸ Lights ▸ Point Light",
+          "image": ""
+        },
+        {
+          "action": "Make a HUD widget with Coins text.",
+          "where": "Content Browser ▸ Add ▸ User Interface ▸ Widget Blueprint",
+          "image": ""
+        },
+        {
+          "action": "Add to Viewport on BeginPlay.",
+          "where": "Event Graph ▸ Create Widget ▸ Add to Viewport",
+          "image": ""
+        }
+      ],
+      "check": "Lit goal and counter.",
+      "mistakes": [
+        {
+          "problem": "Widget missing.",
+          "fix": "Call Add to Viewport."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add an OmniLight3D at the goal.",
+          "where": "Scene dock ▸ + ▸ OmniLight3D",
+          "image": ""
+        },
+        {
+          "action": "Add a CanvasLayer + Label.",
+          "where": "Scene dock ▸ + ▸ Label",
+          "image": ""
+        },
+        {
+          "action": "Update it.",
+          "where": "Script editor",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "$HUD/Label.text = \"Coins: %d/%d\" % [count, total]"
+          }
+        }
+      ],
+      "check": "Lit goal and counter.",
+      "mistakes": [
+        {
+          "problem": "Label in 3D.",
+          "fix": "Put it in a CanvasLayer."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Where do players see the coin count?",
+      "options": [
+        "The mesh index buffer",
+        "The HUD",
+        "In the project settings"
+      ],
+      "correct": 1,
+      "explanation": "Light shapes how objects look. The HUD shows information such as health or collectibles.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Point Light + Widget?",
+      "options": [
+        "Quickly Add to the Project ▸ Place Actors ▸ Lights ▸ Point Light",
+        "Details panel ▸ Physics ▸ Simulate Physics",
+        "Details panel ▸ Collision ▸ Collision Presets ▸ OverlapAllDynamic"
+      ],
+      "correct": 0,
+      "explanation": "Unreal: Quickly Add to the Project ▸ Place Actors ▸ Lights ▸ Point Light. It is in the Place Actors and Content Browser.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these our Visual Editor steps in order.",
+      "options": [
+        "Add a Score Label.",
+        "Place a bright item near the goal.",
+        "Play."
+      ],
+      "correct": 0,
+      "explanation": "In our Visual Editor: 1. Add a Score Label. 2. Place a bright item near the goal. 3. Play.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

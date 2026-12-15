@@ -1,0 +1,229 @@
+{
+  "id": "particle",
+  "kind": "glossary",
+  "title": "Particle",
+  "parent": "Art",
+  "order": 30,
+  "what": {
+    "goal": "A small visual element used in a larger effect.",
+    "why": "Particles add sparks, dust and magic that make actions feel alive.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "Feedback",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Play Sound",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "Our editor has no particle system. Closest alternative: sound and text feedback.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Particle System",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Right-click",
+          "Effects",
+          "Particle System"
+        ]
+      ],
+      "panel": "Hierarchy and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/Built-inParticleSystem.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Niagara System",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Add",
+          "FX",
+          "Niagara System"
+        ]
+      ],
+      "panel": "Content Browser",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/overview-of-niagara-effects-for-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "GPUParticles2D",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "GPUParticles2D"
+        ]
+      ],
+      "panel": "Scene dock",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/tutorials/2d/particle_systems_2d.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add Play Sound and Show Text.",
+          "where": "Node ▸ Play Sound ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Wire them to the event.",
+          "where": "Choose output ▸ Choose input ▸ Connect nodes",
+          "image": ""
+        },
+        {
+          "action": "Play",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The event feels rewarding.",
+      "mistakes": [
+        {
+          "problem": "No feedback.",
+          "fix": "Connect it to the event."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create a Particle System.",
+          "where": "Hierarchy ▸ Right-click ▸ Effects ▸ Particle System",
+          "image": ""
+        },
+        {
+          "action": "Adjust Emission and Shape.",
+          "where": "Inspector ▸ Particle System",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "sparks.Play();"
+      },
+      "check": "Particles emit.",
+      "mistakes": [
+        {
+          "problem": "Effect loops forever.",
+          "fix": "Untick Looping for bursts."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create a Niagara System.",
+          "where": "Content Browser ▸ Add ▸ FX ▸ Niagara System",
+          "image": ""
+        },
+        {
+          "action": "Pick a template emitter.",
+          "where": "Niagara wizard",
+          "image": ""
+        },
+        {
+          "action": "Drag it into the level.",
+          "where": "Viewport",
+          "image": ""
+        }
+      ],
+      "check": "Particles play.",
+      "mistakes": [
+        {
+          "problem": "Nothing visible.",
+          "fix": "Check the emitter is enabled."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add GPUParticles2D.",
+          "where": "Scene dock ▸ + ▸ GPUParticles2D",
+          "image": ""
+        },
+        {
+          "action": "Add a New ParticleProcessMaterial.",
+          "where": "Inspector ▸ Process Material",
+          "image": ""
+        },
+        {
+          "action": "Run the scene.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "Particles emit.",
+      "mistakes": [
+        {
+          "problem": "Nothing visible.",
+          "fix": "Add a process material."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a particle?",
+      "options": [
+        "The part of a display clear of cutouts and system gestures.",
+        "A small visual element used in a larger effect.",
+        "A saved collection of objects or nodes."
+      ],
+      "correct": 1,
+      "explanation": "Particle: A small visual element used in a larger effect.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Niagara System?",
+      "options": [
+        "Content Browser ▸ Import",
+        "Content Browser ▸ Add ▸ FX ▸ Niagara System",
+        "Components ▸ Add ▸ Box Collision"
+      ],
+      "correct": 1,
+      "explanation": "Unreal: Content Browser ▸ Add ▸ FX ▸ Niagara System. It is in the Content Browser.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "shaders-vfx-3-s1",
+    "shaders-vfx-4-s1"
+  ]
+}

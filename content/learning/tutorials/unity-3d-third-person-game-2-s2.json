@@ -1,0 +1,311 @@
+{
+  "id": "unity-3d-third-person-game-2-s2",
+  "kind": "tutorial",
+  "title": "Orbit a camera: Test and improve",
+  "parent": "unity-3d-third-person-game-2",
+  "order": 2,
+  "what": {
+    "goal": "Test your “orbit a camera” result and improve one thing.",
+    "why": "Testing straight after you build something shows whether it works the way you planned. Changing one value per run tells you exactly which change made it better.",
+    "result": "A tested orbit a camera result, plus one improvement you noted.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 6,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Orbit a camera: Orbit a camera"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "Play",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "Our Visual Editor has no direct equivalent for this task. Our editor's camera is fixed. Closest alternative: design the level to fit the fixed view.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Play mode",
+      "breadcrumb": [
+        [
+          "Toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "General",
+          "Console"
+        ]
+      ],
+      "panel": "Toolbar, Game view and Console",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/GameView.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Play In Editor",
+      "breadcrumb": [
+        [
+          "Level Editor toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "Output Log"
+        ]
+      ],
+      "panel": "Level Editor toolbar and Output Log",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/playing-and-simulating-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "Run Current Scene",
+      "breadcrumb": [
+        [
+          "Run bar",
+          "Run Current Scene (F6)"
+        ],
+        [
+          "Bottom panel",
+          "Output"
+        ]
+      ],
+      "panel": "Run bar and Output panel",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/getting_started/step_by_step/scripting_first_script.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The whole level is visible.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Create ▸ Your project ▸ Play.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Create toolbar",
+          "image": "",
+          "see": "The whole level is visible."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Scene preview.",
+          "where": "Scene preview",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The whole level is visible.",
+      "mistakes": [
+        {
+          "problem": "Level off-screen.",
+          "fix": "Move tiles into view."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The camera orbits with the mouse and follows the player.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Toolbar ▸ Play.",
+          "where": "Toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Toolbar, Game view and Console",
+          "image": "",
+          "see": "The camera orbits with the mouse and follows the player."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Inspector ▸ CinemachineCamera ▸ Tracking Target.",
+          "where": "Inspector ▸ CinemachineCamera ▸ Tracking Target",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The camera orbits with the mouse and follows the player.",
+      "mistakes": [
+        {
+          "problem": "Camera doesn't respond to mouse.",
+          "fix": "Add a Cinemachine Input Axis Controller component."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The camera orbits with the mouse.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Level Editor toolbar ▸ Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Level Editor toolbar and Output Log",
+          "image": "",
+          "see": "The camera orbits with the mouse."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Event Graph.",
+          "where": "Event Graph",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The camera orbits with the mouse.",
+      "mistakes": [
+        {
+          "problem": "Camera clips walls.",
+          "fix": "Keep Do Collision Test on."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The camera orbits and stays behind walls.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Run bar ▸ Run Current Scene (F6).",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Run bar and Output panel",
+          "image": "",
+          "see": "The camera orbits and stays behind walls."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Script editor ▸ Input.mouse_mode = Input.MOUSE_MODE_CAPTURED.",
+          "where": "Script editor ▸ Input.mouse_mode = Input.MOUSE_MODE_CAPTURED",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The camera orbits and stays behind walls.",
+      "mistakes": [
+        {
+          "problem": "Camera flips.",
+          "fix": "Clamp the vertical rotation."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "In Godot, what should you see when “orbit a camera” works?",
+      "options": [
+        "Camera flips.",
+        "The camera orbits and stays behind walls.",
+        "The Output shows health dropping by 10."
+      ],
+      "correct": 1,
+      "explanation": "Expected result: The camera orbits and stays behind walls.",
+      "review": 3
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you start a test run?",
+      "options": [
+        "Level Editor toolbar ▸ Play",
+        "Toolbar ▸ Play",
+        "Run bar ▸ Run Current Scene (F6)"
+      ],
+      "correct": 1,
+      "explanation": "Unity: Toolbar ▸ Play (Play mode).",
+      "review": 2
+    },
+    {
+      "type": "order",
+      "prompt": "Put the testing routine in order.",
+      "options": [
+        "Write what you expect to see",
+        "Start a test run",
+        "Compare the result with what you expected",
+        "Change one value and run again"
+      ],
+      "correct": 0,
+      "explanation": "Expect, run, compare, then change one value. Changing one value per run shows which change made the difference.",
+      "review": 1
+    }
+  ],
+  "practice": {
+    "label": "Practise in Code Practice: Follow the player",
+    "to": "/code-lab?track=unity&exercise=unity-4"
+  },
+  "links": []
+}

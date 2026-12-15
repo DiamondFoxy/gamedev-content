@@ -1,0 +1,223 @@
+{
+  "id": "replication",
+  "kind": "glossary",
+  "title": "Replication",
+  "parent": "Programming",
+  "order": 36,
+  "what": {
+    "goal": "Copying relevant state between network participants.",
+    "why": "Replication keeps every player's view of the game in sync.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "Shared values",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Inspector"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "Our editor is single-player. Closest alternative: plan which values would be shared.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "NetworkVariable",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Add Component",
+          "NetworkObject"
+        ]
+      ],
+      "panel": "Inspector and Code editor",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "unreal": {
+      "available": true,
+      "name": "Replicated variable",
+      "breadcrumb": [
+        [
+          "Details panel",
+          "Replication",
+          "Replicated"
+        ]
+      ],
+      "panel": "Details panel",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/replicate-actor-properties-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "MultiplayerSynchronizer",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "MultiplayerSynchronizer"
+        ]
+      ],
+      "panel": "Scene dock and Replication panel",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_multiplayersynchronizer.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "List values all players must see.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Note who updates them.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Play",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You know what would be replicated.",
+      "mistakes": [
+        {
+          "problem": "Replicating everything.",
+          "fix": "Only shared state."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Add a NetworkObject.",
+          "where": "Inspector ▸ Add Component ▸ NetworkObject",
+          "image": ""
+        },
+        {
+          "action": "Use NetworkVariable for shared values.",
+          "where": "Code editor",
+          "image": ""
+        },
+        {
+          "action": "Test with Host + Client.",
+          "where": "NetworkManager",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "public NetworkVariable<int> score = new();"
+      },
+      "check": "Values sync to clients.",
+      "mistakes": [
+        {
+          "problem": "Client writes.",
+          "fix": "Write on the server."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Tick Replicates on the actor.",
+          "where": "Class Defaults ▸ Replication ▸ Replicates",
+          "image": ""
+        },
+        {
+          "action": "Set a variable to Replicated.",
+          "where": "Details panel ▸ Replication",
+          "image": ""
+        },
+        {
+          "action": "Play as Listen Server.",
+          "where": "Play ▸ ⋮ ▸ Net Mode",
+          "image": ""
+        }
+      ],
+      "check": "Values sync.",
+      "mistakes": [
+        {
+          "problem": "Actor not replicated.",
+          "fix": "Tick Replicates."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add a MultiplayerSynchronizer.",
+          "where": "Scene dock ▸ + ▸ MultiplayerSynchronizer",
+          "image": ""
+        },
+        {
+          "action": "Add properties.",
+          "where": "Bottom panel ▸ Replication",
+          "image": ""
+        },
+        {
+          "action": "Run two instances.",
+          "where": "Debug ▸ Customize Run Instances…",
+          "image": ""
+        }
+      ],
+      "check": "Properties sync.",
+      "mistakes": [
+        {
+          "problem": "Property missing.",
+          "fix": "Add it in the Replication panel."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a replication?",
+      "options": [
+        "A line test that finds what its path intersects.",
+        "Copying relevant state between network participants.",
+        "A problem introduced after a change."
+      ],
+      "correct": 1,
+      "explanation": "Replication: Copying relevant state between network participants.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find NetworkVariable?",
+      "options": [
+        "Inspector ▸ Transform",
+        "Inspector ▸ Box Collider 2D ▸ Is Trigger",
+        "Inspector ▸ Add Component ▸ NetworkObject"
+      ],
+      "correct": 2,
+      "explanation": "Unity: Inspector ▸ Add Component ▸ NetworkObject. It is in the Inspector and Code editor.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "multiplayer-basics-2-s1"
+  ]
+}

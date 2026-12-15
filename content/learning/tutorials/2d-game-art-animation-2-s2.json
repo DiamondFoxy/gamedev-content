@@ -1,0 +1,307 @@
+{
+  "id": "2d-game-art-animation-2-s2",
+  "kind": "tutorial",
+  "title": "Plan keyframes: Test and improve",
+  "parent": "2d-game-art-animation-2",
+  "order": 2,
+  "what": {
+    "goal": "Test your “plan keyframes for a jump” result and improve one thing.",
+    "why": "Testing straight after you build something shows whether it works the way you planned. Changing one value per run tells you exactly which change made it better.",
+    "result": "A tested plan keyframes for a jump result, plus one improvement you noted.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 6,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Plan keyframes: Plan keyframes for a jump"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "Play",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "Our Visual Editor has no direct equivalent for this task. Our editor has no keyframe timeline. Closest alternative: draw the four key poses on paper and test the timing by changing Jump height.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Play mode",
+      "breadcrumb": [
+        [
+          "Toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "General",
+          "Console"
+        ]
+      ],
+      "panel": "Toolbar, Game view and Console",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/GameView.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Play In Editor",
+      "breadcrumb": [
+        [
+          "Level Editor toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "Output Log"
+        ]
+      ],
+      "panel": "Level Editor toolbar and Output Log",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/playing-and-simulating-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "Run Current Scene",
+      "breadcrumb": [
+        [
+          "Run bar",
+          "Run Current Scene (F6)"
+        ],
+        [
+          "Bottom panel",
+          "Output"
+        ]
+      ],
+      "panel": "Run bar and Output panel",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/getting_started/step_by_step/scripting_first_script.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: You can point to each pose's moment in the jump.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Create ▸ Your project ▸ Play.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Create toolbar",
+          "image": "",
+          "see": "You can point to each pose's moment in the jump."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Inspector ▸ Jump height.",
+          "where": "Inspector ▸ Jump height",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You can point to each pose's moment in the jump.",
+      "mistakes": [
+        {
+          "problem": "No anticipation.",
+          "fix": "Add a short crouch before take-off."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The four poses play in order.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Toolbar ▸ Play.",
+          "where": "Toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Toolbar, Game view and Console",
+          "image": "",
+          "see": "The four poses play in order."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Animation window ▸ Record.",
+          "where": "Animation window ▸ Record",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The four poses play in order.",
+      "mistakes": [
+        {
+          "problem": "Keys change everything.",
+          "fix": "Turn off Record when you are done."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The jump plays with clear key poses.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Level Editor toolbar ▸ Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Level Editor toolbar and Output Log",
+          "image": "",
+          "see": "The jump plays with clear key poses."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Flipbook editor ▸ Viewport.",
+          "where": "Flipbook editor ▸ Viewport",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The jump plays with clear key poses.",
+      "mistakes": [
+        {
+          "problem": "Frames in the wrong order.",
+          "fix": "Reorder keyframes in the Details list."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The key poses play in order.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Run bar ▸ Run Current Scene (F6).",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Run bar and Output panel",
+          "image": "",
+          "see": "The key poses play in order."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Inspector ▸ key icon.",
+          "where": "Inspector ▸ key icon",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The key poses play in order.",
+      "mistakes": [
+        {
+          "problem": "Keys aren't added.",
+          "fix": "Select the AnimationPlayer first so the key icons appear."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "In Godot, what should you see when “plan keyframes for a jump” works?",
+      "options": [
+        "Keys aren't added.",
+        "The capsule walks on the floor.",
+        "The key poses play in order."
+      ],
+      "correct": 2,
+      "explanation": "Expected result: The key poses play in order.",
+      "review": 3
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you start a test run?",
+      "options": [
+        "Toolbar ▸ Play",
+        "Level Editor toolbar ▸ Play",
+        "Run bar ▸ Run Current Scene (F6)"
+      ],
+      "correct": 0,
+      "explanation": "Unity: Toolbar ▸ Play (Play mode).",
+      "review": 2
+    },
+    {
+      "type": "order",
+      "prompt": "Put the testing routine in order.",
+      "options": [
+        "Write what you expect to see",
+        "Start a test run",
+        "Compare the result with what you expected",
+        "Change one value and run again"
+      ],
+      "correct": 0,
+      "explanation": "Expect, run, compare, then change one value. Changing one value per run shows which change made the difference.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

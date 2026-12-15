@@ -1,0 +1,235 @@
+{
+  "id": "your-first-game-jam-1-s1",
+  "kind": "tutorial",
+  "title": "Scope a weekend game: Scope a weekend game",
+  "parent": "your-first-game-jam-1",
+  "order": 1,
+  "what": {
+    "goal": "Write a one-page plan with one mechanic, one level and a must/nice list that fits 48 hours.",
+    "why": "Most jam games fail by being too big. A tiny scope you finish beats a big one you don't.",
+    "result": "A one-page plan with must-haves you can build by Saturday night.",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 7,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "None"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Template",
+      "breadcrumb": [
+        [
+          "Create",
+          "Platformer"
+        ],
+        [
+          "Create",
+          "Top-down collector"
+        ],
+        [
+          "Create",
+          "Clicker"
+        ]
+      ],
+      "panel": "Create",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Template",
+      "breadcrumb": [
+        [
+          "Unity Hub",
+          "New project",
+          "Universal 2D"
+        ]
+      ],
+      "panel": "Unity Hub",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Template",
+      "breadcrumb": [
+        [
+          "Unreal Project Browser",
+          "Games",
+          "Third Person"
+        ]
+      ],
+      "panel": "Project Browser",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "New Project",
+      "breadcrumb": [
+        [
+          "Project Manager",
+          "Create"
+        ]
+      ],
+      "panel": "Project Manager",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Pick the closest template.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Write must-haves (3) and nice-to-haves.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Build the first must-have and Play.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You have a plan and a running start.",
+      "mistakes": [
+        {
+          "problem": "Too many must-haves.",
+          "fix": "Keep three."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Start from a template.",
+          "where": "Unity Hub ▸ New project ▸ Universal 2D",
+          "image": ""
+        },
+        {
+          "action": "Write the one-page plan.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Build the core mechanic first.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Core mechanic is playable on day one.",
+      "mistakes": [
+        {
+          "problem": "Starting with menus.",
+          "fix": "Build the mechanic first."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Start from a template.",
+          "where": "Unreal Project Browser ▸ Games ▸ Third Person",
+          "image": ""
+        },
+        {
+          "action": "Write the plan.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Build the core mechanic first.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Core mechanic works on day one.",
+      "mistakes": [
+        {
+          "problem": "Huge open world.",
+          "fix": "One small level."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Create a new project.",
+          "where": "Project Manager ▸ Create",
+          "image": ""
+        },
+        {
+          "action": "Write the plan.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Build the core mechanic first.",
+          "where": "Run bar ▸ Run Project (F5)",
+          "image": ""
+        }
+      ],
+      "check": "Core mechanic works on day one.",
+      "mistakes": [
+        {
+          "problem": "New tools mid-jam.",
+          "fix": "Use what you know."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What should a jam plan focus on?",
+      "options": [
+        "One mechanic and one small level",
+        "Many levels and a story",
+        "Online multiplayer"
+      ],
+      "correct": 0,
+      "explanation": "Small scope gets finished.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you find New Project?",
+      "options": [
+        "Scene dock ▸ + ▸ CharacterBody3D",
+        "Project Manager ▸ Create",
+        "Scene dock ▸ + ▸ SpringArm3D"
+      ],
+      "correct": 1,
+      "explanation": "Godot: Project Manager ▸ Create. It is in the Project Manager.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unreal steps in order.",
+      "options": [
+        "Start from a template.",
+        "Write the plan.",
+        "Build the core mechanic first."
+      ],
+      "correct": 0,
+      "explanation": "In Unreal: 1. Start from a template. 2. Write the plan. 3. Build the core mechanic first.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

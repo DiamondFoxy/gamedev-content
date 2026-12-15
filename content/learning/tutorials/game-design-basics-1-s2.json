@@ -1,0 +1,311 @@
+{
+  "id": "game-design-basics-1-s2",
+  "kind": "tutorial",
+  "title": "Core loops: Test and improve",
+  "parent": "game-design-basics-1",
+  "order": 2,
+  "what": {
+    "goal": "Test your “design a core loop” result and improve one thing.",
+    "why": "Testing straight after you build something shows whether it works the way you planned. Changing one value per run tells you exactly which change made it better.",
+    "result": "A tested design a core loop result, plus one improvement you noted.",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 5,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Core loops: Design a core loop"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Play",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Play mode",
+      "breadcrumb": [
+        [
+          "Toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "General",
+          "Console"
+        ]
+      ],
+      "panel": "Toolbar, Game view and Console",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/GameView.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Play In Editor",
+      "breadcrumb": [
+        [
+          "Level Editor toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "Output Log"
+        ]
+      ],
+      "panel": "Level Editor toolbar and Output Log",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/playing-and-simulating-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "Run Current Scene",
+      "breadcrumb": [
+        [
+          "Run bar",
+          "Run Current Scene (F6)"
+        ],
+        [
+          "Bottom panel",
+          "Output"
+        ]
+      ],
+      "panel": "Run bar and Output panel",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/getting_started/step_by_step/scripting_first_script.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: One action gives a clear reward you can repeat.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Create ▸ Your project ▸ Play.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Create toolbar",
+          "image": "",
+          "see": "One action gives a clear reward you can repeat."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Node ▸ On Click ▸ Add node.",
+          "where": "Node ▸ On Click ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "One action gives a clear reward you can repeat.",
+      "mistakes": [
+        {
+          "problem": "The loop has no goal.",
+          "fix": "Add a target score so the player knows what to aim for."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: You can describe the loop in one line and play it.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Toolbar ▸ Play.",
+          "where": "Toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Toolbar, Game view and Console",
+          "image": "",
+          "see": "You can describe the loop in one line and play it."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Inspector ▸ Add Component.",
+          "where": "Inspector ▸ Add Component",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You can describe the loop in one line and play it.",
+      "mistakes": [
+        {
+          "problem": "The prototype keeps growing.",
+          "fix": "Cut anything that isn't the verb, the goal or the reward."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The loop is playable with gray shapes.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Level Editor toolbar ▸ Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Level Editor toolbar and Output Log",
+          "image": "",
+          "see": "The loop is playable with gray shapes."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Quickly Add to the Project ▸ Place Actors ▸ Shapes ▸ Cube.",
+          "where": "Quickly Add to the Project ▸ Place Actors ▸ Shapes ▸ Cube",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The loop is playable with gray shapes.",
+      "mistakes": [
+        {
+          "problem": "Time goes into art.",
+          "fix": "Use plain shapes until the loop is fun."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The loop is playable with plain shapes.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Run bar ▸ Run Current Scene (F6).",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Run bar and Output panel",
+          "image": "",
+          "see": "The loop is playable with plain shapes."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Scene dock ▸ Instantiate Child Scene.",
+          "where": "Scene dock ▸ Instantiate Child Scene",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The loop is playable with plain shapes.",
+      "mistakes": [
+        {
+          "problem": "No reward.",
+          "fix": "Show the score so the reward is visible."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "In Unreal, what should you see when “design a core loop” works?",
+      "options": [
+        "Time goes into art.",
+        "The loop is playable with gray shapes.",
+        "The printed health drops by 10 each press."
+      ],
+      "correct": 1,
+      "explanation": "Expected result: The loop is playable with gray shapes.",
+      "review": 3
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you start a test run?",
+      "options": [
+        "Toolbar ▸ Play",
+        "Level Editor toolbar ▸ Play",
+        "Run bar ▸ Run Current Scene (F6)"
+      ],
+      "correct": 2,
+      "explanation": "Godot: Run bar ▸ Run Current Scene (F6) (Run Current Scene).",
+      "review": 2
+    },
+    {
+      "type": "order",
+      "prompt": "Put the testing routine in order.",
+      "options": [
+        "Write what you expect to see",
+        "Start a test run",
+        "Compare the result with what you expected",
+        "Change one value and run again"
+      ],
+      "correct": 0,
+      "explanation": "Expect, run, compare, then change one value. Changing one value per run shows which change made the difference.",
+      "review": 1
+    }
+  ],
+  "practice": {
+    "label": "Open Create to prototype",
+    "to": "/create"
+  },
+  "links": []
+}

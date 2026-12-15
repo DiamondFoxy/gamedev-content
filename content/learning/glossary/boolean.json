@@ -1,0 +1,247 @@
+{
+  "id": "boolean",
+  "kind": "glossary",
+  "title": "Boolean",
+  "parent": "Programming",
+  "order": 4,
+  "what": {
+    "goal": "A value that is either true or false.",
+    "why": "Booleans answer yes/no questions like isGrounded or hasKey, which drive most game decisions.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Compare node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Compare",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "bool",
+      "breadcrumb": [
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Scripting",
+          "MonoBehaviour Script"
+        ],
+        [
+          "Inspector",
+          "your script",
+          "checkbox"
+        ]
+      ],
+      "panel": "Code editor and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Boolean variable",
+      "breadcrumb": [
+        [
+          "My Blueprint",
+          "Variables",
+          "+"
+        ],
+        [
+          "Details panel",
+          "Variable Type",
+          "Boolean"
+        ]
+      ],
+      "panel": "My Blueprint and Details",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "bool",
+      "breadcrumb": [
+        [
+          "Script editor"
+        ],
+        [
+          "Inspector",
+          "Script Variables"
+        ]
+      ],
+      "panel": "Script editor and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add Compare.",
+          "where": "Node ▸ Compare ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Connect it to If.",
+          "where": "Choose output ▸ Choose input ▸ Connect nodes",
+          "image": ""
+        },
+        {
+          "action": "Play",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "If runs only when Compare is true.",
+      "mistakes": [
+        {
+          "problem": "Wrong branch.",
+          "fix": "Check the comparison."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Declare a bool field.",
+          "where": "Code editor",
+          "image": ""
+        },
+        {
+          "action": "See it as a checkbox in the Inspector.",
+          "where": "Inspector ▸ your script",
+          "image": ""
+        },
+        {
+          "action": "Use it in an if.",
+          "where": "Code editor",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "[SerializeField] bool hasKey;\nif (hasKey) OpenDoor();"
+      },
+      "check": "The checkbox toggles behaviour.",
+      "mistakes": [
+        {
+          "problem": "Not shown in Inspector.",
+          "fix": "Add [SerializeField]."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Add a variable.",
+          "where": "My Blueprint ▸ Variables ▸ +",
+          "image": ""
+        },
+        {
+          "action": "Set its type to Boolean.",
+          "where": "Details panel ▸ Variable Type",
+          "image": ""
+        },
+        {
+          "action": "Use it with a Branch.",
+          "where": "Event Graph ▸ Right-click ▸ Branch",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "blueprint",
+        "text": "Branch (Has Key) → True → Open Door"
+      },
+      "check": "The Branch follows the value.",
+      "mistakes": [
+        {
+          "problem": "Default wrong.",
+          "fix": "Compile, then set Default Value."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add @export var has_key := false.",
+          "where": "Script editor",
+          "image": ""
+        },
+        {
+          "action": "Toggle it in the Inspector.",
+          "where": "Inspector ▸ Script Variables",
+          "image": ""
+        },
+        {
+          "action": "Use it in an if.",
+          "where": "Script editor",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "@export var has_key := false\nif has_key:\n\topen_door()"
+      },
+      "check": "The checkbox changes behaviour.",
+      "mistakes": [
+        {
+          "problem": "Not visible.",
+          "fix": "Add @export."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a boolean?",
+      "options": [
+        "The difference in brightness or color between details.",
+        "A sequence of player actions and outcomes that repeats.",
+        "A value that is either true or false."
+      ],
+      "correct": 2,
+      "explanation": "Boolean: A value that is either true or false.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find bool?",
+      "options": [
+        "Inspector ▸ Button ▸ On Click ()",
+        "Inspector ▸ Sprite Renderer ▸ Color",
+        "Inspector ▸ your script ▸ checkbox"
+      ],
+      "correct": 2,
+      "explanation": "Unity: Inspector ▸ your script ▸ checkbox. It is in the Code editor and Inspector.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "c-for-game-developers-3-s1",
+    "multiplayer-basics-2-s1",
+    "3d-6"
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "2d-game-art-animation-4-s1",
+  "kind": "tutorial",
+  "title": "Review in-engine: Review animation in-engine",
+  "parent": "2d-game-art-animation-4",
+  "order": 1,
+  "what": {
+    "goal": "Play your animation in the real game and fix one timing or scale problem.",
+    "why": "Art that looks good in an art tool can feel wrong in motion. Reviewing it in the game shows its real speed, size and lighting.",
+    "result": "An animation that plays at the right speed and size in the game, with one fix noted.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 13,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Pack sprites"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Play",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar and scene preview",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Animator",
+      "breadcrumb": [
+        [
+          "Window",
+          "Animation",
+          "Animator"
+        ],
+        [
+          "Animation window",
+          "Samples"
+        ]
+      ],
+      "panel": "Animator and Animation windows",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/AnimatorControllers.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Flipbook",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Flipbook"
+        ],
+        [
+          "Details panel",
+          "Frames Per Second"
+        ]
+      ],
+      "panel": "Flipbook editor Details",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": true,
+      "name": "SpriteFrames speed",
+      "breadcrumb": [
+        [
+          "Bottom panel",
+          "SpriteFrames",
+          "Speed (FPS)"
+        ]
+      ],
+      "panel": "SpriteFrames panel",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/tutorials/2d/2d_sprite_animation.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Press Play and watch the character move.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Change Move or Jump value if motion feels off.",
+          "where": "Inspector ▸ Move value",
+          "image": ""
+        },
+        {
+          "action": "Play again and compare.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Motion and art feel in sync.",
+      "mistakes": [
+        {
+          "problem": "Feet slide.",
+          "fix": "Lower Move value to match the walk cycle."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Press Play and watch the Game view.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Adjust a clip's Speed in the Animator state.",
+          "where": "Window ▸ Animation ▸ Animator ▸ select state ▸ Speed",
+          "image": ""
+        },
+        {
+          "action": "Play again.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The animation speed matches the movement speed.",
+      "mistakes": [
+        {
+          "problem": "Edits in Play mode are lost.",
+          "fix": "Stop Play mode before editing."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Play and watch the character.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Change Frames Per Second in the Flipbook.",
+          "where": "Flipbook editor ▸ Details ▸ Frames Per Second",
+          "image": ""
+        },
+        {
+          "action": "Play again.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The flipbook timing feels right in play.",
+      "mistakes": [
+        {
+          "problem": "Sprite too small.",
+          "fix": "Check Pixels Per Unit on the sprites."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Run and watch the animation.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        },
+        {
+          "action": "Change the animation's FPS.",
+          "where": "Bottom panel ▸ SpriteFrames ▸ Speed (FPS)",
+          "image": ""
+        },
+        {
+          "action": "Run again.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "Timing matches the movement.",
+      "mistakes": [
+        {
+          "problem": "Animation doesn't loop.",
+          "fix": "Turn on Loop for the animation."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "truefalse",
+      "prompt": "True or false: if an animation looks right in the art tool, it will look right in the game.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 1,
+      "explanation": "Speed, size and lighting in the game can change how it reads.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Animator?",
+      "options": [
+        "Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script",
+        "Window ▸ Animation ▸ Animator",
+        "File ▸ Build Profiles ▸ Scene List"
+      ],
+      "correct": 1,
+      "explanation": "Unity: Window ▸ Animation ▸ Animator. It is in the Animator and Animation windows.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "Run and watch the animation.",
+        "Change the animation's FPS.",
+        "Run again."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. Run and watch the animation. 2. Change the animation's FPS. 3. Run again.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

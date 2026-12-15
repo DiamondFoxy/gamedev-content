@@ -1,0 +1,251 @@
+{
+  "id": "ui-ux-for-games-2-s1",
+  "kind": "tutorial",
+  "title": "Establish hierarchy: Establish visual hierarchy",
+  "parent": "ui-ux-for-games-2",
+  "order": 1,
+  "what": {
+    "goal": "Make the most important HUD value (health) the largest and highest-contrast item.",
+    "why": "Players glance at the HUD mid-action. Hierarchy tells them where to look first.",
+    "result": "A HUD where health is read first, score second.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 9,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Map a player task"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Health Bar node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Health Bar",
+          "Add node"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Score Label",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Canvas",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Right-click",
+          "UI",
+          "Slider"
+        ],
+        [
+          "Hierarchy",
+          "Right-click",
+          "UI",
+          "Text - TextMeshPro"
+        ]
+      ],
+      "panel": "Hierarchy and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Progress Bar",
+      "breadcrumb": [
+        [
+          "Widget Blueprint",
+          "Palette",
+          "Common",
+          "Progress Bar"
+        ]
+      ],
+      "panel": "Widget Designer",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "ProgressBar",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "ProgressBar"
+        ],
+        [
+          "Scene dock",
+          "+",
+          "Label"
+        ]
+      ],
+      "panel": "Scene dock and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add Health Bar and Score Label.",
+          "where": "Node ▸ Health Bar ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Make the health bar larger.",
+          "where": "Inspector ▸ Health Bar value",
+          "image": ""
+        },
+        {
+          "action": "Play and glance at the HUD.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Health is the first thing you notice.",
+      "mistakes": [
+        {
+          "problem": "Everything same size.",
+          "fix": "Make one item clearly dominant."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Add a health Slider and a score text.",
+          "where": "Hierarchy ▸ Right-click ▸ UI ▸ Slider",
+          "image": ""
+        },
+        {
+          "action": "Make health larger and higher contrast.",
+          "where": "Inspector ▸ Rect Transform / Image ▸ Color",
+          "image": ""
+        },
+        {
+          "action": "Play and glance.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Health reads first.",
+      "mistakes": [
+        {
+          "problem": "Low contrast.",
+          "fix": "Use light on dark or dark on light."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Add a Progress Bar and a Text.",
+          "where": "Widget Blueprint ▸ Palette ▸ Common ▸ Progress Bar",
+          "image": ""
+        },
+        {
+          "action": "Make the bar larger and higher contrast.",
+          "where": "Details panel ▸ Appearance",
+          "image": ""
+        },
+        {
+          "action": "Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Health reads first.",
+      "mistakes": [
+        {
+          "problem": "Bar not updating.",
+          "fix": "Bind Percent to health ÷ max."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add a ProgressBar and a Label.",
+          "where": "Scene dock ▸ + ▸ ProgressBar",
+          "image": ""
+        },
+        {
+          "action": "Make the bar larger; increase the label font contrast.",
+          "where": "Inspector ▸ Theme Overrides",
+          "image": ""
+        },
+        {
+          "action": "Run.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "Health reads first.",
+      "mistakes": [
+        {
+          "problem": "Label hard to read.",
+          "fix": "Add an outline in Theme Overrides."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Which HUD item should usually be most prominent?",
+      "options": [
+        "The one players need most often in a hurry (e.g. health)",
+        "The game version",
+        "The credits"
+      ],
+      "correct": 0,
+      "explanation": "Hierarchy follows importance.",
+      "review": 2
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you find ProgressBar?",
+      "options": [
+        "Scene dock ▸ + ▸ StaticBody2D",
+        "Scene dock ▸ + ▸ CharacterBody2D",
+        "Scene dock ▸ + ▸ ProgressBar"
+      ],
+      "correct": 2,
+      "explanation": "Godot: Scene dock ▸ + ▸ ProgressBar. It is in the Scene dock and Inspector.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unreal steps in order.",
+      "options": [
+        "Add a Progress Bar and a Text.",
+        "Make the bar larger and higher contrast.",
+        "Play."
+      ],
+      "correct": 0,
+      "explanation": "In Unreal: 1. Add a Progress Bar and a Text. 2. Make the bar larger and higher contrast. 3. Play.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

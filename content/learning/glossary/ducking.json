@@ -1,0 +1,236 @@
+{
+  "id": "ducking",
+  "kind": "glossary",
+  "title": "Ducking",
+  "parent": "Audio",
+  "order": 13,
+  "what": {
+    "goal": "Temporarily lowering one sound when another needs attention.",
+    "why": "Ducking keeps important sounds (dialogue, warnings) clear by lowering music for a moment.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "Play Sound",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Play Sound",
+          "Add node"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "Our editor has no automatic ducking. Closest alternative: lower background sound values.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Duck Volume",
+      "breadcrumb": [
+        [
+          "Window",
+          "Audio",
+          "Audio Mixer"
+        ],
+        [
+          "Audio Mixer",
+          "Music group",
+          "Add Effect",
+          "Duck Volume"
+        ]
+      ],
+      "panel": "Audio Mixer",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/AudioMixer.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Sound Class Mix",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Add",
+          "Audio",
+          "Mix",
+          "Sound Class Mix"
+        ]
+      ],
+      "panel": "Content Browser",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": true,
+      "name": "Compressor sidechain",
+      "breadcrumb": [
+        [
+          "Bottom panel",
+          "Audio",
+          "Music bus",
+          "Add Effect",
+          "Compressor"
+        ]
+      ],
+      "panel": "Audio bus panel",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_audioeffectcompressor.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Lower music volume.",
+          "where": "Inspector ▸ Play Sound value",
+          "image": ""
+        },
+        {
+          "action": "Play an important sound.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Raise music back after.",
+          "where": "Inspector",
+          "image": ""
+        }
+      ],
+      "check": "The important sound is clear.",
+      "mistakes": [
+        {
+          "problem": "Music drowns it.",
+          "fix": "Lower music."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Add Duck Volume to the Music group.",
+          "where": "Audio Mixer ▸ Music ▸ Add Effect ▸ Duck Volume",
+          "image": ""
+        },
+        {
+          "action": "Add Send on SFX/Voice to the Duck Volume.",
+          "where": "Audio Mixer ▸ Voice ▸ Add Effect ▸ Send",
+          "image": ""
+        },
+        {
+          "action": "Tune Threshold and Attenuation.",
+          "where": "Inspector ▸ Duck Volume",
+          "image": ""
+        }
+      ],
+      "check": "Music dips when voice plays.",
+      "mistakes": [
+        {
+          "problem": "No ducking.",
+          "fix": "Set the Send's Receive to the Duck Volume."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create a Sound Mix that lowers SC_Music.",
+          "where": "Content Browser ▸ Add ▸ Audio ▸ Mix",
+          "image": ""
+        },
+        {
+          "action": "Push it when dialogue starts.",
+          "where": "Event Graph ▸ Push Sound Mix Modifier",
+          "image": ""
+        },
+        {
+          "action": "Pop it after.",
+          "where": "Event Graph ▸ Pop Sound Mix Modifier",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "blueprint",
+        "text": "Push Sound Mix Modifier (Mix_Dialogue) … Pop Sound Mix Modifier"
+      },
+      "check": "Music dips during dialogue.",
+      "mistakes": [
+        {
+          "problem": "Never restores.",
+          "fix": "Pop the mix."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add a Compressor to the Music bus.",
+          "where": "Bottom panel ▸ Audio ▸ Music ▸ Add Effect ▸ Compressor",
+          "image": ""
+        },
+        {
+          "action": "Set Sidechain to the Voice bus.",
+          "where": "Inspector ▸ Sidechain",
+          "image": ""
+        },
+        {
+          "action": "Tune Threshold and Ratio.",
+          "where": "Inspector",
+          "image": ""
+        }
+      ],
+      "check": "Music dips when voice plays.",
+      "mistakes": [
+        {
+          "problem": "No effect.",
+          "fix": "Voice must play on the sidechain bus."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a ducking?",
+      "options": [
+        "Temporarily lowering one sound when another needs attention.",
+        "A scheduled checkpoint with a defined outcome.",
+        "The balance between audio sources."
+      ],
+      "correct": 0,
+      "explanation": "Ducking: Temporarily lowering one sound when another needs attention.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you find Compressor sidechain?",
+      "options": [
+        "Bottom panel ▸ Audio ▸ Music bus ▸ Add Effect ▸ Compressor",
+        "Scene dock ▸ + ▸ WorldEnvironment",
+        "Scene dock ▸ + ▸ ColorRect"
+      ],
+      "correct": 0,
+      "explanation": "Godot: Bottom panel ▸ Audio ▸ Music bus ▸ Add Effect ▸ Compressor. It is in the Audio bus panel.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "game-audio-basics-2-s1",
+    "game-audio-basics-1-s1"
+  ]
+}

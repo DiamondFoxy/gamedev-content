@@ -1,0 +1,268 @@
+{
+  "id": "publishing-monetization-4-s1",
+  "kind": "tutorial",
+  "title": "Support players: Support players after launch",
+  "parent": "publishing-monetization-4",
+  "order": 1,
+  "what": {
+    "goal": "Add a way for players to report bugs and include the game version in each report.",
+    "why": "Reports with a version number tell you which build has the bug. Quick replies keep players playing.",
+    "result": "An in-game Report a bug button that opens your support page with the version filled in.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 13,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Choose a pricing model"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Button node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Button",
+          "Add node"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Show Text",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Application.OpenURL",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Right-click",
+          "UI",
+          "Button - TextMeshPro"
+        ],
+        [
+          "Inspector",
+          "Button",
+          "On Click ()"
+        ]
+      ],
+      "panel": "Hierarchy and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Application.OpenURL.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Launch URL",
+      "breadcrumb": [
+        [
+          "Widget Blueprint",
+          "Details panel",
+          "On Clicked"
+        ],
+        [
+          "Event Graph",
+          "Right-click",
+          "Launch URL"
+        ]
+      ],
+      "panel": "Widget Blueprint",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": true,
+      "name": "OS.shell_open",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "Button"
+        ],
+        [
+          "Node dock",
+          "Signals",
+          "pressed"
+        ]
+      ],
+      "panel": "Scene dock and Node dock",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_os.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add a Button and Show Text with your support link.",
+          "where": "Node ▸ Button ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Write the version in the text.",
+          "where": "Inspector ▸ Node text or name",
+          "image": ""
+        },
+        {
+          "action": "Play and click.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Players can see where to report problems.",
+      "mistakes": [
+        {
+          "problem": "No version.",
+          "fix": "Include the version in the text."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Add a Report a bug button.",
+          "where": "Hierarchy ▸ Right-click ▸ UI ▸ Button - TextMeshPro",
+          "image": ""
+        },
+        {
+          "action": "Open your support page with the version.",
+          "where": "Inspector ▸ Button ▸ On Click ()",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "public void Report() =>\n    Application.OpenURL(\"https://example.com/support?version=\" + Application.version);"
+          }
+        },
+        {
+          "action": "Play and click it.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The browser opens with the version in the address.",
+      "mistakes": [
+        {
+          "problem": "Method missing in On Click.",
+          "fix": "Make it public."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Add a Report a bug button to a widget.",
+          "where": "Content Browser ▸ Add ▸ User Interface ▸ Widget Blueprint",
+          "image": ""
+        },
+        {
+          "action": "On Clicked, call Launch URL.",
+          "where": "Event Graph ▸ Right-click ▸ Launch URL",
+          "image": "",
+          "code": {
+            "lang": "blueprint",
+            "text": "On Clicked → Launch URL (\"https://example.com/support?version=\" + Project Version)"
+          }
+        },
+        {
+          "action": "Play and click.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The support page opens.",
+      "mistakes": [
+        {
+          "problem": "No version.",
+          "fix": "Append the project version to the URL."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add a Report a bug Button.",
+          "where": "Scene dock ▸ + ▸ Button",
+          "image": ""
+        },
+        {
+          "action": "Connect pressed and open the URL.",
+          "where": "Node dock ▸ Signals ▸ pressed ▸ Connect",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "func _on_report_pressed():\n\tvar version = ProjectSettings.get_setting(\"application/config/version\")\n\tOS.shell_open(\"https://example.com/support?version=%s\" % version)"
+          }
+        },
+        {
+          "action": "Run and click.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The support page opens with the version.",
+      "mistakes": [
+        {
+          "problem": "Version is empty.",
+          "fix": "Set Application ▸ Config ▸ Version."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Why include the version in bug reports?",
+      "options": [
+        "So you know which build has the bug",
+        "To make the report longer",
+        "Stores require it in every report"
+      ],
+      "correct": 0,
+      "explanation": "The version tells you which build to test.",
+      "review": 2
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Application.OpenURL?",
+      "options": [
+        "Window ▸ Analysis ▸ Profile Analyzer",
+        "File ▸ Build Profiles",
+        "Inspector ▸ Button ▸ On Click ()"
+      ],
+      "correct": 2,
+      "explanation": "Unity: Inspector ▸ Button ▸ On Click (). It is in the Hierarchy and Inspector.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "Add a Report a bug Button.",
+        "Connect pressed and open the URL.",
+        "Run and click."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. Add a Report a bug Button. 2. Connect pressed and open the URL. 3. Run and click.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,226 @@
+{
+  "id": "building-a-game-dev-portfolio-1-s1",
+  "kind": "tutorial",
+  "title": "Select projects: Select your best projects",
+  "parent": "building-a-game-dev-portfolio-1",
+  "order": 1,
+  "what": {
+    "goal": "Pick 3 projects that show different skills and are playable.",
+    "why": "Reviewers look at a few projects briefly. Three strong, varied pieces beat ten unfinished ones.",
+    "result": "A list of 3 projects with the skill each one shows.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 7,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "None"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Projects",
+      "breadcrumb": [
+        [
+          "Create",
+          "Projects"
+        ]
+      ],
+      "panel": "Create",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Build",
+      "breadcrumb": [
+        [
+          "File",
+          "Build Profiles"
+        ]
+      ],
+      "panel": "Build Profiles",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "unreal": {
+      "available": true,
+      "name": "Package",
+      "breadcrumb": [
+        [
+          "Platforms",
+          "Windows",
+          "Package Project"
+        ]
+      ],
+      "panel": "Platforms menu",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "Export",
+      "breadcrumb": [
+        [
+          "Project",
+          "Export…"
+        ]
+      ],
+      "panel": "Export dialog",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open your projects list.",
+          "where": "Create ▸ Projects",
+          "image": ""
+        },
+        {
+          "action": "Pick three that work and differ.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Play each once to confirm.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Three playable, different projects are chosen.",
+      "mistakes": [
+        {
+          "problem": "Picking unfinished work.",
+          "fix": "Only pick playable projects."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "List your projects and the skill each shows.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Open each and build it.",
+          "where": "File ▸ Build Profiles ▸ Build",
+          "image": ""
+        },
+        {
+          "action": "Keep the three best.",
+          "where": "Your notes",
+          "image": ""
+        }
+      ],
+      "check": "Three playable builds.",
+      "mistakes": [
+        {
+          "problem": "Builds fail.",
+          "fix": "Fix or drop that project."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "List projects and skills.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Package each.",
+          "where": "Platforms ▸ Windows ▸ Package Project",
+          "image": ""
+        },
+        {
+          "action": "Keep the three best.",
+          "where": "Your notes",
+          "image": ""
+        }
+      ],
+      "check": "Three playable builds.",
+      "mistakes": [
+        {
+          "problem": "Huge downloads.",
+          "fix": "Prefer video plus a smaller build."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "List projects and skills.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Export each (Web is easy to share).",
+          "where": "Project ▸ Export… ▸ Web",
+          "image": ""
+        },
+        {
+          "action": "Keep the three best.",
+          "where": "Your notes",
+          "image": ""
+        }
+      ],
+      "check": "Three playable exports.",
+      "mistakes": [
+        {
+          "problem": "Missing templates.",
+          "fix": "Editor ▸ Manage Export Templates."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "How many projects should a starter portfolio feature?",
+      "options": [
+        "About three strong, varied ones",
+        "Every project you've ever started",
+        "One unfinished project"
+      ],
+      "correct": 0,
+      "explanation": "Few, strong and varied.",
+      "review": 2
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Build?",
+      "options": [
+        "File ▸ Build Profiles",
+        "Window ▸ Package Manager ▸ Unity Registry ▸ In-App Purchasing",
+        "Hierarchy ▸ Right-click ▸ UI ▸ Button - TextMeshPro"
+      ],
+      "correct": 0,
+      "explanation": "Unity: File ▸ Build Profiles. It is in the Build Profiles.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "List projects and skills.",
+        "Export each (Web is easy to share).",
+        "Keep the three best."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. List projects and skills. 2. Export each (Web is easy to share). 3. Keep the three best.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,246 @@
+{
+  "id": "ui-ux-for-games-3-s1",
+  "kind": "tutorial",
+  "title": "Support input methods: Support several input methods",
+  "parent": "ui-ux-for-games-3",
+  "order": 1,
+  "what": {
+    "goal": "Make your menu work with mouse, keyboard and gamepad.",
+    "why": "Players switch devices. Menus that only work with a mouse block gamepad and keyboard players.",
+    "result": "A menu you can navigate with arrows/D-pad and confirm with Enter/A.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 11,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Establish hierarchy"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "gamepad navigation",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "Our editor has no gamepad navigation. Closest alternative: make sure every Button can also be triggered by a key.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Event System navigation",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "EventSystem"
+        ],
+        [
+          "Inspector",
+          "Button",
+          "Navigation",
+          "Visualize"
+        ]
+      ],
+      "panel": "Hierarchy and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/script-SelectableNavigation.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Set Keyboard Focus",
+      "breadcrumb": [
+        [
+          "Event Graph",
+          "Right-click",
+          "Set User Focus"
+        ],
+        [
+          "Widget Blueprint",
+          "Details panel",
+          "Navigation"
+        ]
+      ],
+      "panel": "Widget Blueprint",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": true,
+      "name": "grab_focus",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Control",
+          "Focus",
+          "Neighbor"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/tutorials/ui/gui_navigation.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open your project.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Apply the alternative described above.",
+          "where": "Inspector",
+          "image": ""
+        },
+        {
+          "action": "Press Play and observe.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You can describe how the idea would apply to your project.",
+      "mistakes": [
+        {
+          "problem": "Skipping the idea.",
+          "fix": "Try it in Unity, Unreal or Godot using their tabs."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Set the EventSystem's First Selected to the Play button.",
+          "where": "Hierarchy ▸ EventSystem ▸ Inspector ▸ First Selected",
+          "image": ""
+        },
+        {
+          "action": "Check Navigation with Visualize.",
+          "where": "Inspector ▸ Button ▸ Navigation ▸ Visualize",
+          "image": ""
+        },
+        {
+          "action": "Play and navigate with arrows and a gamepad.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Arrows and D-pad move focus; Enter/A presses.",
+      "mistakes": [
+        {
+          "problem": "Nothing selected with gamepad.",
+          "fix": "Set First Selected."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "On Construct, focus the Play button.",
+          "where": "Event Graph ▸ Right-click ▸ Set User Focus",
+          "image": ""
+        },
+        {
+          "action": "Check Navigation rules on buttons.",
+          "where": "Widget Blueprint ▸ Details panel ▸ Navigation",
+          "image": ""
+        },
+        {
+          "action": "Play with keyboard and gamepad.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Focus moves with D-pad.",
+      "mistakes": [
+        {
+          "problem": "Input mode stuck on game.",
+          "fix": "Use Set Input Mode Game and UI."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Call grab_focus on the first button.",
+          "where": "Script editor",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "func _ready():\n\t$PlayButton.grab_focus()"
+          }
+        },
+        {
+          "action": "Check Focus Neighbors.",
+          "where": "Inspector ▸ Control ▸ Focus ▸ Neighbor",
+          "image": ""
+        },
+        {
+          "action": "Run with keyboard and gamepad.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "ui_up/ui_down move focus; ui_accept presses.",
+      "mistakes": [
+        {
+          "problem": "No focus outline.",
+          "fix": "Set a focus style in the theme."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What must a gamepad menu have?",
+      "options": [
+        "A focused element at start and clear navigation",
+        "Mouse hover effects only",
+        "Hidden buttons"
+      ],
+      "correct": 0,
+      "explanation": "Without focus, a gamepad can't select anything.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Set Keyboard Focus?",
+      "options": [
+        "Viewport ▸ Console (`) ▸ stat Niagara",
+        "Widget Blueprint ▸ Details panel ▸ Navigation",
+        "Content Browser ▸ Add ▸ Artificial Intelligence ▸ Behavior Tree"
+      ],
+      "correct": 1,
+      "explanation": "Unreal: Widget Blueprint ▸ Details panel ▸ Navigation. It is in the Widget Blueprint.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unity steps in order.",
+      "options": [
+        "Set the EventSystem's First Selected to the Play button.",
+        "Check Navigation with Visualize.",
+        "Play and navigate with arrows and a gamepad."
+      ],
+      "correct": 0,
+      "explanation": "In Unity: 1. Set the EventSystem's First Selected to the Play button. 2. Check Navigation with Visualize. 3. Play and navigate with arrows and a gamepad.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

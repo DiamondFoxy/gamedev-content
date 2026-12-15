@@ -1,0 +1,310 @@
+{
+  "id": "unity-2d-starter-path-1-s1",
+  "kind": "tutorial",
+  "title": "Setting Up Your First 2D Scene: Make a player stand on the ground",
+  "parent": "unity-2d-starter-path-1",
+  "order": 1,
+  "what": {
+    "goal": "Make a 2D scene where a player sprite lands and stands on a ground platform.",
+    "why": "Every 2D game starts with something visible that obeys physics. Separating the picture (sprite) from the solid shape (collider) is the idea you will reuse in every level.",
+    "result": "A scene with a player square that falls and stops on a ground bar when you press Play.",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 7,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "None"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Collider node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Platformer"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Collider",
+          "Add node"
+        ]
+      ],
+      "panel": "Create toolbar, Node list and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Box Collider 2D",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Right-click",
+          "2D Object",
+          "Sprites",
+          "Square"
+        ],
+        [
+          "Inspector",
+          "Add Component",
+          "Box Collider 2D"
+        ]
+      ],
+      "panel": "Hierarchy and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/2d-physics/collider/box-collider/box-collider-2d-reference.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Box Collision",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Add",
+          "Blueprint Class",
+          "Actor"
+        ],
+        [
+          "Components",
+          "Add",
+          "Box Collision"
+        ]
+      ],
+      "panel": "Content Browser, Components and Details",
+      "image": "",
+      "notes": "Unreal has no built-in 2D template in 5.4. Use a side view with cubes, or Paper2D for sprites.",
+      "verified": false,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/collision-in-unreal-engine---overview?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "CollisionShape2D",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "StaticBody2D"
+        ],
+        [
+          "Scene dock",
+          "+",
+          "CollisionShape2D"
+        ]
+      ],
+      "panel": "Scene dock and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/tutorials/physics/physics_introduction.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open Create and choose the Platformer template.",
+          "where": "Create ▸ Platformer",
+          "image": "",
+          "see": "A player and ground appear in the scene preview."
+        },
+        {
+          "action": "Add a Gravity node and a Collider node.",
+          "where": "Node ▸ Gravity / Collider ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Connect On Start to Gravity.",
+          "where": "Choose output ▸ Choose input ▸ Connect nodes",
+          "image": ""
+        },
+        {
+          "action": "Press Play and watch the player land.",
+          "where": "Create toolbar ▸ Play",
+          "image": "",
+          "see": "The player stops on the ground instead of falling off the screen."
+        }
+      ],
+      "code": {
+        "lang": "nodes",
+        "text": "On Start → Gravity\nPlayer + Collider → stands on Ground"
+      },
+      "check": "The player falls and stops on the ground.",
+      "mistakes": [
+        {
+          "problem": "The player falls through the floor.",
+          "fix": "Make sure the Collider node is in the project and run Play again."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create a project from the Universal 2D template.",
+          "where": "Unity Hub ▸ New project ▸ Universal 2D",
+          "image": ""
+        },
+        {
+          "action": "Create a square sprite, rename it Ground and stretch it wide with the Rect tool.",
+          "where": "Hierarchy ▸ Right-click ▸ 2D Object ▸ Sprites ▸ Square",
+          "image": ""
+        },
+        {
+          "action": "Add a Box Collider 2D to Ground.",
+          "where": "Inspector ▸ Add Component ▸ Box Collider 2D",
+          "image": ""
+        },
+        {
+          "action": "Create a second square named Player above the ground. Add Box Collider 2D and Rigidbody 2D.",
+          "where": "Inspector ▸ Add Component ▸ Rigidbody 2D",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Toolbar ▸ Play",
+          "image": "",
+          "see": "Player falls and stops on Ground."
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "// Optional: check the setup from code\nvar body = GetComponent<Rigidbody2D>();\nDebug.Log(body.bodyType); // Dynamic"
+      },
+      "check": "The Player square falls and stops on the Ground square.",
+      "mistakes": [
+        {
+          "problem": "The player falls through the ground.",
+          "fix": "Both objects need a 2D collider, and Ground's Is Trigger must be off."
+        },
+        {
+          "problem": "Nothing falls.",
+          "fix": "Add a Rigidbody 2D to the Player and keep Body Type on Dynamic."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create a project from Games ▸ Blank.",
+          "where": "Unreal Project Browser ▸ Games ▸ Blank",
+          "image": ""
+        },
+        {
+          "action": "Drag a Cube from Place Actors into the level and scale it into a wide floor.",
+          "where": "Quickly Add to the Project ▸ Place Actors ▸ Shapes ▸ Cube",
+          "image": ""
+        },
+        {
+          "action": "Add a second Cube above it. In Details, tick Simulate Physics.",
+          "where": "Details panel ▸ Physics ▸ Simulate Physics",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": "",
+          "see": "The upper cube falls and stops on the floor."
+        }
+      ],
+      "code": {
+        "lang": "blueprint",
+        "text": "Static Mesh Component → Set Simulate Physics (true)"
+      },
+      "check": "The falling cube stops on the floor cube.",
+      "mistakes": [
+        {
+          "problem": "The cube floats.",
+          "fix": "Tick Simulate Physics on the falling cube, not on the floor."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Create a scene with a Node2D root.",
+          "where": "Scene ▸ New Scene ▸ 2D Scene",
+          "image": ""
+        },
+        {
+          "action": "Add a StaticBody2D named Ground with a CollisionShape2D child. Set Shape to New RectangleShape2D.",
+          "where": "Scene dock ▸ + ▸ StaticBody2D",
+          "image": ""
+        },
+        {
+          "action": "Add a RigidBody2D named Player with a Sprite2D and a CollisionShape2D child.",
+          "where": "Scene dock ▸ + ▸ RigidBody2D",
+          "image": ""
+        },
+        {
+          "action": "Press Run Current Scene.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": "",
+          "see": "The player falls and stops on the ground shape."
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "# Optional check on the Player\nfunc _ready():\n\tprint(\"Player mass: \", mass)"
+      },
+      "check": "The RigidBody2D falls and stops on the StaticBody2D.",
+      "mistakes": [
+        {
+          "problem": "The body falls through.",
+          "fix": "Each body needs a CollisionShape2D child with a Shape assigned."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "truefalse",
+      "prompt": "True or false: the sprite alone stops the player from falling through the ground.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 1,
+      "explanation": "A sprite only draws the picture. A collider (and a physics body) makes it solid.",
+      "review": 3
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Box Collider 2D?",
+      "options": [
+        "Inspector ▸ Add Component ▸ Box Collider 2D",
+        "Inspector ▸ ThirdPersonMove ▸ Jump Height",
+        "Hierarchy ▸ Right-click ▸ 3D Object ▸ Cube"
+      ],
+      "correct": 0,
+      "explanation": "Unity: Inspector ▸ Add Component ▸ Box Collider 2D. It is in the Hierarchy and Inspector.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "Create a scene with a Node2D root.",
+        "Add a StaticBody2D named Ground with a CollisionShape2D child. Set Shape to New RectangleShape2D.",
+        "Add a RigidBody2D named Player with a Sprite2D and a CollisionShape2D child.",
+        "Press Run Current Scene."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. Create a scene with a Node2D root. 2. Add a StaticBody2D named Ground with a CollisionShape2D child. Set Shape to New RectangleShape2D. 3. Add a RigidBody2D named Player with a Sprite2D and a CollisionShape2D child. 4. Press Run Current Scene.",
+      "review": 1
+    }
+  ],
+  "practice": {
+    "label": "Open the Platformer template",
+    "to": "/create"
+  },
+  "links": []
+}

@@ -1,0 +1,218 @@
+{
+  "id": "silhouette",
+  "kind": "glossary",
+  "title": "Silhouette",
+  "parent": "Art",
+  "order": 42,
+  "what": {
+    "goal": "The outline of a shape without its internal details.",
+    "why": "Players recognise characters by shape. A strong silhouette stays readable at small sizes.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Dark sprite",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Assets"
+        ]
+      ],
+      "panel": "Assets",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Sprite Renderer Color",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Sprite Renderer",
+          "Color"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Sprite Color",
+      "breadcrumb": [
+        [
+          "Details panel",
+          "Sprite Color"
+        ]
+      ],
+      "panel": "Details panel",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": true,
+      "name": "Modulate",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "CanvasItem",
+          "Visibility",
+          "Modulate"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Fill the sprite black.",
+          "where": "Your art tool",
+          "image": ""
+        },
+        {
+          "action": "Place it.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Play",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "It's still recognisable.",
+      "mistakes": [
+        {
+          "problem": "Blob shape.",
+          "fix": "Add distinct outlines."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Select the sprite.",
+          "where": "Hierarchy",
+          "image": ""
+        },
+        {
+          "action": "Set Color to black.",
+          "where": "Inspector ▸ Sprite Renderer ▸ Color",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "It reads as a shape.",
+      "mistakes": [
+        {
+          "problem": "Only zoomed in.",
+          "fix": "Check at game size."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Select the Paper2D sprite actor.",
+          "where": "Viewport",
+          "image": ""
+        },
+        {
+          "action": "Set Sprite Color to black.",
+          "where": "Details panel ▸ Sprite Color",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "It reads as a shape.",
+      "mistakes": [
+        {
+          "problem": "Paper2D disabled.",
+          "fix": "Enable it in Plugins."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Select the Sprite2D.",
+          "where": "Scene dock",
+          "image": ""
+        },
+        {
+          "action": "Set Modulate to black.",
+          "where": "Inspector ▸ CanvasItem ▸ Visibility ▸ Modulate",
+          "image": ""
+        },
+        {
+          "action": "Run the scene.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "It reads as a shape.",
+      "mistakes": [
+        {
+          "problem": "Forgot to reset.",
+          "fix": "Set Modulate back to white."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a silhouette?",
+      "options": [
+        "The difference in brightness or color between details.",
+        "The outline of a shape without its internal details.",
+        "A pose or value that anchors an animation."
+      ],
+      "correct": 1,
+      "explanation": "Silhouette: The outline of a shape without its internal details.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Sprite Color?",
+      "options": [
+        "Content Browser ▸ Add ▸ Material",
+        "Details panel ▸ Sprite Color",
+        "My Blueprint ▸ Event Dispatchers ▸ +"
+      ],
+      "correct": 1,
+      "explanation": "Unreal: Details panel ▸ Sprite Color. It is in the Details panel.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "2d-game-art-animation-1-s1",
+    "intro-to-pixel-art-1-s1"
+  ]
+}

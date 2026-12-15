@@ -1,0 +1,274 @@
+{
+  "id": "shaders-vfx-3-s1",
+  "kind": "tutorial",
+  "title": "Build particles: Build a particle burst",
+  "parent": "shaders-vfx-3",
+  "order": 1,
+  "what": {
+    "goal": "Make a burst of 30 sparks when a coin is collected.",
+    "why": "Particles turn a simple event into a satisfying moment, which makes rewards feel rewarding.",
+    "result": "A spark burst that plays once at the coin's position.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 11,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Animate a parameter"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "particle system",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "Our editor has no particle system. Closest alternative: pair Play Sound and Show Text to celebrate a pickup.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Particle System",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Right-click",
+          "Effects",
+          "Particle System"
+        ],
+        [
+          "Inspector",
+          "Particle System",
+          "Emission",
+          "Bursts"
+        ]
+      ],
+      "panel": "Hierarchy and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/PartSysEmissionModule.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Niagara System",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Add",
+          "FX",
+          "Niagara System"
+        ],
+        [
+          "Event Graph",
+          "Right-click",
+          "Spawn System at Location"
+        ]
+      ],
+      "panel": "Content Browser and Niagara editor",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/creating-visual-effects-in-niagara-for-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "GPUParticles2D",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "GPUParticles2D"
+        ],
+        [
+          "Inspector",
+          "Process Material",
+          "New ParticleProcessMaterial"
+        ]
+      ],
+      "panel": "Scene dock and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/tutorials/2d/particle_systems_2d.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open your project.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Apply the alternative described above.",
+          "where": "Inspector",
+          "image": ""
+        },
+        {
+          "action": "Press Play and observe.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You can describe how the idea would apply to your project.",
+      "mistakes": [
+        {
+          "problem": "Skipping the idea.",
+          "fix": "Try it in Unity, Unreal or Godot using their tabs."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create a Particle System.",
+          "where": "Hierarchy ▸ Right-click ▸ Effects ▸ Particle System",
+          "image": ""
+        },
+        {
+          "action": "Untick Looping, set Rate over Time to 0, add a Burst of 30.",
+          "where": "Inspector ▸ Particle System ▸ Emission ▸ Bursts ▸ +",
+          "image": ""
+        },
+        {
+          "action": "Set Start Lifetime 0.5 and Start Speed 4. Save it as a prefab.",
+          "where": "Inspector ▸ Particle System",
+          "image": ""
+        },
+        {
+          "action": "Spawn it when the coin is collected.",
+          "where": "Code editor",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "[SerializeField] ParticleSystem sparks;\n// in OnTriggerEnter2D:\nInstantiate(sparks, transform.position, Quaternion.identity);"
+          }
+        }
+      ],
+      "check": "A short spark burst plays when you collect a coin.",
+      "mistakes": [
+        {
+          "problem": "Effect never ends.",
+          "fix": "Set Stop Action to Destroy."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create a Niagara System from the Simple Sprite Burst template.",
+          "where": "Content Browser ▸ Add ▸ FX ▸ Niagara System",
+          "image": ""
+        },
+        {
+          "action": "Set Spawn Burst Instantaneous Count to 30.",
+          "where": "Niagara editor ▸ Emitter ▸ Spawn Burst Instantaneous",
+          "image": ""
+        },
+        {
+          "action": "On coin collect, spawn it.",
+          "where": "Event Graph ▸ Right-click ▸ Spawn System at Location",
+          "image": ""
+        },
+        {
+          "action": "Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Sparks burst at the coin.",
+      "mistakes": [
+        {
+          "problem": "System loops.",
+          "fix": "Use a burst template, not a looping one."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add GPUParticles2D with a New ParticleProcessMaterial.",
+          "where": "Scene dock ▸ + ▸ GPUParticles2D",
+          "image": ""
+        },
+        {
+          "action": "Set Amount 30, One Shot on, Explosiveness 1.",
+          "where": "Inspector ▸ Time",
+          "image": ""
+        },
+        {
+          "action": "Trigger it when collected.",
+          "where": "Script editor",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "$Sparks.restart()"
+          }
+        },
+        {
+          "action": "Run.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "Sparks burst once.",
+      "mistakes": [
+        {
+          "problem": "Particles fall straight down.",
+          "fix": "Set Direction and Spread in the process material."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Which setting makes all particles appear at once?",
+      "options": [
+        "A burst (Explosiveness 1 / Burst count)",
+        "Looping",
+        "Simulation Space"
+      ],
+      "correct": 0,
+      "explanation": "A burst emits all particles in one moment.",
+      "review": 2
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Niagara System?",
+      "options": [
+        "Event Graph ▸ Right-click ▸ Branch",
+        "My Blueprint ▸ Functions ▸ +",
+        "Content Browser ▸ Add ▸ FX ▸ Niagara System"
+      ],
+      "correct": 2,
+      "explanation": "Unreal: Content Browser ▸ Add ▸ FX ▸ Niagara System. It is in the Content Browser and Niagara editor.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unity steps in order.",
+      "options": [
+        "Create a Particle System.",
+        "Untick Looping, set Rate over Time to 0, add a Burst of 30.",
+        "Set Start Lifetime 0.5 and Start Speed 4. Save it as a prefab.",
+        "Spawn it when the coin is collected."
+      ],
+      "correct": 0,
+      "explanation": "In Unity: 1. Create a Particle System. 2. Untick Looping, set Rate over Time to 0, add a Burst of 30. 3. Set Start Lifetime 0.5 and Start Speed 4. Save it as a prefab. 4. Spawn it when the coin is collected.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

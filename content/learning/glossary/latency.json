@@ -1,0 +1,224 @@
+{
+  "id": "latency",
+  "kind": "glossary",
+  "title": "Latency",
+  "parent": "Programming",
+  "order": 21,
+  "what": {
+    "goal": "Delay between an action and its observable result.",
+    "why": "Latency is the delay players feel. Designing for it keeps online and touch controls responsive.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "Input response",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "On Key Pressed",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "Our editor is offline; there is no network latency. Closest alternative: avoid timers between input and response.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Network Simulator",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Add Component",
+          "Network Simulator"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "unreal": {
+      "available": true,
+      "name": "Network Emulation",
+      "breadcrumb": [
+        [
+          "Edit",
+          "Editor Preferences",
+          "Level Editor",
+          "Play",
+          "Multiplayer Options"
+        ]
+      ],
+      "panel": "Editor Preferences",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-network-emulation-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": false,
+      "name": "Ping measurement",
+      "breadcrumb": [
+        [
+          "Script editor"
+        ]
+      ],
+      "panel": "Script editor",
+      "image": "",
+      "notes": "Godot has no built-in latency simulator. Closest alternative: measure ping with RPCs and use an OS tool to add delay.",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Wire On Key Pressed to Jump.",
+          "where": "Node ▸ On Key Pressed ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Play and feel the response.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Remove any Timer between them.",
+          "where": "Graph",
+          "image": ""
+        }
+      ],
+      "check": "Jump responds instantly.",
+      "mistakes": [
+        {
+          "problem": "Timer delays input.",
+          "fix": "Connect directly."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Install Multiplayer Tools.",
+          "where": "Window ▸ Package Manager",
+          "image": ""
+        },
+        {
+          "action": "Add Network Simulator.",
+          "where": "Inspector ▸ Add Component ▸ Network Simulator",
+          "image": ""
+        },
+        {
+          "action": "Pick a latency preset and Play.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You can feel added delay.",
+      "mistakes": [
+        {
+          "problem": "No effect.",
+          "fix": "Use Unity Transport."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Enable Network Emulation.",
+          "where": "Edit ▸ Editor Preferences ▸ Level Editor ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Pick Average.",
+          "where": "Multiplayer Options ▸ Emulation Profile",
+          "image": ""
+        },
+        {
+          "action": "Play as Client.",
+          "where": "Play ▸ ⋮ ▸ Net Mode",
+          "image": ""
+        }
+      ],
+      "check": "Delay is applied.",
+      "mistakes": [
+        {
+          "problem": "Only server delayed.",
+          "fix": "Set Emulation Target to Everyone."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Send a timestamp via RPC.",
+          "where": "Script editor",
+          "image": ""
+        },
+        {
+          "action": "Compare on return.",
+          "where": "Script editor",
+          "image": ""
+        },
+        {
+          "action": "Print the round trip.",
+          "where": "Bottom panel ▸ Output",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "var sent := Time.get_ticks_msec()"
+      },
+      "check": "You can read latency in ms.",
+      "mistakes": [
+        {
+          "problem": "No simulation.",
+          "fix": "Use an OS tool to add delay."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a latency?",
+      "options": [
+        "Copying relevant state between network participants.",
+        "Delay between an action and its observable result.",
+        "A named value stored by a program."
+      ],
+      "correct": 1,
+      "explanation": "Latency: Delay between an action and its observable result.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Network Emulation?",
+      "options": [
+        "Edit ▸ Editor Preferences ▸ Level Editor ▸ Play ▸ Multiplayer Options",
+        "Material Graph ▸ Right-click ▸ TexCoord",
+        "My Blueprint ▸ Variables ▸ +"
+      ],
+      "correct": 0,
+      "explanation": "Unreal: Edit ▸ Editor Preferences ▸ Level Editor ▸ Play ▸ Multiplayer Options. It is in the Editor Preferences.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "multiplayer-basics-3-s1"
+  ]
+}

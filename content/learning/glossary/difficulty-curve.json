@@ -1,0 +1,226 @@
+{
+  "id": "difficulty-curve",
+  "kind": "glossary",
+  "title": "Difficulty curve",
+  "parent": "Design",
+  "order": 12,
+  "what": {
+    "goal": "How challenge changes over the course of a game.",
+    "why": "A good curve teaches before it tests. Too steep and players quit; too flat and they get bored.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Scenes",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Scenes"
+        ]
+      ],
+      "panel": "Scenes",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": false,
+      "name": "Tuning values",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "your script",
+          "fields"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "Unity has no dedicated tool for this design idea. Closest alternative: expose tuning values or use a ScriptableObject per level.",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Data Table",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Add",
+          "Miscellaneous",
+          "Data Table"
+        ]
+      ],
+      "panel": "Content Browser",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": false,
+      "name": "Resource per level",
+      "breadcrumb": [
+        [
+          "FileSystem",
+          "Right-click",
+          "New Resource"
+        ]
+      ],
+      "panel": "FileSystem",
+      "image": "",
+      "notes": "Godot has no dedicated tool for this design idea. Closest alternative: a custom Resource per level.",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "List your scenes in order.",
+          "where": "Create ▸ Scenes",
+          "image": ""
+        },
+        {
+          "action": "Make each one slightly harder.",
+          "where": "Inspector",
+          "image": ""
+        },
+        {
+          "action": "Play",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Each scene is a little harder.",
+      "mistakes": [
+        {
+          "problem": "Big spike.",
+          "fix": "Add an easier step between."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Expose difficulty values.",
+          "where": "Code editor",
+          "image": ""
+        },
+        {
+          "action": "Raise them per level.",
+          "where": "Inspector",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "[SerializeField] float enemySpeed = 2f;"
+      },
+      "check": "Challenge rises steadily.",
+      "mistakes": [
+        {
+          "problem": "Hard-coded numbers.",
+          "fix": "Expose them with [SerializeField]."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create a Data Table for levels.",
+          "where": "Content Browser ▸ Add ▸ Miscellaneous ▸ Data Table",
+          "image": ""
+        },
+        {
+          "action": "Add a row per level with speed and count.",
+          "where": "Data Table editor",
+          "image": ""
+        },
+        {
+          "action": "Read it in Blueprint.",
+          "where": "Event Graph ▸ Get Data Table Row",
+          "image": ""
+        }
+      ],
+      "check": "Each level reads its row.",
+      "mistakes": [
+        {
+          "problem": "No struct.",
+          "fix": "Create a Structure for the row first."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Create a Resource script with difficulty values.",
+          "where": "FileSystem ▸ Right-click ▸ New Script",
+          "image": ""
+        },
+        {
+          "action": "Create one .tres per level.",
+          "where": "FileSystem ▸ Right-click ▸ New Resource",
+          "image": ""
+        },
+        {
+          "action": "Load it per level.",
+          "where": "Script editor",
+          "image": ""
+        }
+      ],
+      "check": "Each level uses its values.",
+      "mistakes": [
+        {
+          "problem": "Shared resource edited.",
+          "fix": "Make Unique per level."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a difficulty curve?",
+      "options": [
+        "An exported version of a game.",
+        "A saved audio recording or segment.",
+        "How challenge changes over the course of a game."
+      ],
+      "correct": 2,
+      "explanation": "Difficulty curve: How challenge changes over the course of a game.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Data Table?",
+      "options": [
+        "Content Browser ▸ Add ▸ Miscellaneous ▸ Data Table",
+        "Content Browser ▸ Add ▸ FX ▸ Niagara System",
+        "Platforms ▸ Windows ▸ Package Project"
+      ],
+      "correct": 0,
+      "explanation": "Unreal: Content Browser ▸ Add ▸ Miscellaneous ▸ Data Table. It is in the Content Browser.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "game-design-basics-1-s1",
+    "unity-3d-third-person-game-4-s1",
+    "ui-ux-for-games-1-s1",
+    "2d-8",
+    "3d-8"
+  ]
+}

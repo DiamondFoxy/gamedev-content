@@ -1,0 +1,228 @@
+{
+  "id": "shader",
+  "kind": "glossary",
+  "title": "Shader",
+  "parent": "Art",
+  "order": 40,
+  "what": {
+    "goal": "A program that determines rendering output.",
+    "why": "Shaders decide how surfaces look, enabling water, glow and stylised effects.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "Colours",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Assets"
+        ]
+      ],
+      "panel": "Assets",
+      "image": "",
+      "notes": "Our editor has no shaders. Closest alternative: recoloured assets.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Shader Graph",
+      "breadcrumb": [
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Shader Graph",
+          "URP",
+          "Lit Shader Graph"
+        ]
+      ],
+      "panel": "Project window",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "unreal": {
+      "available": true,
+      "name": "Material",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Add",
+          "Material"
+        ]
+      ],
+      "panel": "Content Browser",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-materials?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "ShaderMaterial",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Material",
+          "New ShaderMaterial"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/tutorials/shaders/introduction_to_shaders.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Recolour assets.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Compare looks.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Keep the clearest one.",
+          "where": "Your notes",
+          "image": ""
+        }
+      ],
+      "check": "You picked a look.",
+      "mistakes": [
+        {
+          "problem": "Low contrast.",
+          "fix": "Increase contrast."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create a Shader Graph.",
+          "where": "Project ▸ Right-click ▸ Create ▸ Shader Graph",
+          "image": ""
+        },
+        {
+          "action": "Edit nodes and Save Asset.",
+          "where": "Shader Graph",
+          "image": ""
+        },
+        {
+          "action": "Make a material from it.",
+          "where": "Project ▸ Right-click ▸ Create ▸ Material",
+          "image": ""
+        }
+      ],
+      "check": "The material uses your shader.",
+      "mistakes": [
+        {
+          "problem": "Pink material.",
+          "fix": "Match the render pipeline."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create a Material.",
+          "where": "Content Browser ▸ Add ▸ Material",
+          "image": ""
+        },
+        {
+          "action": "Edit the graph.",
+          "where": "Material Editor",
+          "image": ""
+        },
+        {
+          "action": "Apply and assign.",
+          "where": "Details panel ▸ Materials",
+          "image": ""
+        }
+      ],
+      "check": "The surface changes.",
+      "mistakes": [
+        {
+          "problem": "Not applied.",
+          "fix": "Click Apply."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Create a ShaderMaterial.",
+          "where": "Inspector ▸ Material ▸ New ShaderMaterial",
+          "image": ""
+        },
+        {
+          "action": "Create a New Shader.",
+          "where": "Inspector ▸ Shader ▸ New Shader",
+          "image": ""
+        },
+        {
+          "action": "Write fragment().",
+          "where": "Shader editor",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "shader_type canvas_item;\nvoid fragment() { COLOR.rgb = vec3(1.0) - COLOR.rgb; }"
+      },
+      "check": "The surface changes.",
+      "mistakes": [
+        {
+          "problem": "Wrong shader_type.",
+          "fix": "Use canvas_item for 2D."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a shader?",
+      "options": [
+        "Two-dimensional coordinates that locate a point on a texture.",
+        "An Unreal object that can be placed in a level.",
+        "A program that determines rendering output."
+      ],
+      "correct": 2,
+      "explanation": "Shader: A program that determines rendering output.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Shader Graph?",
+      "options": [
+        "Project ▸ Right-click ▸ Create ▸ Shader Graph ▸ URP ▸ Lit Shader Graph",
+        "Inspector ▸ Add Component ▸ Rigidbody 2D",
+        "Window ▸ General ▸ Device Simulator"
+      ],
+      "correct": 0,
+      "explanation": "Unity: Project ▸ Right-click ▸ Create ▸ Shader Graph ▸ URP ▸ Lit Shader Graph. It is in the Project window.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "shaders-vfx-1-s1",
+    "shaders-vfx-2-s1",
+    "3d-2"
+  ]
+}

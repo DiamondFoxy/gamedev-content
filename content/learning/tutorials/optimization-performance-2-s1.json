@@ -1,0 +1,239 @@
+{
+  "id": "optimization-performance-2-s1",
+  "kind": "tutorial",
+  "title": "Find the bottleneck: Find the bottleneck",
+  "parent": "optimization-performance-2",
+  "order": 1,
+  "what": {
+    "goal": "Use the profiler to decide whether the CPU or the GPU is limiting the frame rate.",
+    "why": "Optimising the wrong side wastes time. Find the real bottleneck first.",
+    "result": "A note saying CPU- or GPU-bound, with the top cost named.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 9,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Measure a baseline"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "profiler",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "Our editor has no profiler. Closest alternative: remove half the objects and see if the game runs smoother.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Profiler Hierarchy",
+      "breadcrumb": [
+        [
+          "Window",
+          "Analysis",
+          "Profiler"
+        ],
+        [
+          "Profiler",
+          "CPU Usage",
+          "Hierarchy"
+        ]
+      ],
+      "panel": "Profiler window",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "stat unit / ProfileGPU",
+      "breadcrumb": [
+        [
+          "Viewport",
+          "Console (`)",
+          "stat unit"
+        ],
+        [
+          "Viewport",
+          "Console (`)",
+          "ProfileGPU"
+        ]
+      ],
+      "panel": "Console",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": true,
+      "name": "Visual Profiler",
+      "breadcrumb": [
+        [
+          "Bottom panel",
+          "Debugger",
+          "Visual Profiler"
+        ]
+      ],
+      "panel": "Debugger panel",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open your project.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Apply the alternative described above.",
+          "where": "Inspector",
+          "image": ""
+        },
+        {
+          "action": "Press Play and observe.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You can describe how the idea would apply to your project.",
+      "mistakes": [
+        {
+          "problem": "Skipping the idea.",
+          "fix": "Try it in Unity, Unreal or Godot using their tabs."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Record a slow moment.",
+          "where": "Window ▸ Analysis ▸ Profiler",
+          "image": ""
+        },
+        {
+          "action": "Click a slow frame; sort Hierarchy by Total.",
+          "where": "Profiler ▸ CPU Usage ▸ Hierarchy",
+          "image": ""
+        },
+        {
+          "action": "If Gfx.WaitForPresent dominates, you are GPU-bound.",
+          "where": "Profiler ▸ CPU Usage",
+          "image": ""
+        }
+      ],
+      "check": "You can name the top cost and the bound side.",
+      "mistakes": [
+        {
+          "problem": "Reading one frame only.",
+          "fix": "Check several slow frames."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Run stat unit and compare Game, Draw and GPU.",
+          "where": "Console (`) ▸ stat unit",
+          "image": ""
+        },
+        {
+          "action": "If GPU is highest, run ProfileGPU.",
+          "where": "Console (`) ▸ ProfileGPU",
+          "image": ""
+        },
+        {
+          "action": "Note the top pass or function.",
+          "where": "GPU Visualizer",
+          "image": ""
+        }
+      ],
+      "check": "You know which side limits the frame.",
+      "mistakes": [
+        {
+          "problem": "Frame ≈ GPU but you optimise Blueprints.",
+          "fix": "Fix the GPU cost first."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Start the Visual Profiler.",
+          "where": "Bottom panel ▸ Debugger ▸ Visual Profiler",
+          "image": ""
+        },
+        {
+          "action": "Compare CPU and GPU time per frame.",
+          "where": "Visual Profiler graph",
+          "image": ""
+        },
+        {
+          "action": "Note the top item on the bound side.",
+          "where": "Visual Profiler list",
+          "image": ""
+        }
+      ],
+      "check": "You know CPU- or GPU-bound.",
+      "mistakes": [
+        {
+          "problem": "Only using the script Profiler.",
+          "fix": "Rendering costs show in the Visual Profiler."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Why find the bottleneck first?",
+      "options": [
+        "Optimising the wrong side doesn't help",
+        "Profilers are required by stores",
+        "It makes builds smaller"
+      ],
+      "correct": 0,
+      "explanation": "Fix the side that is actually slow.",
+      "review": 2
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you find Visual Profiler?",
+      "options": [
+        "Bottom panel ▸ Debugger ▸ Visual Profiler",
+        "Bottom panel ▸ Debugger ▸ Monitors",
+        "Scene dock ▸ + ▸ NavigationAgent3D"
+      ],
+      "correct": 0,
+      "explanation": "Godot: Bottom panel ▸ Debugger ▸ Visual Profiler. It is in the Debugger panel.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unreal steps in order.",
+      "options": [
+        "Run stat unit and compare Game, Draw and GPU.",
+        "If GPU is highest, run ProfileGPU.",
+        "Note the top pass or function."
+      ],
+      "correct": 0,
+      "explanation": "In Unreal: 1. Run stat unit and compare Game, Draw and GPU. 2. If GPU is highest, run ProfileGPU. 3. Note the top pass or function.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

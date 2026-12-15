@@ -1,0 +1,226 @@
+{
+  "id": "safe-area",
+  "kind": "glossary",
+  "title": "Safe area",
+  "parent": "Design",
+  "order": 38,
+  "what": {
+    "goal": "The part of a display clear of cutouts and system gestures.",
+    "why": "Phones have notches and gesture bars. Keeping UI in the safe area keeps it visible and tappable.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "Edge spacing",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Assets"
+        ]
+      ],
+      "panel": "Scene preview",
+      "image": "",
+      "notes": "Our editor has no safe-area setting. Closest alternative: leave margins at the edges.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Screen.safeArea",
+      "breadcrumb": [
+        [
+          "Window",
+          "General",
+          "Device Simulator"
+        ]
+      ],
+      "panel": "Device Simulator",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Screen-safeArea.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Safe Zone",
+      "breadcrumb": [
+        [
+          "Widget Blueprint",
+          "Palette",
+          "Panel",
+          "Safe Zone"
+        ]
+      ],
+      "panel": "Widget Designer",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": true,
+      "name": "get_display_safe_area",
+      "breadcrumb": [
+        [
+          "Script editor"
+        ]
+      ],
+      "panel": "Script editor",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_displayserver.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Keep buttons away from edges.",
+          "where": "Scene preview",
+          "image": ""
+        },
+        {
+          "action": "Test on a phone.",
+          "where": "Phone browser",
+          "image": ""
+        },
+        {
+          "action": "Move anything that is hidden.",
+          "where": "Scene preview",
+          "image": ""
+        }
+      ],
+      "check": "Nothing is hidden on a phone.",
+      "mistakes": [
+        {
+          "problem": "Buttons in corners.",
+          "fix": "Leave margins."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Open the Device Simulator.",
+          "where": "Window ▸ General ▸ Device Simulator",
+          "image": ""
+        },
+        {
+          "action": "Pick a notched phone.",
+          "where": "Device Simulator ▸ device list",
+          "image": ""
+        },
+        {
+          "action": "Anchor UI to Screen.safeArea.",
+          "where": "Code editor",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "Rect safe = Screen.safeArea;"
+      },
+      "check": "UI avoids the notch.",
+      "mistakes": [
+        {
+          "problem": "Only portrait tested.",
+          "fix": "Test landscape too."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Add a Safe Zone.",
+          "where": "Widget Blueprint ▸ Palette ▸ Panel ▸ Safe Zone",
+          "image": ""
+        },
+        {
+          "action": "Put the HUD inside it.",
+          "where": "Hierarchy",
+          "image": ""
+        },
+        {
+          "action": "Preview a device.",
+          "where": "Widget Designer ▸ Screen Size",
+          "image": ""
+        }
+      ],
+      "check": "HUD stays inside.",
+      "mistakes": [
+        {
+          "problem": "HUD outside Safe Zone.",
+          "fix": "Nest it inside."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Read DisplayServer.get_display_safe_area().",
+          "where": "Script editor",
+          "image": ""
+        },
+        {
+          "action": "Set margins on a MarginContainer.",
+          "where": "Script editor",
+          "image": ""
+        },
+        {
+          "action": "Test on a phone.",
+          "where": "Project ▸ Export… ▸ Android",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "var safe := DisplayServer.get_display_safe_area()"
+      },
+      "check": "HUD avoids the notch.",
+      "mistakes": [
+        {
+          "problem": "Desktop looks the same.",
+          "fix": "Test on a device."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a safe area?",
+      "options": [
+        "Delay between an action and its observable result.",
+        "Instructions that repeat until their condition changes.",
+        "The part of a display clear of cutouts and system gestures."
+      ],
+      "correct": 2,
+      "explanation": "Safe area: The part of a display clear of cutouts and system gestures.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Safe Zone?",
+      "options": [
+        "Content Browser ▸ Add ▸ Audio ▸ Mix ▸ Sound Class Mix",
+        "Widget Blueprint ▸ Palette ▸ Panel ▸ Safe Zone",
+        "Event Graph ▸ Right-click ▸ Play Sound 2D"
+      ],
+      "correct": 1,
+      "explanation": "Unreal: Widget Blueprint ▸ Palette ▸ Panel ▸ Safe Zone. It is in the Widget Designer.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "mobile-game-development-2-s1"
+  ]
+}

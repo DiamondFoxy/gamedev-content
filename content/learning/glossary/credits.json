@@ -1,0 +1,228 @@
+{
+  "id": "credits",
+  "kind": "glossary",
+  "title": "Credits",
+  "parent": "Publishing",
+  "order": 11,
+  "what": {
+    "goal": "A record of contributors and sources.",
+    "why": "Credits thank contributors and respect asset licences, which many licences require.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Show Text node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Show Text",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": false,
+      "name": "Credits scene",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Right-click",
+          "UI",
+          "Text - TextMeshPro"
+        ]
+      ],
+      "panel": "Hierarchy",
+      "image": "",
+      "notes": "Unity has no dedicated tool for this design idea. Closest alternative: a scene with UI text.",
+      "verified": true
+    },
+    "unreal": {
+      "available": false,
+      "name": "Credits widget",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Add",
+          "User Interface",
+          "Widget Blueprint"
+        ]
+      ],
+      "panel": "Content Browser",
+      "image": "",
+      "notes": "Unreal has no dedicated tool for this design idea. Closest alternative: a Widget Blueprint.",
+      "verified": true
+    },
+    "godot": {
+      "available": false,
+      "name": "Credits scene",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "RichTextLabel"
+        ]
+      ],
+      "panel": "Scene dock",
+      "image": "",
+      "notes": "Godot has no dedicated tool for this design idea. Closest alternative: a scene with a RichTextLabel.",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add a credits scene.",
+          "where": "Create ▸ Add scene",
+          "image": ""
+        },
+        {
+          "action": "Add Show Text with names and sources.",
+          "where": "Node ▸ Show Text ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Play",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Credits are readable.",
+      "mistakes": [
+        {
+          "problem": "Missing asset sources.",
+          "fix": "List every licensed asset."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create a Credits scene.",
+          "where": "File ▸ New Scene",
+          "image": ""
+        },
+        {
+          "action": "Add a TextMeshPro text with the credits.",
+          "where": "Hierarchy ▸ Right-click ▸ UI ▸ Text - TextMeshPro",
+          "image": ""
+        },
+        {
+          "action": "Link it from the menu.",
+          "where": "Code editor",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "SceneManager.LoadScene(\"Credits\");"
+      },
+      "check": "Credits show from the menu.",
+      "mistakes": [
+        {
+          "problem": "Text too small.",
+          "fix": "Raise Font Size."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create a Credits widget.",
+          "where": "Content Browser ▸ Add ▸ User Interface ▸ Widget Blueprint",
+          "image": ""
+        },
+        {
+          "action": "Add a Scroll Box with Text.",
+          "where": "Widget Designer ▸ Palette",
+          "image": ""
+        },
+        {
+          "action": "Open it from the menu.",
+          "where": "Event Graph ▸ Create Widget",
+          "image": ""
+        }
+      ],
+      "check": "Credits show.",
+      "mistakes": [
+        {
+          "problem": "Not scrollable.",
+          "fix": "Use a Scroll Box."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Create credits.tscn.",
+          "where": "Scene ▸ New Scene",
+          "image": ""
+        },
+        {
+          "action": "Add a RichTextLabel.",
+          "where": "Scene dock ▸ + ▸ RichTextLabel",
+          "image": ""
+        },
+        {
+          "action": "Open it from the menu.",
+          "where": "Script editor",
+          "image": ""
+        }
+      ],
+      "check": "Credits show.",
+      "mistakes": [
+        {
+          "problem": "Text overflows.",
+          "fix": "Enable Scroll Active."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a credits?",
+      "options": [
+        "The elapsed time needed to produce a frame.",
+        "A record of contributors and sources.",
+        "A time-limited event for making a game."
+      ],
+      "correct": 1,
+      "explanation": "Credits: A record of contributors and sources.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In our Visual Editor, where do you find Show Text node?",
+      "options": [
+        "Create ▸ Your project ▸ Node ▸ Show Text ▸ Add node",
+        "Create ▸ Platformer ▸ Generate placeholder sprite",
+        "Create ▸ Your project ▸ Assets"
+      ],
+      "correct": 0,
+      "explanation": "Our editor: Create ▸ Your project ▸ Node ▸ Show Text ▸ Add node. It is in the Node list.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "unreal-engine-5-blueprints-4-s1",
+    "game-design-basics-2-s1",
+    "godot-4-fundamentals-2-s1",
+    "ui-ux-for-games-4-s1"
+  ]
+}

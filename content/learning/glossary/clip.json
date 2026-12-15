@@ -1,0 +1,242 @@
+{
+  "id": "clip",
+  "kind": "glossary",
+  "title": "Clip",
+  "parent": "Audio",
+  "order": 6,
+  "what": {
+    "goal": "A saved audio recording or segment.",
+    "why": "Clips are the sound files you trigger. Organising and choosing clips well shapes how the game sounds.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Sound",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Assets",
+          "Sound category"
+        ]
+      ],
+      "panel": "Assets panel",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "AudioClip",
+      "breadcrumb": [
+        [
+          "Project",
+          "Right-click",
+          "Import New Asset"
+        ],
+        [
+          "Inspector",
+          "Audio Source",
+          "Audio Resource"
+        ]
+      ],
+      "panel": "Project and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "unreal": {
+      "available": true,
+      "name": "Sound Wave",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Import"
+        ]
+      ],
+      "panel": "Content Browser",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "AudioStream",
+      "breadcrumb": [
+        [
+          "FileSystem",
+          "Drag file"
+        ],
+        [
+          "Inspector",
+          "Stream"
+        ]
+      ],
+      "panel": "FileSystem and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open Assets.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Pick a sound category.",
+          "where": "Assets ▸ Sound category",
+          "image": ""
+        },
+        {
+          "action": "Assign a sound to Play Sound.",
+          "where": "Inspector",
+          "image": ""
+        }
+      ],
+      "check": "The chosen clip plays.",
+      "mistakes": [
+        {
+          "problem": "No sound.",
+          "fix": "Assign one to the node."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Import a WAV.",
+          "where": "Project ▸ Right-click ▸ Import New Asset",
+          "image": ""
+        },
+        {
+          "action": "Drag it into an Audio Source.",
+          "where": "Inspector ▸ Audio Source ▸ Audio Resource",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "source.PlayOneShot(clip);"
+      },
+      "check": "The clip plays.",
+      "mistakes": [
+        {
+          "problem": "Field missing.",
+          "fix": "Look for Audio Resource (Unity 6) or AudioClip."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Import a WAV.",
+          "where": "Content Browser ▸ Import",
+          "image": ""
+        },
+        {
+          "action": "Double-click to preview.",
+          "where": "Content Browser",
+          "image": ""
+        },
+        {
+          "action": "Use it in Play Sound 2D.",
+          "where": "Event Graph ▸ Right-click ▸ Play Sound 2D",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "blueprint",
+        "text": "Play Sound 2D (S_Hit)"
+      },
+      "check": "The Sound Wave plays.",
+      "mistakes": [
+        {
+          "problem": "MP3 import fails.",
+          "fix": "Use WAV."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Copy a WAV or OGG into the project.",
+          "where": "FileSystem",
+          "image": ""
+        },
+        {
+          "action": "Drag it into an AudioStreamPlayer's Stream.",
+          "where": "Inspector ▸ Stream",
+          "image": ""
+        },
+        {
+          "action": "Call play().",
+          "where": "Script editor",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "$AudioStreamPlayer.play()"
+      },
+      "check": "The clip plays.",
+      "mistakes": [
+        {
+          "problem": "Loops unexpectedly.",
+          "fix": "Check Loop in the Import dock."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a clip?",
+      "options": [
+        "A reusable Unity object setup saved as an asset.",
+        "A saved audio recording or segment.",
+        "A quick model used to test an idea."
+      ],
+      "correct": 1,
+      "explanation": "Clip: A saved audio recording or segment.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Sound Wave?",
+      "options": [
+        "Event Graph ▸ Event Tick",
+        "Content Browser ▸ Import",
+        "Modes ▸ Modeling"
+      ],
+      "correct": 1,
+      "explanation": "Unreal: Content Browser ▸ Import. It is in the Content Browser.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "game-design-basics-2-s1",
+    "2d-game-art-animation-4-s1",
+    "intro-to-pixel-art-3-s1",
+    "game-audio-basics-1-s1",
+    "game-audio-basics-2-s1",
+    "game-audio-basics-3-s1"
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": "building-a-game-dev-portfolio-3-s1",
+  "kind": "tutorial",
+  "title": "Write a case study: Write a case study",
+  "parent": "building-a-game-dev-portfolio-3",
+  "order": 1,
+  "what": {
+    "goal": "Write one page per project: goal, your role, one problem you solved and what you'd change.",
+    "why": "Case studies show how you think, not just what you made.",
+    "result": "A one-page case study for each project.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 11,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Capture evidence"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Project notes",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Inspector",
+          "Project name"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Code reference",
+      "breadcrumb": [
+        [
+          "Project",
+          "Scripts"
+        ]
+      ],
+      "panel": "Project window",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Blueprint screenshot",
+      "breadcrumb": [
+        [
+          "Blueprint editor",
+          "Event Graph"
+        ]
+      ],
+      "panel": "Blueprint editor",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "Script reference",
+      "breadcrumb": [
+        [
+          "FileSystem dock",
+          "Scripts"
+        ]
+      ],
+      "panel": "FileSystem dock",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open the project and recall its goal.",
+          "where": "Create ▸ Projects",
+          "image": ""
+        },
+        {
+          "action": "Write goal, role, problem, change.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Add one screenshot.",
+          "where": "Your notes",
+          "image": ""
+        }
+      ],
+      "check": "Each case study fits on one page.",
+      "mistakes": [
+        {
+          "problem": "Feature list only.",
+          "fix": "Explain one problem and how you solved it."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Pick one script that solved a real problem.",
+          "where": "Project ▸ Scripts",
+          "image": ""
+        },
+        {
+          "action": "Explain the problem and your solution.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Include a short snippet.",
+          "where": "Your notes",
+          "image": ""
+        }
+      ],
+      "check": "The case study explains a real problem.",
+      "mistakes": [
+        {
+          "problem": "Huge code dumps.",
+          "fix": "Keep snippets under 15 lines."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Pick a Blueprint that solved a problem.",
+          "where": "Content Browser",
+          "image": ""
+        },
+        {
+          "action": "Screenshot the key graph section.",
+          "where": "Blueprint editor ▸ Event Graph",
+          "image": ""
+        },
+        {
+          "action": "Explain it.",
+          "where": "Your notes",
+          "image": ""
+        }
+      ],
+      "check": "The case study explains one problem.",
+      "mistakes": [
+        {
+          "problem": "Unreadable graph image.",
+          "fix": "Zoom so node titles are legible."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Pick a script that solved a problem.",
+          "where": "FileSystem dock",
+          "image": ""
+        },
+        {
+          "action": "Explain the problem and solution.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Include a short snippet.",
+          "where": "Your notes",
+          "image": ""
+        }
+      ],
+      "check": "The case study explains one problem.",
+      "mistakes": [
+        {
+          "problem": "No reflection.",
+          "fix": "Add what you would change."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What makes a case study useful?",
+      "options": [
+        "One real problem and how you solved it",
+        "A list of every feature",
+        "Only screenshots"
+      ],
+      "correct": 0,
+      "explanation": "It shows how you think.",
+      "review": 2
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Blueprint screenshot?",
+      "options": [
+        "Unreal Project Browser ▸ Games ▸ Third Person",
+        "Platforms ▸ Windows ▸ Package Project",
+        "Blueprint editor ▸ Event Graph"
+      ],
+      "correct": 2,
+      "explanation": "Unreal: Blueprint editor ▸ Event Graph. It is in the Blueprint editor.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these our Visual Editor steps in order.",
+      "options": [
+        "Open the project and recall its goal.",
+        "Write goal, role, problem, change.",
+        "Add one screenshot."
+      ],
+      "correct": 0,
+      "explanation": "In our Visual Editor: 1. Open the project and recall its goal. 2. Write goal, role, problem, change. 3. Add one screenshot.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

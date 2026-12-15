@@ -1,0 +1,252 @@
+{
+  "id": "mobile-game-development-3-s1",
+  "kind": "tutorial",
+  "title": "Profile a device: Profile on a device",
+  "parent": "mobile-game-development-3",
+  "order": 1,
+  "what": {
+    "goal": "Connect the profiler to a real phone and find what costs the most each frame.",
+    "why": "Phones are much slower than PCs. Profiling on the device shows the real bottleneck.",
+    "result": "A screenshot of the device profile and the top cost written down.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 11,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Respect safe areas"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "device profiler",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "Our editor has no device profiler. Closest alternative: export to Web and test on your phone's browser, noting any slowdowns.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Profiler (device)",
+      "breadcrumb": [
+        [
+          "File",
+          "Build Profiles",
+          "Development Build",
+          "Autoconnect Profiler"
+        ],
+        [
+          "Window",
+          "Analysis",
+          "Profiler"
+        ]
+      ],
+      "panel": "Build Profiles and Profiler",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/profiler-profiling-applications.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Unreal Insights",
+      "breadcrumb": [
+        [
+          "Tools",
+          "Run Unreal Insights"
+        ],
+        [
+          "Platforms",
+          "Android",
+          "Package Project"
+        ]
+      ],
+      "panel": "Unreal Insights",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-insights-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "Remote debug",
+      "breadcrumb": [
+        [
+          "Debug",
+          "Deploy with Remote Debug"
+        ],
+        [
+          "Bottom panel",
+          "Debugger",
+          "Profiler"
+        ]
+      ],
+      "panel": "Debug menu and Profiler",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://docs.godotengine.org/en/4.3/tutorials/scripting/debug/the_profiler.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open your project.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Apply the alternative described above.",
+          "where": "Inspector",
+          "image": ""
+        },
+        {
+          "action": "Press Play and observe.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You can describe how the idea would apply to your project.",
+      "mistakes": [
+        {
+          "problem": "Skipping the idea.",
+          "fix": "Try it in Unity, Unreal or Godot using their tabs."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Tick Development Build and Autoconnect Profiler.",
+          "where": "File ▸ Build Profiles ▸ Android",
+          "image": ""
+        },
+        {
+          "action": "Build And Run to the phone.",
+          "where": "File ▸ Build Profiles ▸ Build And Run",
+          "image": ""
+        },
+        {
+          "action": "Pick the device in the Profiler's target list.",
+          "where": "Window ▸ Analysis ▸ Profiler ▸ target dropdown",
+          "image": ""
+        },
+        {
+          "action": "Record and find the most expensive marker.",
+          "where": "Profiler ▸ CPU Usage ▸ Hierarchy",
+          "image": ""
+        }
+      ],
+      "check": "You can name the top cost on the device.",
+      "mistakes": [
+        {
+          "problem": "Profiler can't connect.",
+          "fix": "Phone and PC must be on the same network or connected by USB."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Package a Development build for Android.",
+          "where": "Platforms ▸ Android ▸ Package Project",
+          "image": ""
+        },
+        {
+          "action": "Run with -trace=cpu,gpu,frame and connect Insights.",
+          "where": "Tools ▸ Run Unreal Insights",
+          "image": ""
+        },
+        {
+          "action": "Find the longest timer in a slow frame.",
+          "where": "Unreal Insights ▸ Timing Insights",
+          "image": ""
+        }
+      ],
+      "check": "You know the top cost on the device.",
+      "mistakes": [
+        {
+          "problem": "Shipping build has no trace.",
+          "fix": "Profile Development builds."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Enable Deploy with Remote Debug.",
+          "where": "Debug ▸ Deploy with Remote Debug",
+          "image": ""
+        },
+        {
+          "action": "One-click deploy to the Android device.",
+          "where": "Run bar ▸ Remote Deploy (Android icon)",
+          "image": ""
+        },
+        {
+          "action": "Start the Profiler and find the top function.",
+          "where": "Bottom panel ▸ Debugger ▸ Profiler ▸ Start",
+          "image": ""
+        }
+      ],
+      "check": "You know the top cost on the device.",
+      "mistakes": [
+        {
+          "problem": "Device not listed.",
+          "fix": "Enable USB debugging on the phone."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Why profile on the phone, not the PC?",
+      "options": [
+        "The phone's real bottleneck can differ from the PC's",
+        "PCs can't run profilers",
+        "It's faster to build"
+      ],
+      "correct": 0,
+      "explanation": "Performance depends on the hardware.",
+      "review": 4
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Unreal Insights?",
+      "options": [
+        "Content Browser ▸ Flipbook",
+        "Edit ▸ Project Settings ▸ Project ▸ Description",
+        "Tools ▸ Run Unreal Insights"
+      ],
+      "correct": 2,
+      "explanation": "Unreal: Tools ▸ Run Unreal Insights. It is in the Unreal Insights.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unity steps in order.",
+      "options": [
+        "Tick Development Build and Autoconnect Profiler.",
+        "Build And Run to the phone.",
+        "Pick the device in the Profiler's target list.",
+        "Record and find the most expensive marker."
+      ],
+      "correct": 0,
+      "explanation": "In Unity: 1. Tick Development Build and Autoconnect Profiler. 2. Build And Run to the phone. 3. Pick the device in the Profiler's target list. 4. Record and find the most expensive marker.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

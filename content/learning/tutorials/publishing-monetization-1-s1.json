@@ -1,0 +1,265 @@
+{
+  "id": "publishing-monetization-1-s1",
+  "kind": "tutorial",
+  "title": "Prepare a store listing: Prepare a store listing",
+  "parent": "publishing-monetization-1",
+  "order": 1,
+  "what": {
+    "goal": "Write a store listing: name, short description, 5 screenshots and a capsule image.",
+    "why": "Players decide in seconds. Clear screenshots and a one-line hook decide whether they click.",
+    "result": "A ready-to-upload listing with text and images at the store's sizes.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 7,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "None"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Export to Web",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Export to Web"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Player Settings",
+      "breadcrumb": [
+        [
+          "Edit",
+          "Project Settings",
+          "Player"
+        ],
+        [
+          "Window",
+          "General",
+          "Recorder"
+        ]
+      ],
+      "panel": "Project Settings ▸ Player",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-PlayerSettings.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Project Description",
+      "breadcrumb": [
+        [
+          "Edit",
+          "Project Settings",
+          "Project",
+          "Description"
+        ],
+        [
+          "Edit",
+          "Project Settings",
+          "Platforms",
+          "Windows",
+          "Game Icon"
+        ]
+      ],
+      "panel": "Project Settings",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "Application Config",
+      "breadcrumb": [
+        [
+          "Project",
+          "Project Settings",
+          "Application",
+          "Config"
+        ]
+      ],
+      "panel": "Project Settings",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/tutorials/export/exporting_projects.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Play your game and take 5 screenshots of real gameplay.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Write a one-line hook and a short description.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Export a build to link from the listing.",
+          "where": "Create toolbar ▸ Export to Web",
+          "image": ""
+        }
+      ],
+      "check": "Your listing shows the game in one line and 5 screenshots.",
+      "mistakes": [
+        {
+          "problem": "Screenshots show menus.",
+          "fix": "Show moments of play."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Set Company Name, Product Name and Version.",
+          "where": "Edit ▸ Project Settings ▸ Player",
+          "image": ""
+        },
+        {
+          "action": "Set the Default Icon.",
+          "where": "Edit ▸ Project Settings ▸ Player ▸ Icon",
+          "image": ""
+        },
+        {
+          "action": "Capture gameplay screenshots in the Game view.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Write the hook and description.",
+          "where": "Your notes",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "ScreenCapture.CaptureScreenshot(\"shot1.png\");"
+      },
+      "check": "Name, icon and 5 screenshots are ready.",
+      "mistakes": [
+        {
+          "problem": "Wrong name in the build.",
+          "fix": "Product Name sets the built game's name."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Fill in Project Name, Company and Version.",
+          "where": "Edit ▸ Project Settings ▸ Project ▸ Description",
+          "image": ""
+        },
+        {
+          "action": "Set the game icon.",
+          "where": "Edit ▸ Project Settings ▸ Platforms ▸ Windows ▸ Game Icon",
+          "image": ""
+        },
+        {
+          "action": "Take screenshots during Play (console: HighResShot 1).",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Write the hook and description.",
+          "where": "Your notes",
+          "image": ""
+        }
+      ],
+      "check": "Project info and screenshots are ready.",
+      "mistakes": [
+        {
+          "problem": "Screenshot folder unknown.",
+          "fix": "HighResShot saves to Saved/Screenshots."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Set Name, Description and Icon.",
+          "where": "Project ▸ Project Settings ▸ Application ▸ Config",
+          "image": ""
+        },
+        {
+          "action": "Run and capture screenshots.",
+          "where": "Run bar ▸ Run Project (F5)",
+          "image": ""
+        },
+        {
+          "action": "Write the hook and description.",
+          "where": "Your notes",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "get_viewport().get_texture().get_image().save_png(\"user://shot1.png\")"
+      },
+      "check": "Name, icon and screenshots are ready.",
+      "mistakes": [
+        {
+          "problem": "Icon missing in export.",
+          "fix": "Also set the icon in the export preset."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What should store screenshots show?",
+      "options": [
+        "Real moments of gameplay",
+        "Only the title menu",
+        "The settings screen"
+      ],
+      "correct": 0,
+      "explanation": "Players want to see what they will do.",
+      "review": 3
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you find Application Config?",
+      "options": [
+        "Scene dock ▸ + ▸ StaticBody2D",
+        "Scene dock ▸ + ▸ CharacterBody2D",
+        "Project ▸ Project Settings ▸ Application ▸ Config"
+      ],
+      "correct": 2,
+      "explanation": "Godot: Project ▸ Project Settings ▸ Application ▸ Config. It is in the Project Settings.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unreal steps in order.",
+      "options": [
+        "Fill in Project Name, Company and Version.",
+        "Set the game icon.",
+        "Take screenshots during Play (console: HighResShot 1).",
+        "Write the hook and description."
+      ],
+      "correct": 0,
+      "explanation": "In Unreal: 1. Fill in Project Name, Company and Version. 2. Set the game icon. 3. Take screenshots during Play (console: HighResShot 1). 4. Write the hook and description.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,254 @@
+{
+  "id": "collider",
+  "kind": "glossary",
+  "title": "Collider",
+  "parent": "Engines",
+  "order": 7,
+  "what": {
+    "goal": "A shape used for collision or overlap tests.",
+    "why": "Without colliders, objects pass through each other. Colliders make ground solid and let you detect hits and pickups.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Collider node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Collider",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Box Collider 2D",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Add Component",
+          "Box Collider 2D"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/2d-physics/collider/box-collider/box-collider-2d-reference.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Box Collision",
+      "breadcrumb": [
+        [
+          "Components",
+          "Add",
+          "Box Collision"
+        ]
+      ],
+      "panel": "Components and Details",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/collision-in-unreal-engine---overview?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "CollisionShape2D",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "CollisionShape2D"
+        ]
+      ],
+      "panel": "Scene dock and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_collisionshape2d.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open a Platformer project.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Add a Collider node.",
+          "where": "Node ▸ Collider ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Play",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The player lands on platforms.",
+      "mistakes": [
+        {
+          "problem": "Falls through.",
+          "fix": "Add the Collider node."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Select the object.",
+          "where": "Hierarchy",
+          "image": ""
+        },
+        {
+          "action": "Add Box Collider 2D.",
+          "where": "Inspector ▸ Add Component ▸ Box Collider 2D",
+          "image": ""
+        },
+        {
+          "action": "Fit the bounds with Edit Collider.",
+          "where": "Inspector ▸ Box Collider 2D ▸ Edit Collider",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "GetComponent<BoxCollider2D>().isTrigger = false;"
+      },
+      "check": "Objects stop on contact.",
+      "mistakes": [
+        {
+          "problem": "2D and 3D mixed.",
+          "fix": "Use 2D colliders with Rigidbody 2D."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Open an Actor Blueprint.",
+          "where": "Content Browser",
+          "image": ""
+        },
+        {
+          "action": "Add Box Collision.",
+          "where": "Components ▸ Add ▸ Box Collision",
+          "image": ""
+        },
+        {
+          "action": "Set Collision Presets.",
+          "where": "Details panel ▸ Collision ▸ Collision Presets",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "blueprint",
+        "text": "Box Collision → Set Collision Profile Name (BlockAll)"
+      },
+      "check": "The box blocks or overlaps as set.",
+      "mistakes": [
+        {
+          "problem": "Overlap instead of block.",
+          "fix": "Use BlockAll for solid objects."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Select a physics body.",
+          "where": "Scene dock",
+          "image": ""
+        },
+        {
+          "action": "Add a CollisionShape2D child.",
+          "where": "Scene dock ▸ + ▸ CollisionShape2D",
+          "image": ""
+        },
+        {
+          "action": "Set Shape.",
+          "where": "Inspector ▸ Shape ▸ New RectangleShape2D",
+          "image": ""
+        },
+        {
+          "action": "Run the scene.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "$CollisionShape2D.disabled = false"
+      },
+      "check": "Bodies collide.",
+      "mistakes": [
+        {
+          "problem": "Yellow warning.",
+          "fix": "Assign a Shape."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a collider?",
+      "options": [
+        "A session in which players try a game and share feedback.",
+        "A shape used for collision or overlap tests.",
+        "A reusable Unity object setup saved as an asset."
+      ],
+      "correct": 1,
+      "explanation": "Collider: A shape used for collision or overlap tests.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In our Visual Editor, where do you find Collider node?",
+      "options": [
+        "Create ▸ Your project ▸ Node ▸ Collider ▸ Add node",
+        "Create ▸ Your project ▸ Node ▸ Gravity ▸ Add node",
+        "Create ▸ Your project ▸ Assets"
+      ],
+      "correct": 0,
+      "explanation": "Our editor: Create ▸ Your project ▸ Node ▸ Collider ▸ Add node. It is in the Node list.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "unity-2d-starter-path-1-s1",
+    "unity-2d-starter-path-2-s1",
+    "unity-2d-starter-path-3-s1",
+    "unreal-engine-5-blueprints-1-s1",
+    "unreal-engine-5-blueprints-3-s1",
+    "godot-4-fundamentals-1-s1"
+  ]
+}

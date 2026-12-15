@@ -1,0 +1,231 @@
+{
+  "id": "prefab",
+  "kind": "glossary",
+  "title": "Prefab",
+  "parent": "Engines",
+  "order": 32,
+  "what": {
+    "goal": "A reusable Unity object setup saved as an asset.",
+    "why": "Prefabs let you make one object (like a coin) and reuse it everywhere; change the prefab and every copy updates.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "Duplicate asset",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Assets"
+        ]
+      ],
+      "panel": "Assets",
+      "image": "",
+      "notes": "Our editor has no prefabs. Closest alternative: reuse the same asset; its nodes apply to every copy.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Prefab",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Drag object",
+          "Project window"
+        ]
+      ],
+      "panel": "Hierarchy and Project",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/CreatingPrefabs.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Blueprint Class",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Add",
+          "Blueprint Class",
+          "Actor"
+        ]
+      ],
+      "panel": "Content Browser",
+      "image": "",
+      "notes": "Unreal's prefab equivalent is a Blueprint Class.",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "Scene (.tscn)",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "Right-click",
+          "Save Branch as Scene"
+        ]
+      ],
+      "panel": "Scene dock",
+      "image": "",
+      "notes": "Godot's prefab equivalent is a saved scene.",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Place one coin.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Place more of the same asset.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Play",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "All coins behave the same.",
+      "mistakes": [
+        {
+          "problem": "Different behaviours.",
+          "fix": "Use the same nodes for all."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Set up an object.",
+          "where": "Hierarchy",
+          "image": ""
+        },
+        {
+          "action": "Drag it into the Project window.",
+          "where": "Hierarchy ▸ drag ▸ Project window",
+          "image": ""
+        },
+        {
+          "action": "Drag the prefab into the scene again.",
+          "where": "Project ▸ drag ▸ Scene",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "Instantiate(coinPrefab, position, Quaternion.identity);"
+      },
+      "check": "Copies update when you edit the prefab.",
+      "mistakes": [
+        {
+          "problem": "Edits only on one copy.",
+          "fix": "Open the prefab or use Overrides ▸ Apply All."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create an Actor Blueprint.",
+          "where": "Content Browser ▸ Add ▸ Blueprint Class ▸ Actor",
+          "image": ""
+        },
+        {
+          "action": "Set it up.",
+          "where": "Blueprint editor",
+          "image": ""
+        },
+        {
+          "action": "Place many copies.",
+          "where": "Content Browser ▸ drag ▸ Viewport",
+          "image": ""
+        }
+      ],
+      "check": "Copies update from the Blueprint.",
+      "mistakes": [
+        {
+          "problem": "Editing an instance.",
+          "fix": "Edit the Blueprint asset."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Build the object.",
+          "where": "Scene dock",
+          "image": ""
+        },
+        {
+          "action": "Right-click its root ▸ Save Branch as Scene.",
+          "where": "Scene dock ▸ Right-click ▸ Save Branch as Scene",
+          "image": ""
+        },
+        {
+          "action": "Instance it again.",
+          "where": "Scene dock ▸ Instantiate Child Scene",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "var coin = preload(\"res://coin.tscn\").instantiate()\nadd_child(coin)"
+      },
+      "check": "Instances update from the scene.",
+      "mistakes": [
+        {
+          "problem": "Editable Children confusion.",
+          "fix": "Edit the .tscn itself."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a prefab?",
+      "options": [
+        "A test level made with temporary geometry.",
+        "A reusable Unity object setup saved as an asset.",
+        "A pose or value that anchors an animation."
+      ],
+      "correct": 1,
+      "explanation": "Prefab: A reusable Unity object setup saved as an asset.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Prefab?",
+      "options": [
+        "Inspector ▸ Add Component ▸ Rigidbody 2D",
+        "Window ▸ General ▸ Device Simulator",
+        "Hierarchy ▸ Drag object ▸ Project window"
+      ],
+      "correct": 2,
+      "explanation": "Unity: Hierarchy ▸ Drag object ▸ Project window. It is in the Hierarchy and Project.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "unity-2d-starter-path-3-s1",
+    "unreal-engine-5-blueprints-1-s1",
+    "godot-4-fundamentals-1-s1",
+    "c-for-game-developers-2-s1",
+    "shaders-vfx-3-s1"
+  ]
+}

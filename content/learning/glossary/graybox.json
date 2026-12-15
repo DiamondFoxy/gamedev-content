@@ -1,0 +1,224 @@
+{
+  "id": "graybox",
+  "kind": "glossary",
+  "title": "Graybox",
+  "parent": "Design",
+  "order": 18,
+  "what": {
+    "goal": "A test level made with temporary geometry.",
+    "why": "Grayboxing tests layout cheaply before art. Fix the level's flow while changes are fast.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Tiles",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Assets"
+        ]
+      ],
+      "panel": "Assets",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "ProBuilder",
+      "breadcrumb": [
+        [
+          "Tools",
+          "ProBuilder",
+          "ProBuilder Window"
+        ]
+      ],
+      "panel": "ProBuilder window",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "unreal": {
+      "available": true,
+      "name": "Modeling Mode / Cube Grid",
+      "breadcrumb": [
+        [
+          "Modes",
+          "Modeling"
+        ],
+        [
+          "Quickly Add to the Project",
+          "Place Actors",
+          "Shapes"
+        ]
+      ],
+      "panel": "Modes toolbar",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/modeling-mode-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "CSG nodes",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "CSGBox3D"
+        ]
+      ],
+      "panel": "Scene dock",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/tutorials/3d/csg_tools.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Place plain tiles.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Play the route.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Move tiles to fix flow.",
+          "where": "Scene preview",
+          "image": ""
+        }
+      ],
+      "check": "The route plays well with plain tiles.",
+      "mistakes": [
+        {
+          "problem": "Decorating early.",
+          "fix": "Fix flow first."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Install ProBuilder.",
+          "where": "Window ▸ Package Manager",
+          "image": ""
+        },
+        {
+          "action": "Open the ProBuilder window.",
+          "where": "Tools ▸ ProBuilder ▸ ProBuilder Window",
+          "image": ""
+        },
+        {
+          "action": "Create shapes for the level.",
+          "where": "ProBuilder ▸ New Shape",
+          "image": ""
+        }
+      ],
+      "check": "A gray level you can walk.",
+      "mistakes": [
+        {
+          "problem": "No collisions.",
+          "fix": "ProBuilder meshes get a Mesh Collider; check it."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Switch to Modeling Mode.",
+          "where": "Modes ▸ Modeling",
+          "image": ""
+        },
+        {
+          "action": "Use Cube Grid to block out.",
+          "where": "Modeling ▸ Create ▸ Cube Grid",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "A blocked-out level.",
+      "mistakes": [
+        {
+          "problem": "Plugin off.",
+          "fix": "Enable Modeling Tools Editor Mode."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add CSGBox3D nodes.",
+          "where": "Scene dock ▸ + ▸ CSGBox3D",
+          "image": ""
+        },
+        {
+          "action": "Tick Use Collision.",
+          "where": "Inspector ▸ Use Collision",
+          "image": ""
+        },
+        {
+          "action": "Run the scene.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "A walkable gray level.",
+      "mistakes": [
+        {
+          "problem": "Falls through.",
+          "fix": "Tick Use Collision."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a graybox?",
+      "options": [
+        "A time-limited event for making a game.",
+        "A test level made with temporary geometry.",
+        "The cycle that reads input, updates state, and draws a frame."
+      ],
+      "correct": 1,
+      "explanation": "Graybox: A test level made with temporary geometry.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Modeling Mode / Cube Grid?",
+      "options": [
+        "My Blueprint ▸ Event Dispatchers ▸ +",
+        "Modes ▸ Modeling",
+        "Details panel ▸ Sprite Color"
+      ],
+      "correct": 1,
+      "explanation": "Unreal: Modes ▸ Modeling. It is in the Modes toolbar.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "level-design-101-1-s1",
+    "level-design-101-3-s1"
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "id": "2d-game-art-animation-3-s1",
+  "kind": "tutorial",
+  "title": "Pack sprites: Pack sprites into an atlas",
+  "parent": "2d-game-art-animation-3",
+  "order": 1,
+  "what": {
+    "goal": "Combine many small sprites into one sprite atlas so the game draws them efficiently.",
+    "why": "One atlas means fewer texture switches and draw calls, which keeps the frame rate steady on weaker devices.",
+    "result": "One atlas holding your character and item sprites, used in the game.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 11,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Plan keyframes"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "Assets panel",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Assets"
+        ]
+      ],
+      "panel": "Assets panel",
+      "image": "",
+      "notes": "Our editor packs its own assets automatically. Closest alternative: keep sprites the same size and style so they pack well when exported.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Sprite Atlas",
+      "breadcrumb": [
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "2D",
+          "Sprite Atlas"
+        ],
+        [
+          "Inspector",
+          "Objects for Packing",
+          "+"
+        ]
+      ],
+      "panel": "Project and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/sprite/atlas/atlas-landing.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Extract Sprites",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Right-click texture",
+          "Sprite Actions",
+          "Extract Sprites"
+        ]
+      ],
+      "panel": "Content Browser",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/paper-2d-sprites-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "AtlasTexture",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Texture",
+          "New AtlasTexture"
+        ],
+        [
+          "Bottom panel",
+          "SpriteFrames"
+        ]
+      ],
+      "panel": "Inspector and SpriteFrames panel",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_atlastexture.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open Assets and review your sprites.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Remove sprites you don't use.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Press Play to confirm nothing is missing.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Only the sprites you use remain.",
+      "mistakes": [
+        {
+          "problem": "Unused art.",
+          "fix": "Delete sprites the game doesn't show."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create a Sprite Atlas.",
+          "where": "Project ▸ Right-click ▸ Create ▸ 2D ▸ Sprite Atlas",
+          "image": ""
+        },
+        {
+          "action": "Add your sprite folder to Objects for Packing.",
+          "where": "Inspector ▸ Objects for Packing ▸ +",
+          "image": ""
+        },
+        {
+          "action": "Click Pack Preview.",
+          "where": "Inspector ▸ Pack Preview",
+          "image": "",
+          "see": "All sprites appear on one texture."
+        },
+        {
+          "action": "Press Play.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The atlas preview shows all sprites on one texture.",
+      "mistakes": [
+        {
+          "problem": "Atlas not used.",
+          "fix": "Set Edit ▸ Project Settings ▸ Editor ▸ Sprite Packer Mode to Sprite Atlas V2 - Enabled."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Put all frames on one sprite-sheet texture.",
+          "where": "Your art tool",
+          "image": ""
+        },
+        {
+          "action": "Import it and extract sprites.",
+          "where": "Content Browser ▸ Right-click texture ▸ Sprite Actions ▸ Extract Sprites",
+          "image": ""
+        },
+        {
+          "action": "Use the extracted sprites in a Flipbook.",
+          "where": "Content Browser ▸ Create Flipbook",
+          "image": ""
+        }
+      ],
+      "check": "Many sprites come from one texture.",
+      "mistakes": [
+        {
+          "problem": "Blurry pixels.",
+          "fix": "Right-click the texture ▸ Sprite Actions ▸ Apply Paper2D Texture Settings."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Put frames on one sprite sheet.",
+          "where": "Your art tool",
+          "image": ""
+        },
+        {
+          "action": "Add an AnimatedSprite2D and create New SpriteFrames.",
+          "where": "Inspector ▸ Sprite Frames ▸ New SpriteFrames",
+          "image": ""
+        },
+        {
+          "action": "Use Add frames from sprite sheet.",
+          "where": "Bottom panel ▸ SpriteFrames ▸ grid icon",
+          "image": ""
+        },
+        {
+          "action": "Run.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "All frames come from one sheet.",
+      "mistakes": [
+        {
+          "problem": "Frames cut wrong.",
+          "fix": "Set the horizontal and vertical frame counts to match the sheet."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Why pack sprites into an atlas?",
+      "options": [
+        "Fewer texture switches, so drawing is faster",
+        "It makes sprites larger",
+        "It adds animation automatically"
+      ],
+      "correct": 0,
+      "explanation": "One texture can be drawn in fewer batches.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Sprite Atlas?",
+      "options": [
+        "Hierarchy ▸ Right-click ▸ UI ▸ Button - TextMeshPro",
+        "Project ▸ Right-click ▸ Create ▸ 2D ▸ Sprite Atlas",
+        "Inspector ▸ Add Component ▸ Rigidbody 2D"
+      ],
+      "correct": 1,
+      "explanation": "Unity: Project ▸ Right-click ▸ Create ▸ 2D ▸ Sprite Atlas. It is in the Project and Inspector.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "Put frames on one sprite sheet.",
+        "Add an AnimatedSprite2D and create New SpriteFrames.",
+        "Use Add frames from sprite sheet.",
+        "Run."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. Put frames on one sprite sheet. 2. Add an AnimatedSprite2D and create New SpriteFrames. 3. Use Add frames from sprite sheet. 4. Run.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

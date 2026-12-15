@@ -1,0 +1,271 @@
+{
+  "id": "2d-2",
+  "kind": "chapter",
+  "title": "Window and drawing",
+  "parent": "2d",
+  "order": 1,
+  "what": {
+    "goal": "Draw a ground tile and place a player sprite above it at chosen coordinates.",
+    "why": "A sprite is a visible image. Coordinates place it on the screen.",
+    "result": "A ground and a player sprite in place, visible in the running game.",
+    "image": "",
+    "difficulty": "Easy",
+    "minutes": 15,
+    "reward": {
+      "xp": 20,
+      "gems": 10
+    },
+    "prerequisites": [
+      "Game idea and loop"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Assets panel",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Assets"
+        ]
+      ],
+      "panel": "Assets panel and scene preview",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Sprite Renderer",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Right-click",
+          "2D Object",
+          "Sprites",
+          "Square"
+        ],
+        [
+          "Inspector",
+          "Transform",
+          "Position"
+        ]
+      ],
+      "panel": "Hierarchy and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/sprite/renderer/sprite-renderer-reference.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Paper2D Sprite",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Right-click texture",
+          "Sprite Actions",
+          "Create Sprite"
+        ],
+        [
+          "Details panel",
+          "Transform",
+          "Location"
+        ]
+      ],
+      "panel": "Content Browser and Details",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/paper-2d-sprites-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "Sprite2D",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "Sprite2D"
+        ],
+        [
+          "Inspector",
+          "Node2D",
+          "Transform",
+          "Position"
+        ]
+      ],
+      "panel": "Scene dock and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_sprite2d.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open a Platformer project.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Drag a tile and a character into the scene.",
+          "where": "Create ▸ Assets ▸ drag into scene",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Ground and player are visible.",
+      "mistakes": [
+        {
+          "problem": "Asset placed off-screen.",
+          "fix": "Drop it inside the preview area."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create a Square named Ground.",
+          "where": "Hierarchy ▸ Right-click ▸ 2D Object ▸ Sprites ▸ Square",
+          "image": ""
+        },
+        {
+          "action": "Set its Position to (0, -2, 0) and Scale X to 10.",
+          "where": "Inspector ▸ Transform",
+          "image": ""
+        },
+        {
+          "action": "Create a Player square at (0, 1, 0).",
+          "where": "Inspector ▸ Transform ▸ Position",
+          "image": ""
+        },
+        {
+          "action": "Play.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "A wide ground and a player above it show in the Game view.",
+      "mistakes": [
+        {
+          "problem": "Sprite invisible.",
+          "fix": "Keep Z at 0 and in front of the camera."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Import ground and player images.",
+          "where": "Content Browser ▸ Import",
+          "image": ""
+        },
+        {
+          "action": "Create sprites from them.",
+          "where": "Content Browser ▸ Right-click texture ▸ Sprite Actions ▸ Create Sprite",
+          "image": ""
+        },
+        {
+          "action": "Drag both into the level and set their Location.",
+          "where": "Details panel ▸ Transform ▸ Location",
+          "image": ""
+        },
+        {
+          "action": "Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Both sprites are visible.",
+      "mistakes": [
+        {
+          "problem": "Sprite edge-on.",
+          "fix": "View from the side (sprites face +Y by default)."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add a Sprite2D for the ground and one for the player.",
+          "where": "Scene dock ▸ + ▸ Sprite2D",
+          "image": ""
+        },
+        {
+          "action": "Drag images into Texture.",
+          "where": "Inspector ▸ Texture",
+          "image": ""
+        },
+        {
+          "action": "Set Position for each.",
+          "where": "Inspector ▸ Node2D ▸ Transform ▸ Position",
+          "image": ""
+        },
+        {
+          "action": "Run.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "Both sprites are visible.",
+      "mistakes": [
+        {
+          "problem": "Off-screen.",
+          "fix": "Godot 2D origin is top-left; Y grows downward."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is the visible image of the player called?",
+      "options": [
+        "The collider",
+        "The input map",
+        "The sprite"
+      ],
+      "correct": 2,
+      "explanation": "A sprite is a visible image. Coordinates place it on the screen.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you find Sprite2D?",
+      "options": [
+        "Scene dock ▸ + ▸ CanvasLayer",
+        "Script editor",
+        "Scene dock ▸ + ▸ Sprite2D"
+      ],
+      "correct": 2,
+      "explanation": "Godot: Scene dock ▸ + ▸ Sprite2D. It is in the Scene dock and Inspector.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unreal steps in order.",
+      "options": [
+        "Import ground and player images.",
+        "Create sprites from them.",
+        "Drag both into the level and set their Location.",
+        "Play."
+      ],
+      "correct": 0,
+      "explanation": "In Unreal: 1. Import ground and player images. 2. Create sprites from them. 3. Drag both into the level and set their Location. 4. Play.",
+      "review": 1
+    }
+  ],
+  "practice": {
+    "label": "Open the Platformer template",
+    "to": "/create"
+  },
+  "links": []
+}

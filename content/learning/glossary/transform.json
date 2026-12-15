@@ -1,0 +1,232 @@
+{
+  "id": "transform",
+  "kind": "glossary",
+  "title": "Transform",
+  "parent": "Engines",
+  "order": 45,
+  "what": {
+    "goal": "Position, rotation, and scale of an object.",
+    "why": "Every object has a position, rotation and scale. Changing the transform is how things move.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Move node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Move",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Transform",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Transform"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Transform",
+      "breadcrumb": [
+        [
+          "Details panel",
+          "Transform"
+        ]
+      ],
+      "panel": "Details panel",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "Transform",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Node2D",
+          "Transform"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add Move.",
+          "where": "Node ▸ Move ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Set Move value.",
+          "where": "Inspector ▸ Move value",
+          "image": ""
+        },
+        {
+          "action": "Play",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The object changes position.",
+      "mistakes": [
+        {
+          "problem": "Too fast.",
+          "fix": "Lower the value."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Select an object.",
+          "where": "Hierarchy",
+          "image": ""
+        },
+        {
+          "action": "Edit Position, Rotation, Scale.",
+          "where": "Inspector ▸ Transform",
+          "image": ""
+        },
+        {
+          "action": "Change it in code.",
+          "where": "Code editor",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "transform.position += Vector3.right * Time.deltaTime;"
+      },
+      "check": "The object moves.",
+      "mistakes": [
+        {
+          "problem": "Moving physics bodies via transform.",
+          "fix": "Use Rigidbody methods instead."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Select an actor.",
+          "where": "Viewport",
+          "image": ""
+        },
+        {
+          "action": "Edit Location, Rotation, Scale.",
+          "where": "Details panel ▸ Transform",
+          "image": ""
+        },
+        {
+          "action": "Use Set Actor Location in Blueprint.",
+          "where": "Event Graph",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "blueprint",
+        "text": "Set Actor Location (New Location)"
+      },
+      "check": "The actor moves.",
+      "mistakes": [
+        {
+          "problem": "Mobility Static.",
+          "fix": "Set Movable."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Select a node.",
+          "where": "Scene dock",
+          "image": ""
+        },
+        {
+          "action": "Edit Position, Rotation, Scale.",
+          "where": "Inspector ▸ Node2D ▸ Transform",
+          "image": ""
+        },
+        {
+          "action": "Change it in code.",
+          "where": "Script editor",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "position += Vector2.RIGHT * 100 * delta"
+      },
+      "check": "The node moves.",
+      "mistakes": [
+        {
+          "problem": "Moving bodies via position.",
+          "fix": "Use move_and_slide or forces."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a transform?",
+      "options": [
+        "Unreal's visual scripting asset.",
+        "A shape used for collision or overlap tests.",
+        "Position, rotation, and scale of an object."
+      ],
+      "correct": 2,
+      "explanation": "Transform: Position, rotation, and scale of an object.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you find Transform?",
+      "options": [
+        "Inspector ▸ Texture ▸ New AtlasTexture",
+        "Inspector ▸ Node2D ▸ Transform",
+        "Scene dock ▸ + ▸ Area2D"
+      ],
+      "correct": 1,
+      "explanation": "Godot: Inspector ▸ Node2D ▸ Transform. It is in the Inspector.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "unity-2d-starter-path-2-s1",
+    "2d-game-art-animation-2-s1",
+    "2d-3",
+    "3d-3"
+  ]
+}

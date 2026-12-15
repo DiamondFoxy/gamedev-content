@@ -1,0 +1,221 @@
+{
+  "id": "texture-atlas",
+  "kind": "glossary",
+  "title": "Texture atlas",
+  "parent": "Art",
+  "order": 44,
+  "what": {
+    "goal": "One image holding several smaller textures.",
+    "why": "Atlases combine many images into one, so the game draws faster.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "Assets",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Assets"
+        ]
+      ],
+      "panel": "Assets",
+      "image": "",
+      "notes": "Our editor packs assets automatically. Closest alternative: keep sprites few and consistent.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Sprite Atlas",
+      "breadcrumb": [
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "2D",
+          "Sprite Atlas"
+        ]
+      ],
+      "panel": "Project and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "unreal": {
+      "available": true,
+      "name": "Sprite sheet",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Right-click texture",
+          "Sprite Actions",
+          "Extract Sprites"
+        ]
+      ],
+      "panel": "Content Browser",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": true,
+      "name": "AtlasTexture",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Texture",
+          "New AtlasTexture"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_atlastexture.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Keep sprites consistent in size.",
+          "where": "Your art tool",
+          "image": ""
+        },
+        {
+          "action": "Remove unused assets.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Play",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Only needed assets remain.",
+      "mistakes": [
+        {
+          "problem": "Unused art.",
+          "fix": "Delete it."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create a Sprite Atlas.",
+          "where": "Project ▸ Right-click ▸ Create ▸ 2D ▸ Sprite Atlas",
+          "image": ""
+        },
+        {
+          "action": "Add sprites to Objects for Packing.",
+          "where": "Inspector ▸ Objects for Packing",
+          "image": ""
+        },
+        {
+          "action": "Click Pack Preview.",
+          "where": "Inspector ▸ Pack Preview",
+          "image": ""
+        }
+      ],
+      "check": "Sprites pack into one texture.",
+      "mistakes": [
+        {
+          "problem": "Not used at runtime.",
+          "fix": "Enable Sprite Atlas V2 in Editor settings."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Import one sheet.",
+          "where": "Content Browser ▸ Import",
+          "image": ""
+        },
+        {
+          "action": "Extract Sprites.",
+          "where": "Right-click ▸ Sprite Actions ▸ Extract Sprites",
+          "image": ""
+        },
+        {
+          "action": "Use them.",
+          "where": "Flipbook",
+          "image": ""
+        }
+      ],
+      "check": "Sprites come from one texture.",
+      "mistakes": [
+        {
+          "problem": "Wrong grid.",
+          "fix": "Set the cell size."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Create a New AtlasTexture.",
+          "where": "Inspector ▸ Texture ▸ New AtlasTexture",
+          "image": ""
+        },
+        {
+          "action": "Set Atlas to the sheet.",
+          "where": "Inspector ▸ Atlas",
+          "image": ""
+        },
+        {
+          "action": "Set the Region.",
+          "where": "Inspector ▸ Region",
+          "image": ""
+        }
+      ],
+      "check": "Shows one region of the sheet.",
+      "mistakes": [
+        {
+          "problem": "Bleeding edges.",
+          "fix": "Add padding."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a texture atlas?",
+      "options": [
+        "A record of contributors and sources.",
+        "One image holding several smaller textures.",
+        "How challenge changes over the course of a game."
+      ],
+      "correct": 1,
+      "explanation": "Texture atlas: One image holding several smaller textures.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Sprite Atlas?",
+      "options": [
+        "Inspector ▸ Button ▸ On Click ()",
+        "Inspector ▸ Sprite Renderer ▸ Color",
+        "Project ▸ Right-click ▸ Create ▸ 2D ▸ Sprite Atlas"
+      ],
+      "correct": 2,
+      "explanation": "Unity: Project ▸ Right-click ▸ Create ▸ 2D ▸ Sprite Atlas. It is in the Project and Inspector.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "2d-game-art-animation-3-s1"
+  ]
+}

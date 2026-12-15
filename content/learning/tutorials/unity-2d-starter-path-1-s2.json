@@ -1,0 +1,315 @@
+{
+  "id": "unity-2d-starter-path-1-s2",
+  "kind": "tutorial",
+  "title": "Setting Up Your First 2D Scene: Test and improve",
+  "parent": "unity-2d-starter-path-1",
+  "order": 2,
+  "what": {
+    "goal": "Test your “make a player stand on the ground” result and improve one thing.",
+    "why": "Testing straight after you build something shows whether it works the way you planned. Changing one value per run tells you exactly which change made it better.",
+    "result": "A tested make a player stand on the ground result, plus one improvement you noted.",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 5,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Setting Up Your First 2D Scene: Make a player stand on the ground"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Play",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Play mode",
+      "breadcrumb": [
+        [
+          "Toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "General",
+          "Console"
+        ]
+      ],
+      "panel": "Toolbar, Game view and Console",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/GameView.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Play In Editor",
+      "breadcrumb": [
+        [
+          "Level Editor toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "Output Log"
+        ]
+      ],
+      "panel": "Level Editor toolbar and Output Log",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/playing-and-simulating-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "Run Current Scene",
+      "breadcrumb": [
+        [
+          "Run bar",
+          "Run Current Scene (F6)"
+        ],
+        [
+          "Bottom panel",
+          "Output"
+        ]
+      ],
+      "panel": "Run bar and Output panel",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/getting_started/step_by_step/scripting_first_script.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The player falls and stops on the ground.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Create ▸ Your project ▸ Play.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Create toolbar",
+          "image": "",
+          "see": "The player falls and stops on the ground."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Choose output ▸ Choose input ▸ Connect nodes.",
+          "where": "Choose output ▸ Choose input ▸ Connect nodes",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The player falls and stops on the ground.",
+      "mistakes": [
+        {
+          "problem": "The player falls through the floor.",
+          "fix": "Make sure the Collider node is in the project and run Play again."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The Player square falls and stops on the Ground square.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Toolbar ▸ Play.",
+          "where": "Toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Toolbar, Game view and Console",
+          "image": "",
+          "see": "The Player square falls and stops on the Ground square."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Inspector ▸ Add Component ▸ Rigidbody 2D.",
+          "where": "Inspector ▸ Add Component ▸ Rigidbody 2D",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The Player square falls and stops on the Ground square.",
+      "mistakes": [
+        {
+          "problem": "The player falls through the ground.",
+          "fix": "Both objects need a 2D collider, and Ground's Is Trigger must be off."
+        },
+        {
+          "problem": "Nothing falls.",
+          "fix": "Add a Rigidbody 2D to the Player and keep Body Type on Dynamic."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The falling cube stops on the floor cube.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Level Editor toolbar ▸ Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Level Editor toolbar and Output Log",
+          "image": "",
+          "see": "The falling cube stops on the floor cube."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Details panel ▸ Physics ▸ Simulate Physics.",
+          "where": "Details panel ▸ Physics ▸ Simulate Physics",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The falling cube stops on the floor cube.",
+      "mistakes": [
+        {
+          "problem": "The cube floats.",
+          "fix": "Tick Simulate Physics on the falling cube, not on the floor."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The RigidBody2D falls and stops on the StaticBody2D.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Run bar ▸ Run Current Scene (F6).",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Run bar and Output panel",
+          "image": "",
+          "see": "The RigidBody2D falls and stops on the StaticBody2D."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Scene dock ▸ + ▸ RigidBody2D.",
+          "where": "Scene dock ▸ + ▸ RigidBody2D",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The RigidBody2D falls and stops on the StaticBody2D.",
+      "mistakes": [
+        {
+          "problem": "The body falls through.",
+          "fix": "Each body needs a CollisionShape2D child with a Shape assigned."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "In our Visual Editor, what should you see when “make a player stand on the ground” works?",
+      "options": [
+        "The player falls through the floor.",
+        "The player falls and stops on the ground.",
+        "Space jumps."
+      ],
+      "correct": 1,
+      "explanation": "Expected result: The player falls and stops on the ground.",
+      "review": 3
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you start a test run?",
+      "options": [
+        "Create ▸ Your project ▸ Play",
+        "Toolbar ▸ Play",
+        "Level Editor toolbar ▸ Play"
+      ],
+      "correct": 2,
+      "explanation": "Unreal: Level Editor toolbar ▸ Play (Play In Editor).",
+      "review": 2
+    },
+    {
+      "type": "order",
+      "prompt": "Put the testing routine in order.",
+      "options": [
+        "Write what you expect to see",
+        "Start a test run",
+        "Compare the result with what you expected",
+        "Change one value and run again"
+      ],
+      "correct": 0,
+      "explanation": "Expect, run, compare, then change one value. Changing one value per run shows which change made the difference.",
+      "review": 1
+    }
+  ],
+  "practice": {
+    "label": "Open the Platformer template",
+    "to": "/create"
+  },
+  "links": []
+}

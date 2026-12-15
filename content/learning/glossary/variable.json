@@ -1,0 +1,236 @@
+{
+  "id": "variable",
+  "kind": "glossary",
+  "title": "Variable",
+  "parent": "Programming",
+  "order": 48,
+  "what": {
+    "goal": "A named value stored by a program.",
+    "why": "Variables store the game's state: health, score and speed. Change them and the game changes.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Set Variable",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Set Variable",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Field",
+      "breadcrumb": [
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Scripting",
+          "MonoBehaviour Script"
+        ],
+        [
+          "Inspector",
+          "your script"
+        ]
+      ],
+      "panel": "Code editor and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Variable",
+      "breadcrumb": [
+        [
+          "My Blueprint",
+          "Variables",
+          "+"
+        ]
+      ],
+      "panel": "My Blueprint",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprint-variables-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "var",
+      "breadcrumb": [
+        [
+          "Script editor"
+        ]
+      ],
+      "panel": "Script editor",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add Set Variable.",
+          "where": "Node ▸ Set Variable ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Name it and set a value.",
+          "where": "Inspector ▸ Node text or name",
+          "image": ""
+        },
+        {
+          "action": "Read it with Get Variable.",
+          "where": "Node ▸ Get Variable ▸ Add node",
+          "image": ""
+        }
+      ],
+      "check": "The value is stored and read.",
+      "mistakes": [
+        {
+          "problem": "Name mismatch.",
+          "fix": "Use the same name."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Declare a field.",
+          "where": "Code editor",
+          "image": ""
+        },
+        {
+          "action": "Mark it [SerializeField].",
+          "where": "Code editor",
+          "image": ""
+        },
+        {
+          "action": "Edit it in the Inspector.",
+          "where": "Inspector ▸ your script",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "[SerializeField] int score;"
+      },
+      "check": "The value shows and changes.",
+      "mistakes": [
+        {
+          "problem": "Not visible.",
+          "fix": "Add [SerializeField]."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Add a variable.",
+          "where": "My Blueprint ▸ Variables ▸ +",
+          "image": ""
+        },
+        {
+          "action": "Pick its type.",
+          "where": "Details panel ▸ Variable Type",
+          "image": ""
+        },
+        {
+          "action": "Get/Set it in the graph.",
+          "where": "Event Graph",
+          "image": ""
+        }
+      ],
+      "check": "The value is used.",
+      "mistakes": [
+        {
+          "problem": "Default not saved.",
+          "fix": "Compile first."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Write var score := 0.",
+          "where": "Script editor",
+          "image": ""
+        },
+        {
+          "action": "Add @export to edit it.",
+          "where": "Script editor",
+          "image": ""
+        },
+        {
+          "action": "Change it in code.",
+          "where": "Script editor",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "@export var score := 0"
+      },
+      "check": "The value changes.",
+      "mistakes": [
+        {
+          "problem": "Type error.",
+          "fix": "Keep the same type."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a variable?",
+      "options": [
+        "A sequence of player actions and outcomes that repeats.",
+        "A named value stored by a program.",
+        "A record of contributors and sources."
+      ],
+      "correct": 1,
+      "explanation": "Variable: A named value stored by a program.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Field?",
+      "options": [
+        "Inspector ▸ your script",
+        "Project ▸ Right-click ▸ Create ▸ 2D ▸ Sprite Atlas",
+        "Inspector ▸ Transform"
+      ],
+      "correct": 0,
+      "explanation": "Unity: Inspector ▸ your script. It is in the Code editor and Inspector.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "unreal-engine-5-blueprints-4-s1",
+    "c-for-game-developers-1-s1",
+    "c-for-game-developers-2-s1",
+    "enemy-ai-behavior-trees-1-s1",
+    "enemy-ai-behavior-trees-2-s1"
+  ]
+}

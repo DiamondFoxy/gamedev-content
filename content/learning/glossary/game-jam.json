@@ -1,0 +1,219 @@
+{
+  "id": "game-jam",
+  "kind": "glossary",
+  "title": "Game jam",
+  "parent": "Publishing",
+  "order": 16,
+  "what": {
+    "goal": "A time-limited event for making a game.",
+    "why": "Jams teach you to scope small and finish. Finished small games build skills faster than unfinished big ones.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Template",
+      "breadcrumb": [
+        [
+          "Create",
+          "Platformer"
+        ]
+      ],
+      "panel": "Create",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": false,
+      "name": "Template project",
+      "breadcrumb": [
+        [
+          "Unity Hub",
+          "New project",
+          "Universal 2D"
+        ]
+      ],
+      "panel": "Unity Hub",
+      "image": "",
+      "notes": "Unity has no dedicated tool for this design idea. Closest alternative: start from a template.",
+      "verified": true
+    },
+    "unreal": {
+      "available": false,
+      "name": "Template project",
+      "breadcrumb": [
+        [
+          "Unreal Project Browser",
+          "Games"
+        ]
+      ],
+      "panel": "Project Browser",
+      "image": "",
+      "notes": "Unreal has no dedicated tool for this design idea. Closest alternative: start from a template.",
+      "verified": true
+    },
+    "godot": {
+      "available": false,
+      "name": "New project",
+      "breadcrumb": [
+        [
+          "Project Manager",
+          "Create"
+        ]
+      ],
+      "panel": "Project Manager",
+      "image": "",
+      "notes": "Godot has no dedicated tool for this design idea. Closest alternative: start a small new project.",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Pick a template.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Build one mechanic.",
+          "where": "Node list",
+          "image": ""
+        },
+        {
+          "action": "Export.",
+          "where": "Create toolbar ▸ Export to Web",
+          "image": ""
+        }
+      ],
+      "check": "A finished, exported game.",
+      "mistakes": [
+        {
+          "problem": "Too big.",
+          "fix": "One mechanic only."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Start from a template.",
+          "where": "Unity Hub ▸ New project",
+          "image": ""
+        },
+        {
+          "action": "Build the core mechanic.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Build for Web.",
+          "where": "File ▸ Build Profiles ▸ Web",
+          "image": ""
+        }
+      ],
+      "check": "Submitted build.",
+      "mistakes": [
+        {
+          "problem": "New tools mid-jam.",
+          "fix": "Use what you know."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Start from a template.",
+          "where": "Unreal Project Browser ▸ Games",
+          "image": ""
+        },
+        {
+          "action": "Build the core mechanic.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Package.",
+          "where": "Platforms ▸ Windows ▸ Package Project",
+          "image": ""
+        }
+      ],
+      "check": "Submitted build.",
+      "mistakes": [
+        {
+          "problem": "Huge download.",
+          "fix": "Keep content small."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Create a project.",
+          "where": "Project Manager ▸ Create",
+          "image": ""
+        },
+        {
+          "action": "Build the core mechanic.",
+          "where": "Run bar ▸ Run Project (F5)",
+          "image": ""
+        },
+        {
+          "action": "Export for Web.",
+          "where": "Project ▸ Export… ▸ Web",
+          "image": ""
+        }
+      ],
+      "check": "Submitted build.",
+      "mistakes": [
+        {
+          "problem": "Late export.",
+          "fix": "Export on day one."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a game jam?",
+      "options": [
+        "A named block of code attached to a type or object.",
+        "A scheduled checkpoint with a defined outcome.",
+        "A time-limited event for making a game."
+      ],
+      "correct": 2,
+      "explanation": "Game jam: A time-limited event for making a game.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In our Visual Editor, where do you find Template?",
+      "options": [
+        "Create ▸ Your project ▸ Node ▸ On Start ▸ Add node",
+        "Create ▸ Platformer",
+        "Create ▸ Your project ▸ Node ▸ Compare ▸ Add node"
+      ],
+      "correct": 1,
+      "explanation": "Our editor: Create ▸ Platformer. It is in the Create.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "unity-2d-starter-path-1-s1",
+    "unity-2d-starter-path-3-s1",
+    "unreal-engine-5-blueprints-2-s1",
+    "game-design-basics-1-s1",
+    "game-design-basics-3-s1",
+    "your-first-game-jam-1-s1"
+  ]
+}

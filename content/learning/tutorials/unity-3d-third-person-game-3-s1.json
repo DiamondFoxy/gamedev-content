@@ -1,0 +1,262 @@
+{
+  "id": "unity-3d-third-person-game-3-s1",
+  "kind": "tutorial",
+  "title": "Build a jump: Build a jump",
+  "parent": "unity-3d-third-person-game-3",
+  "order": 1,
+  "what": {
+    "goal": "Make the player jump when you press Space, only when grounded.",
+    "why": "A consistent jump is the base of 3D platforming. Grounded checks stop infinite jumps.",
+    "result": "A 3D character that jumps a set height and can't jump in mid-air.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 11,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Orbit a camera"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Jump node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Jump",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "CharacterController.isGrounded",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "ThirdPersonMove",
+          "Jump Height"
+        ],
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Scripting",
+          "MonoBehaviour Script"
+        ]
+      ],
+      "panel": "Code editor and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/CharacterController-isGrounded.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Jump Z Velocity",
+      "breadcrumb": [
+        [
+          "Components",
+          "Character Movement",
+          "Jump Z Velocity"
+        ],
+        [
+          "Event Graph",
+          "Right-click",
+          "Jump"
+        ]
+      ],
+      "panel": "Components and Details",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "is_on_floor()",
+      "breadcrumb": [
+        [
+          "Script editor"
+        ],
+        [
+          "Project",
+          "Project Settings",
+          "Input Map"
+        ]
+      ],
+      "panel": "Script editor",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_characterbody3d.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add On Key Pressed → Jump.",
+          "where": "Node ▸ Jump ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Set Jump height.",
+          "where": "Inspector ▸ Jump height",
+          "image": ""
+        },
+        {
+          "action": "Play and press Space.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Space jumps.",
+      "mistakes": [
+        {
+          "problem": "Too floaty.",
+          "fix": "Raise Gravity."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Open ThirdPersonMove.",
+          "where": "Project ▸ double-click script",
+          "image": ""
+        },
+        {
+          "action": "Add a jump.",
+          "where": "Code editor",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "[SerializeField] float jumpHeight = 1.5f;\n// in Update, after the grounded check:\nif (controller.isGrounded && Keyboard.current.spaceKey.wasPressedThisFrame)\n    fall.y = Mathf.Sqrt(jumpHeight * -2f * Physics.gravity.y);"
+          }
+        },
+        {
+          "action": "Play and press Space.",
+          "where": "Toolbar ▸ Play",
+          "image": "",
+          "see": "The player jumps about 1.5 m."
+        }
+      ],
+      "check": "The player jumps 1.5 m and only from the ground.",
+      "mistakes": [
+        {
+          "problem": "Jump sometimes fails.",
+          "fix": "Keep a small downward speed when grounded so isGrounded stays true."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Set Jump Z Velocity (e.g. 600).",
+          "where": "Components ▸ Character Movement ▸ Jump Z Velocity",
+          "image": ""
+        },
+        {
+          "action": "Bind IA_Jump to Jump / Stop Jumping.",
+          "where": "Event Graph ▸ Right-click ▸ Jump",
+          "image": ""
+        },
+        {
+          "action": "Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The character jumps and can't double jump.",
+      "mistakes": [
+        {
+          "problem": "Double jumps.",
+          "fix": "Jump Max Count should be 1."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Open the player script.",
+          "where": "Scene dock ▸ script icon",
+          "image": ""
+        },
+        {
+          "action": "Add the jump.",
+          "where": "Script editor",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "const JUMP_VELOCITY = 4.5\n\nif Input.is_action_just_pressed(\"ui_accept\") and is_on_floor():\n\tvelocity.y = JUMP_VELOCITY"
+          }
+        },
+        {
+          "action": "Run and press Space.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The player jumps from the floor only.",
+      "mistakes": [
+        {
+          "problem": "No jump.",
+          "fix": "In 3D up is positive Y; use a positive velocity."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "spot",
+      "prompt": "This Unity jump works in mid-air too. What's missing?",
+      "options": [
+        "A controller.isGrounded check",
+        "A Rigidbody",
+        "A camera"
+      ],
+      "correct": 0,
+      "explanation": "Only allow jumping when grounded.",
+      "review": 2,
+      "code": "if (Keyboard.current.spaceKey.wasPressedThisFrame)\n    fall.y = jumpSpeed;"
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Jump Z Velocity?",
+      "options": [
+        "Components ▸ Character Movement ▸ Jump Z Velocity",
+        "Viewport ▸ Console (`) ▸ HighResShot 1",
+        "Blueprint editor ▸ Event Graph"
+      ],
+      "correct": 0,
+      "explanation": "Unreal: Components ▸ Character Movement ▸ Jump Z Velocity. It is in the Components and Details.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these our Visual Editor steps in order.",
+      "options": [
+        "Add On Key Pressed → Jump.",
+        "Set Jump height.",
+        "Play and press Space."
+      ],
+      "correct": 0,
+      "explanation": "In our Visual Editor: 1. Add On Key Pressed → Jump. 2. Set Jump height. 3. Play and press Space.",
+      "review": 1
+    }
+  ],
+  "practice": {
+    "label": "Practise in Code Practice: Jump on command",
+    "to": "/code-lab?track=unity&exercise=unity-3"
+  },
+  "links": []
+}

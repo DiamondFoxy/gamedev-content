@@ -1,0 +1,254 @@
+{
+  "id": "ui-ux-for-games-4-s1",
+  "kind": "tutorial",
+  "title": "Test accessibility: Test accessibility",
+  "parent": "ui-ux-for-games-4",
+  "order": 1,
+  "what": {
+    "goal": "Check text size, colour contrast and subtitles, and fix one issue.",
+    "why": "Accessible games reach more players and are easier for everyone to read.",
+    "result": "A HUD with readable text and at least 4.5:1 contrast, plus one fix.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 13,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Support input methods"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Show Text node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Show Text",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list and Settings",
+      "image": "",
+      "notes": "Settings ▸ Appearance in this app also has text size and a dyslexia-friendly font to compare.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Text size and contrast",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "TextMeshPro",
+          "Font Size"
+        ],
+        [
+          "Game view",
+          "Aspect / scale"
+        ]
+      ],
+      "panel": "Inspector and Game view",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Colorblind mode",
+      "breadcrumb": [
+        [
+          "Event Graph",
+          "Right-click",
+          "Set Color Deficiency Type"
+        ],
+        [
+          "Widget Blueprint",
+          "Details panel",
+          "Font",
+          "Size"
+        ]
+      ],
+      "panel": "Event Graph and Widget Designer",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": true,
+      "name": "Theme font size",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Theme Overrides",
+          "Font Sizes"
+        ],
+        [
+          "Project",
+          "Project Settings",
+          "GUI",
+          "Theme",
+          "Custom"
+        ]
+      ],
+      "panel": "Inspector and Project Settings",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Check every Show Text is readable on the background.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Raise contrast or size where it isn't.",
+          "where": "Inspector",
+          "image": ""
+        },
+        {
+          "action": "Play again.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "All text is readable.",
+      "mistakes": [
+        {
+          "problem": "Colour-only cues.",
+          "fix": "Add an icon or text as well as colour."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Raise HUD Font Size to at least 28 at 1080p.",
+          "where": "Inspector ▸ TextMeshPro ▸ Font Size",
+          "image": ""
+        },
+        {
+          "action": "Check text/background contrast ≥ 4.5:1 with a contrast checker.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Add a subtitles option.",
+          "where": "Code editor",
+          "image": ""
+        },
+        {
+          "action": "Play at a small window size.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Text is readable at small sizes; contrast ≥ 4.5:1.",
+      "mistakes": [
+        {
+          "problem": "Small text on mobile.",
+          "fix": "Test on the smallest target screen."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Raise font sizes in widgets.",
+          "where": "Widget Blueprint ▸ Details panel ▸ Font ▸ Size",
+          "image": ""
+        },
+        {
+          "action": "Preview with Set Color Deficiency Type.",
+          "where": "Event Graph ▸ Right-click ▸ Set Color Deficiency Type",
+          "image": ""
+        },
+        {
+          "action": "Play and check readability.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "HUD is readable for colour-blind previews.",
+      "mistakes": [
+        {
+          "problem": "Red/green only cues.",
+          "fix": "Add shapes or labels."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Raise font sizes via Theme Overrides.",
+          "where": "Inspector ▸ Theme Overrides ▸ Font Sizes",
+          "image": ""
+        },
+        {
+          "action": "Check contrast ≥ 4.5:1.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Run at a small window size.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "Text is readable; contrast passes.",
+      "mistakes": [
+        {
+          "problem": "Per-node overrides everywhere.",
+          "fix": "Use a project Theme for consistency."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What's the minimum recommended text contrast ratio?",
+      "options": [
+        "4.5:1",
+        "1.2:1",
+        "2:1"
+      ],
+      "correct": 0,
+      "explanation": "4.5:1 is the WCAG AA level for normal text.",
+      "review": 2
+    },
+    {
+      "type": "location",
+      "prompt": "In our Visual Editor, where do you find Show Text node?",
+      "options": [
+        "Create ▸ Your project ▸ Assets",
+        "Create ▸ Your project ▸ Node ▸ Show Text ▸ Add node",
+        "Create ▸ Your project ▸ Play"
+      ],
+      "correct": 1,
+      "explanation": "Our editor: Create ▸ Your project ▸ Node ▸ Show Text ▸ Add node. It is in the Node list and Settings.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unity steps in order.",
+      "options": [
+        "Raise HUD Font Size to at least 28 at 1080p.",
+        "Check text/background contrast ≥ 4.5:1 with a contrast checker.",
+        "Add a subtitles option.",
+        "Play at a small window size."
+      ],
+      "correct": 0,
+      "explanation": "In Unity: 1. Raise HUD Font Size to at least 28 at 1080p. 2. Check text/background contrast ≥ 4.5:1 with a contrast checker. 3. Add a subtitles option. 4. Play at a small window size.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

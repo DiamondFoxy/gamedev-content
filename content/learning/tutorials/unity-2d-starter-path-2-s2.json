@@ -1,0 +1,315 @@
+{
+  "id": "unity-2d-starter-path-2-s2",
+  "kind": "tutorial",
+  "title": "Player Movement & Physics: Test and improve",
+  "parent": "unity-2d-starter-path-2",
+  "order": 2,
+  "what": {
+    "goal": "Test your “move the player with physics” result and improve one thing.",
+    "why": "Testing straight after you build something shows whether it works the way you planned. Changing one value per run tells you exactly which change made it better.",
+    "result": "A tested move the player with physics result, plus one improvement you noted.",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 6,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Player Movement & Physics: Move the player with physics"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Play",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Play mode",
+      "breadcrumb": [
+        [
+          "Toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "General",
+          "Console"
+        ]
+      ],
+      "panel": "Toolbar, Game view and Console",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/GameView.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Play In Editor",
+      "breadcrumb": [
+        [
+          "Level Editor toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "Output Log"
+        ]
+      ],
+      "panel": "Level Editor toolbar and Output Log",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/playing-and-simulating-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "Run Current Scene",
+      "breadcrumb": [
+        [
+          "Run bar",
+          "Run Current Scene (F6)"
+        ],
+        [
+          "Bottom panel",
+          "Output"
+        ]
+      ],
+      "panel": "Run bar and Output panel",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/getting_started/step_by_step/scripting_first_script.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The player moves left and right and still lands on platforms.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Create ▸ Your project ▸ Play.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Create toolbar",
+          "image": "",
+          "see": "The player moves left and right and still lands on platforms."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Inspector ▸ Move value.",
+          "where": "Inspector ▸ Move value",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The player moves left and right and still lands on platforms.",
+      "mistakes": [
+        {
+          "problem": "The player doesn't move.",
+          "fix": "Check that On Key Pressed is connected to Move."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The player moves with A/D and still falls with gravity.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Toolbar ▸ Play.",
+          "where": "Toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Toolbar, Game view and Console",
+          "image": "",
+          "see": "The player moves with A/D and still falls with gravity."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Hierarchy ▸ Player ▸ Inspector.",
+          "where": "Hierarchy ▸ Player ▸ Inspector",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The player moves with A/D and still falls with gravity.",
+      "mistakes": [
+        {
+          "problem": "The player stops falling while moving.",
+          "fix": "Keep body.linearVelocity.y instead of setting Y to 0."
+        },
+        {
+          "problem": "InvalidOperationException about the Input class.",
+          "fix": "Use the Input System code above, or set Edit ▸ Project Settings ▸ Player ▸ Active Input Handling to Both."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The character walks left and right with your move keys.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Level Editor toolbar ▸ Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Level Editor toolbar and Output Log",
+          "image": "",
+          "see": "The character walks left and right with your move keys."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in World Settings ▸ GameMode Override ▸ Default Pawn Class.",
+          "where": "World Settings ▸ GameMode Override ▸ Default Pawn Class",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The character walks left and right with your move keys.",
+      "mistakes": [
+        {
+          "problem": "Input does nothing.",
+          "fix": "Add the Input Mapping Context with Add Mapping Context on BeginPlay."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The player walks with the arrow keys and lands on the ground.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Run bar ▸ Run Current Scene (F6).",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Run bar and Output panel",
+          "image": "",
+          "see": "The player walks with the arrow keys and lands on the ground."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Inspector ▸ Script ▸ New Script.",
+          "where": "Inspector ▸ Script ▸ New Script",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The player walks with the arrow keys and lands on the ground.",
+      "mistakes": [
+        {
+          "problem": "The player never falls.",
+          "fix": "Add gravity to velocity when not is_on_floor()."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "In Unity, what should you see when “move the player with physics” works?",
+      "options": [
+        "The player stops falling while moving.",
+        "The player moves with A/D and still falls with gravity.",
+        "The four poses play in order."
+      ],
+      "correct": 1,
+      "explanation": "Expected result: The player moves with A/D and still falls with gravity.",
+      "review": 3
+    },
+    {
+      "type": "location",
+      "prompt": "In our Visual Editor, where do you start a test run?",
+      "options": [
+        "Level Editor toolbar ▸ Play",
+        "Create ▸ Your project ▸ Play",
+        "Run bar ▸ Run Current Scene (F6)"
+      ],
+      "correct": 1,
+      "explanation": "Our Visual Editor: Create ▸ Your project ▸ Play (Play).",
+      "review": 2
+    },
+    {
+      "type": "order",
+      "prompt": "Put the testing routine in order.",
+      "options": [
+        "Write what you expect to see",
+        "Start a test run",
+        "Compare the result with what you expected",
+        "Change one value and run again"
+      ],
+      "correct": 0,
+      "explanation": "Expect, run, compare, then change one value. Changing one value per run shows which change made the difference.",
+      "review": 1
+    }
+  ],
+  "practice": {
+    "label": "Practise in Code Practice: Move a 2D character",
+    "to": "/code-lab?track=unity&exercise=unity-1"
+  },
+  "links": []
+}

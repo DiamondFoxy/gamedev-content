@@ -1,0 +1,216 @@
+{
+  "id": "playtest",
+  "kind": "glossary",
+  "title": "Playtest",
+  "parent": "Design",
+  "order": 31,
+  "what": {
+    "goal": "A session in which players try a game and share feedback.",
+    "why": "Playtests show what players actually do, which is often not what you planned.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Export to Web",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Export to Web"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": false,
+      "name": "Build",
+      "breadcrumb": [
+        [
+          "File",
+          "Build Profiles"
+        ]
+      ],
+      "panel": "Build Profiles",
+      "image": "",
+      "notes": "Unity has no dedicated tool for this design idea. Closest alternative: share a build and observe.",
+      "verified": true
+    },
+    "unreal": {
+      "available": false,
+      "name": "Package",
+      "breadcrumb": [
+        [
+          "Platforms",
+          "Windows",
+          "Package Project"
+        ]
+      ],
+      "panel": "Platforms menu",
+      "image": "",
+      "notes": "Unreal has no dedicated tool for this design idea. Closest alternative: share a package and observe.",
+      "verified": true
+    },
+    "godot": {
+      "available": false,
+      "name": "Export",
+      "breadcrumb": [
+        [
+          "Project",
+          "Export…"
+        ]
+      ],
+      "panel": "Export dialog",
+      "image": "",
+      "notes": "Godot has no dedicated tool for this design idea. Closest alternative: share an export and observe.",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Export the game.",
+          "where": "Create toolbar ▸ Export to Web",
+          "image": ""
+        },
+        {
+          "action": "Watch someone play.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Fix the first issue.",
+          "where": "Inspector",
+          "image": ""
+        }
+      ],
+      "check": "You have notes from a tester.",
+      "mistakes": [
+        {
+          "problem": "Helping the tester.",
+          "fix": "Stay quiet and observe."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Build the game.",
+          "where": "File ▸ Build Profiles ▸ Build",
+          "image": ""
+        },
+        {
+          "action": "Watch testers.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Fix one issue.",
+          "where": "Inspector",
+          "image": ""
+        }
+      ],
+      "check": "Notes from testers.",
+      "mistakes": [
+        {
+          "problem": "Only you test.",
+          "fix": "Find someone new."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Package.",
+          "where": "Platforms ▸ Windows ▸ Package Project",
+          "image": ""
+        },
+        {
+          "action": "Watch testers.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Fix one issue.",
+          "where": "Blueprint editor",
+          "image": ""
+        }
+      ],
+      "check": "Notes from testers.",
+      "mistakes": [
+        {
+          "problem": "Leading questions.",
+          "fix": "Ask what they think, not if they like it."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Export.",
+          "where": "Project ▸ Export…",
+          "image": ""
+        },
+        {
+          "action": "Watch testers.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Fix one issue.",
+          "where": "Script editor",
+          "image": ""
+        }
+      ],
+      "check": "Notes from testers.",
+      "mistakes": [
+        {
+          "problem": "No notes.",
+          "fix": "Write down every hesitation."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a playtest?",
+      "options": [
+        "A cue that tells the player what an action accomplished.",
+        "A session in which players try a game and share feedback.",
+        "The elapsed time needed to produce a frame."
+      ],
+      "correct": 1,
+      "explanation": "Playtest: A session in which players try a game and share feedback.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In our Visual Editor, where do you find Export to Web?",
+      "options": [
+        "Create ▸ Your project ▸ Export to Web",
+        "Create ▸ Clicker",
+        "Create ▸ Your project ▸ Node ▸ Show Text ▸ Add node"
+      ],
+      "correct": 0,
+      "explanation": "Our editor: Create ▸ Your project ▸ Export to Web. It is in the Create toolbar.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "game-design-basics-3-s1",
+    "your-first-game-jam-2-s1"
+  ]
+}

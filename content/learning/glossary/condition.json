@@ -1,0 +1,237 @@
+{
+  "id": "condition",
+  "kind": "glossary",
+  "title": "Condition",
+  "parent": "Programming",
+  "order": 8,
+  "what": {
+    "goal": "An expression that controls whether code runs.",
+    "why": "Conditions decide what happens: whether a door opens, whether you win, whether an enemy chases.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "If node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "If",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "if statement",
+      "breadcrumb": [
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Scripting",
+          "MonoBehaviour Script"
+        ]
+      ],
+      "panel": "Code editor",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Branch",
+      "breadcrumb": [
+        [
+          "Event Graph",
+          "Right-click",
+          "Branch"
+        ]
+      ],
+      "panel": "Event Graph",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/flow-control-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "if",
+      "breadcrumb": [
+        [
+          "Script editor"
+        ]
+      ],
+      "panel": "Script editor",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add Compare and If.",
+          "where": "Node ▸ If ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Connect If to an action.",
+          "where": "Choose output ▸ Choose input ▸ Connect nodes",
+          "image": ""
+        },
+        {
+          "action": "Play",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The action runs only when the condition is true.",
+      "mistakes": [
+        {
+          "problem": "Always runs.",
+          "fix": "Connect through If."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Open a script.",
+          "where": "Project ▸ double-click script",
+          "image": ""
+        },
+        {
+          "action": "Write an if.",
+          "where": "Code editor",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "if (health <= 0) GameOver();"
+      },
+      "check": "Code runs only when true.",
+      "mistakes": [
+        {
+          "problem": "= instead of ==.",
+          "fix": "Use == to compare."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Right-click and add Branch.",
+          "where": "Event Graph ▸ Right-click ▸ Branch",
+          "image": ""
+        },
+        {
+          "action": "Feed a boolean into Condition.",
+          "where": "Event Graph",
+          "image": ""
+        },
+        {
+          "action": "Connect True and False.",
+          "where": "Event Graph",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "blueprint",
+        "text": "Branch (Health ≤ 0) → True → Game Over"
+      },
+      "check": "The right pin runs.",
+      "mistakes": [
+        {
+          "problem": "Nothing runs.",
+          "fix": "Connect the exec input."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Open the script.",
+          "where": "Scene dock ▸ script icon",
+          "image": ""
+        },
+        {
+          "action": "Write an if.",
+          "where": "Script editor",
+          "image": ""
+        },
+        {
+          "action": "Run the scene.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "if health <= 0:\n\tgame_over()"
+      },
+      "check": "Code runs only when true.",
+      "mistakes": [
+        {
+          "problem": "Indentation error.",
+          "fix": "Indent the block with a tab."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a condition?",
+      "options": [
+        "An exported version of a game.",
+        "An expression that controls whether code runs.",
+        "A saved audio recording or segment."
+      ],
+      "correct": 1,
+      "explanation": "Condition: An expression that controls whether code runs.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find if statement?",
+      "options": [
+        "Edit ▸ Project Settings ▸ Player ▸ Version",
+        "Window ▸ Audio ▸ Audio Mixer",
+        "Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script"
+      ],
+      "correct": 2,
+      "explanation": "Unity: Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script. It is in the Code editor.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "c-for-game-developers-2-s1",
+    "enemy-ai-behavior-trees-1-s1",
+    "enemy-ai-behavior-trees-3-s1",
+    "2d-6",
+    "2d-8",
+    "3d-6"
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "optimization-performance-1-s1",
+  "kind": "tutorial",
+  "title": "Measure a baseline: Measure a baseline",
+  "parent": "optimization-performance-1",
+  "order": 1,
+  "what": {
+    "goal": "Record the frame time in a busy scene before optimising anything.",
+    "why": "Without a baseline you can't tell if a change helped. Measure first, then optimise.",
+    "result": "A note with average and worst frame time for one scene.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 7,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "None"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "profiler",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "Our editor has no profiler. Closest alternative: play your busiest scene and note if it ever stutters.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Profiler",
+      "breadcrumb": [
+        [
+          "Window",
+          "Analysis",
+          "Profiler"
+        ]
+      ],
+      "panel": "Profiler window",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/Profiler.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "stat unit",
+      "breadcrumb": [
+        [
+          "Viewport",
+          "Console (`)",
+          "stat unit"
+        ],
+        [
+          "Viewport",
+          "Console (`)",
+          "stat fps"
+        ]
+      ],
+      "panel": "Console",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/stat-commands-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "Profiler",
+      "breadcrumb": [
+        [
+          "Bottom panel",
+          "Debugger",
+          "Profiler"
+        ]
+      ],
+      "panel": "Debugger panel",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/tutorials/scripting/debug/the_profiler.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open your project.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Apply the alternative described above.",
+          "where": "Inspector",
+          "image": ""
+        },
+        {
+          "action": "Press Play and observe.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You can describe how the idea would apply to your project.",
+      "mistakes": [
+        {
+          "problem": "Skipping the idea.",
+          "fix": "Try it in Unity, Unreal or Godot using their tabs."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Open the Profiler.",
+          "where": "Window ▸ Analysis ▸ Profiler",
+          "image": ""
+        },
+        {
+          "action": "Play the busiest scene for 30 s with Record on.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Note average and worst CPU frame time.",
+          "where": "Profiler ▸ CPU Usage",
+          "image": ""
+        }
+      ],
+      "check": "You have a written baseline.",
+      "mistakes": [
+        {
+          "problem": "Measuring in the Editor only.",
+          "fix": "Confirm with a development build."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Play the busiest level.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Run stat unit.",
+          "where": "Console (`) ▸ stat unit",
+          "image": ""
+        },
+        {
+          "action": "Note Frame, Game, Draw and GPU times.",
+          "where": "Viewport",
+          "image": ""
+        }
+      ],
+      "check": "You have a written baseline.",
+      "mistakes": [
+        {
+          "problem": "Editor overhead.",
+          "fix": "Use Standalone Game for cleaner numbers."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Run the busiest scene.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        },
+        {
+          "action": "Start the Profiler for 30 s.",
+          "where": "Bottom panel ▸ Debugger ▸ Profiler ▸ Start",
+          "image": ""
+        },
+        {
+          "action": "Note Frame Time average and peak.",
+          "where": "Profiler graph",
+          "image": ""
+        }
+      ],
+      "check": "You have a written baseline.",
+      "mistakes": [
+        {
+          "problem": "Profiling a quiet scene.",
+          "fix": "Profile the busiest moment."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What should you do before optimising?",
+      "options": [
+        "Measure a baseline",
+        "Rewrite everything",
+        "Lower all settings"
+      ],
+      "correct": 0,
+      "explanation": "A baseline shows whether a change helps.",
+      "review": 3
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Profiler?",
+      "options": [
+        "Hierarchy ▸ EventSystem",
+        "Inspector ▸ TextMeshPro ▸ Font Size",
+        "Window ▸ Analysis ▸ Profiler"
+      ],
+      "correct": 2,
+      "explanation": "Unity: Window ▸ Analysis ▸ Profiler. It is in the Profiler window.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "Run the busiest scene.",
+        "Start the Profiler for 30 s.",
+        "Note Frame Time average and peak."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. Run the busiest scene. 2. Start the Profiler for 30 s. 3. Note Frame Time average and peak.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

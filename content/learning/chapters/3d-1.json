@@ -1,0 +1,241 @@
+{
+  "id": "3d-1",
+  "kind": "chapter",
+  "title": "3D space and camera",
+  "parent": "3d",
+  "order": 8,
+  "what": {
+    "goal": "Place a camera looking at a cube and identify the X, Y and Z axes.",
+    "why": "A position in three dimensions has X, Y and Z coordinates. The camera selects a view.",
+    "result": "A 3D scene where you can name each axis on screen.",
+    "image": "",
+    "difficulty": "Easy",
+    "minutes": 15,
+    "reward": {
+      "xp": 20,
+      "gems": 10
+    },
+    "prerequisites": [
+      "None"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "3D",
+      "breadcrumb": [
+        [
+          "Create",
+          "Platformer"
+        ]
+      ],
+      "panel": "Create",
+      "image": "",
+      "notes": "Our editor is 2D (X and Y). Closest alternative: plan depth (Z) on paper while using X and Y in the Platformer.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Main Camera",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Right-click",
+          "3D Object",
+          "Cube"
+        ],
+        [
+          "Hierarchy",
+          "Main Camera",
+          "Inspector",
+          "Transform"
+        ]
+      ],
+      "panel": "Hierarchy and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Camera Actor",
+      "breadcrumb": [
+        [
+          "Quickly Add to the Project",
+          "Place Actors",
+          "All Classes",
+          "Camera Actor"
+        ]
+      ],
+      "panel": "Place Actors and Details",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": true,
+      "name": "Camera3D",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "Camera3D"
+        ],
+        [
+          "Scene dock",
+          "+",
+          "MeshInstance3D"
+        ]
+      ],
+      "panel": "Scene dock and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open a Platformer project.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Note X (left/right) and Y (up/down) as you move.",
+          "where": "Scene preview",
+          "image": ""
+        },
+        {
+          "action": "Sketch where Z (depth) would go.",
+          "where": "Your notes",
+          "image": ""
+        }
+      ],
+      "check": "You can name all three axes.",
+      "mistakes": [
+        {
+          "problem": "Mixing Y and Z.",
+          "fix": "Y is up in Unity and Godot; Z is up in Unreal."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create a 3D project (Universal 3D) and add a Cube.",
+          "where": "Hierarchy ▸ Right-click ▸ 3D Object ▸ Cube",
+          "image": ""
+        },
+        {
+          "action": "Set the camera to (0, 3, -8) looking at the cube.",
+          "where": "Hierarchy ▸ Main Camera ▸ Inspector ▸ Transform",
+          "image": ""
+        },
+        {
+          "action": "Use the Scene gizmo to see X (red), Y (green), Z (blue).",
+          "where": "Scene view ▸ gizmo",
+          "image": ""
+        }
+      ],
+      "check": "The Game view shows the cube; you can name the axes.",
+      "mistakes": [
+        {
+          "problem": "Cube not visible.",
+          "fix": "The camera looks along +Z; put the cube in front."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Place a Cube and a Camera Actor.",
+          "where": "Quickly Add to the Project ▸ Place Actors ▸ All Classes ▸ Camera Actor",
+          "image": ""
+        },
+        {
+          "action": "Pilot the camera to frame the cube.",
+          "where": "Viewport ▸ Right-click camera ▸ Pilot",
+          "image": ""
+        },
+        {
+          "action": "Read X (red), Y (green), Z (blue, up).",
+          "where": "Viewport ▸ axis gizmo",
+          "image": ""
+        }
+      ],
+      "check": "You can name the axes; Z is up in Unreal.",
+      "mistakes": [
+        {
+          "problem": "Assuming Y is up.",
+          "fix": "Unreal uses Z up."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add a MeshInstance3D (BoxMesh) and a Camera3D.",
+          "where": "Scene dock ▸ + ▸ Camera3D",
+          "image": ""
+        },
+        {
+          "action": "Position the camera at (0, 3, 8) looking at the box.",
+          "where": "Inspector ▸ Transform",
+          "image": ""
+        },
+        {
+          "action": "Use Preview in the viewport.",
+          "where": "3D viewport ▸ Preview",
+          "image": ""
+        }
+      ],
+      "check": "The camera shows the box.",
+      "mistakes": [
+        {
+          "problem": "Black screen.",
+          "fix": "Add a DirectionalLight3D or WorldEnvironment."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "How many coordinates does a 3D position have?",
+      "options": [
+        "X and Y only",
+        "X, Y and Z",
+        "Only Z"
+      ],
+      "correct": 1,
+      "explanation": "A position in three dimensions has X, Y and Z coordinates. The camera selects a view.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Main Camera?",
+      "options": [
+        "Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script",
+        "Hierarchy ▸ Main Camera ▸ Inspector ▸ Transform",
+        "Hierarchy ▸ Right-click ▸ UI ▸ Text - TextMeshPro"
+      ],
+      "correct": 1,
+      "explanation": "Unity: Hierarchy ▸ Main Camera ▸ Inspector ▸ Transform. It is in the Hierarchy and Inspector.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "Add a MeshInstance3D (BoxMesh) and a Camera3D.",
+        "Position the camera at (0, 3, 8) looking at the box.",
+        "Use Preview in the viewport."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. Add a MeshInstance3D (BoxMesh) and a Camera3D. 2. Position the camera at (0, 3, 8) looking at the box. 3. Use Preview in the viewport.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

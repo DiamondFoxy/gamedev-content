@@ -1,0 +1,234 @@
+{
+  "id": "loop",
+  "kind": "glossary",
+  "title": "Loop",
+  "parent": "Programming",
+  "order": 22,
+  "what": {
+    "goal": "Instructions that repeat until their condition changes.",
+    "why": "Loops repeat work, like spawning 10 enemies or checking every coin, without copying code.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Every X Seconds node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Every X Seconds",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "for loop",
+      "breadcrumb": [
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Scripting",
+          "MonoBehaviour Script"
+        ]
+      ],
+      "panel": "Code editor",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "For Loop",
+      "breadcrumb": [
+        [
+          "Event Graph",
+          "Right-click",
+          "For Loop"
+        ]
+      ],
+      "panel": "Event Graph",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "for",
+      "breadcrumb": [
+        [
+          "Script editor"
+        ]
+      ],
+      "panel": "Script editor",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add Every X Seconds.",
+          "where": "Node ▸ Every X Seconds ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Connect it to Spawn.",
+          "where": "Choose output ▸ Choose input ▸ Connect nodes",
+          "image": ""
+        },
+        {
+          "action": "Play",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Spawn repeats on a timer.",
+      "mistakes": [
+        {
+          "problem": "Too many spawns.",
+          "fix": "Raise the interval."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Open a script.",
+          "where": "Project ▸ double-click script",
+          "image": ""
+        },
+        {
+          "action": "Write a for loop.",
+          "where": "Code editor",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "for (int i = 0; i < 5; i++) Spawn(i);"
+      },
+      "check": "The body runs the right number of times.",
+      "mistakes": [
+        {
+          "problem": "Off by one.",
+          "fix": "Use i < count."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Add For Loop.",
+          "where": "Event Graph ▸ Right-click ▸ For Loop",
+          "image": ""
+        },
+        {
+          "action": "Set First and Last Index.",
+          "where": "Event Graph",
+          "image": ""
+        },
+        {
+          "action": "Connect Loop Body.",
+          "where": "Event Graph",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "blueprint",
+        "text": "For Loop (0, 4) → Loop Body → Spawn"
+      },
+      "check": "Loop Body runs each index.",
+      "mistakes": [
+        {
+          "problem": "One extra run.",
+          "fix": "Last Index is inclusive."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Open the script.",
+          "where": "Scene dock ▸ script icon",
+          "image": ""
+        },
+        {
+          "action": "Write for i in 5.",
+          "where": "Script editor",
+          "image": ""
+        },
+        {
+          "action": "Run the scene.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "for i in 5:\n\tspawn(i)"
+      },
+      "check": "Runs five times.",
+      "mistakes": [
+        {
+          "problem": "Infinite while.",
+          "fix": "Change the condition inside the loop."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a loop?",
+      "options": [
+        "An expression that controls whether code runs.",
+        "Instructions that repeat until their condition changes.",
+        "The difference in brightness or color between details."
+      ],
+      "correct": 1,
+      "explanation": "Loop: Instructions that repeat until their condition changes.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find For Loop?",
+      "options": [
+        "Event Graph ▸ Right-click ▸ For Loop",
+        "My Blueprint ▸ Variables ▸ +",
+        "Platforms ▸ Windows ▸ Package Project"
+      ],
+      "correct": 0,
+      "explanation": "Unreal: Event Graph ▸ Right-click ▸ For Loop. It is in the Event Graph.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "game-design-basics-1-s1",
+    "c-for-game-developers-2-s1",
+    "intro-to-pixel-art-3-s1",
+    "2d-1"
+  ]
+}

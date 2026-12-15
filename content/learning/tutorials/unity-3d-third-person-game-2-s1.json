@@ -1,0 +1,272 @@
+{
+  "id": "unity-3d-third-person-game-2-s1",
+  "kind": "tutorial",
+  "title": "Orbit a camera: Orbit a camera",
+  "parent": "unity-3d-third-person-game-2",
+  "order": 1,
+  "what": {
+    "goal": "Make the camera orbit the player with the mouse and follow it smoothly.",
+    "why": "A good third-person camera shows where you are going and never fights the player.",
+    "result": "A camera that circles the player with the mouse and follows behind.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 9,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Set up a controller"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "Camera",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Scene preview",
+      "image": "",
+      "notes": "Our editor's camera is fixed. Closest alternative: design the level to fit the fixed view.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Cinemachine Orbital Follow",
+      "breadcrumb": [
+        [
+          "Window",
+          "Package Manager",
+          "Unity Registry",
+          "Cinemachine"
+        ],
+        [
+          "GameObject",
+          "Cinemachine",
+          "Targeted Cameras",
+          "FreeLook Camera"
+        ]
+      ],
+      "panel": "Package Manager and GameObject menu",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://docs.unity3d.com/Packages/com.unity.cinemachine@3.1/manual/CinemachineOrbitalFollow.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Spring Arm",
+      "breadcrumb": [
+        [
+          "Components",
+          "Add",
+          "Spring Arm"
+        ],
+        [
+          "Details panel",
+          "Use Pawn Control Rotation"
+        ]
+      ],
+      "panel": "Components and Details",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-spring-arm-components-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "SpringArm3D",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "SpringArm3D"
+        ],
+        [
+          "Scene dock",
+          "SpringArm3D",
+          "+",
+          "Camera3D"
+        ]
+      ],
+      "panel": "Scene dock",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_springarm3d.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open your project.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Keep the level within the view.",
+          "where": "Scene preview",
+          "image": ""
+        },
+        {
+          "action": "Play.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The whole level is visible.",
+      "mistakes": [
+        {
+          "problem": "Level off-screen.",
+          "fix": "Move tiles into view."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Install Cinemachine.",
+          "where": "Window ▸ Package Manager ▸ Unity Registry ▸ Cinemachine",
+          "image": ""
+        },
+        {
+          "action": "Add a FreeLook Camera.",
+          "where": "GameObject ▸ Cinemachine ▸ Targeted Cameras ▸ FreeLook Camera",
+          "image": ""
+        },
+        {
+          "action": "Set Tracking Target to the player.",
+          "where": "Inspector ▸ CinemachineCamera ▸ Tracking Target",
+          "image": ""
+        },
+        {
+          "action": "Play and move the mouse.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The camera orbits with the mouse and follows the player.",
+      "mistakes": [
+        {
+          "problem": "Camera doesn't respond to mouse.",
+          "fix": "Add a Cinemachine Input Axis Controller component."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Add a Spring Arm with a Camera child.",
+          "where": "Components ▸ Add ▸ Spring Arm",
+          "image": ""
+        },
+        {
+          "action": "Tick Use Pawn Control Rotation on the Spring Arm.",
+          "where": "Details panel ▸ Camera Settings ▸ Use Pawn Control Rotation",
+          "image": ""
+        },
+        {
+          "action": "Feed mouse input to Add Controller Yaw/Pitch Input.",
+          "where": "Event Graph",
+          "image": "",
+          "code": {
+            "lang": "blueprint",
+            "text": "IA_Look (Triggered) → Add Controller Yaw Input (X) → Add Controller Pitch Input (Y)"
+          }
+        },
+        {
+          "action": "Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The camera orbits with the mouse.",
+      "mistakes": [
+        {
+          "problem": "Camera clips walls.",
+          "fix": "Keep Do Collision Test on."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add a SpringArm3D under the player, with a Camera3D child.",
+          "where": "Scene dock ▸ + ▸ SpringArm3D",
+          "image": ""
+        },
+        {
+          "action": "Rotate the arm with the mouse.",
+          "where": "Script editor",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "@onready var arm: SpringArm3D = $SpringArm3D\n\nfunc _unhandled_input(event):\n\tif event is InputEventMouseMotion:\n\t\tarm.rotation.y -= event.relative.x * 0.005\n\t\tarm.rotation.x = clamp(arm.rotation.x - event.relative.y * 0.005, -1.2, 0.3)"
+          }
+        },
+        {
+          "action": "Capture the mouse and run.",
+          "where": "Script editor ▸ Input.mouse_mode = Input.MOUSE_MODE_CAPTURED",
+          "image": ""
+        }
+      ],
+      "check": "The camera orbits and stays behind walls.",
+      "mistakes": [
+        {
+          "problem": "Camera flips.",
+          "fix": "Clamp the vertical rotation."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What does a spring arm do?",
+      "options": [
+        "Keeps the camera at a distance and pulls it in when a wall is in the way",
+        "Makes the player jump",
+        "Adds gravity"
+      ],
+      "correct": 0,
+      "explanation": "It prevents the camera going through walls.",
+      "review": 2
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you find SpringArm3D?",
+      "options": [
+        "Scene dock ▸ + ▸ SpringArm3D",
+        "Inspector ▸ Script ▸ New Script",
+        "Script editor"
+      ],
+      "correct": 0,
+      "explanation": "Godot: Scene dock ▸ + ▸ SpringArm3D. It is in the Scene dock.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unreal steps in order.",
+      "options": [
+        "Add a Spring Arm with a Camera child.",
+        "Tick Use Pawn Control Rotation on the Spring Arm.",
+        "Feed mouse input to Add Controller Yaw/Pitch Input.",
+        "Play."
+      ],
+      "correct": 0,
+      "explanation": "In Unreal: 1. Add a Spring Arm with a Camera child. 2. Tick Use Pawn Control Rotation on the Spring Arm. 3. Feed mouse input to Add Controller Yaw/Pitch Input. 4. Play.",
+      "review": 1
+    }
+  ],
+  "practice": {
+    "label": "Practise in Code Practice: Follow the player",
+    "to": "/code-lab?track=unity&exercise=unity-4"
+  },
+  "links": []
+}

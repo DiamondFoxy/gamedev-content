@@ -1,0 +1,220 @@
+{
+  "id": "prototype",
+  "kind": "glossary",
+  "title": "Prototype",
+  "parent": "Design",
+  "order": 33,
+  "what": {
+    "goal": "A quick model used to test an idea.",
+    "why": "Prototypes test an idea quickly before you invest in art and polish.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Template",
+      "breadcrumb": [
+        [
+          "Create",
+          "Platformer"
+        ]
+      ],
+      "panel": "Create",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": false,
+      "name": "Primitives",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Right-click",
+          "3D Object",
+          "Cube"
+        ]
+      ],
+      "panel": "Hierarchy",
+      "image": "",
+      "notes": "Unity has no dedicated tool for this design idea. Closest alternative: primitives and quick scripts.",
+      "verified": true
+    },
+    "unreal": {
+      "available": false,
+      "name": "Template + shapes",
+      "breadcrumb": [
+        [
+          "Unreal Project Browser",
+          "Games"
+        ]
+      ],
+      "panel": "Project Browser",
+      "image": "",
+      "notes": "Unreal has no dedicated tool for this design idea. Closest alternative: templates and shapes.",
+      "verified": true
+    },
+    "godot": {
+      "available": false,
+      "name": "Plain nodes",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+"
+        ]
+      ],
+      "panel": "Scene dock",
+      "image": "",
+      "notes": "Godot has no dedicated tool for this design idea. Closest alternative: plain nodes and quick scripts.",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Start from a template.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Change one rule.",
+          "where": "Inspector",
+          "image": ""
+        },
+        {
+          "action": "Play",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You can test the idea in minutes.",
+      "mistakes": [
+        {
+          "problem": "Polishing.",
+          "fix": "Keep it rough."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Use primitives.",
+          "where": "Hierarchy ▸ Right-click ▸ 3D Object",
+          "image": ""
+        },
+        {
+          "action": "Write quick scripts.",
+          "where": "Code editor",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The idea is testable.",
+      "mistakes": [
+        {
+          "problem": "Final art too early.",
+          "fix": "Use primitives."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Start from a template.",
+          "where": "Unreal Project Browser ▸ Games",
+          "image": ""
+        },
+        {
+          "action": "Use basic shapes.",
+          "where": "Place Actors ▸ Shapes",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The idea is testable.",
+      "mistakes": [
+        {
+          "problem": "Over-building.",
+          "fix": "Test one idea."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Use ColorRect / CSG shapes.",
+          "where": "Scene dock ▸ +",
+          "image": ""
+        },
+        {
+          "action": "Write quick scripts.",
+          "where": "Script editor",
+          "image": ""
+        },
+        {
+          "action": "Run the scene.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The idea is testable.",
+      "mistakes": [
+        {
+          "problem": "Clean code too early.",
+          "fix": "Prove the idea first."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a prototype?",
+      "options": [
+        "A problem introduced after a change.",
+        "A quick model used to test an idea.",
+        "Copying relevant state between network participants."
+      ],
+      "correct": 1,
+      "explanation": "Prototype: A quick model used to test an idea.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In our Visual Editor, where do you find Template?",
+      "options": [
+        "Create ▸ Platformer",
+        "Create ▸ Platformer ▸ Generate placeholder sprite",
+        "Create ▸ Your project ▸ Assets"
+      ],
+      "correct": 0,
+      "explanation": "Our editor: Create ▸ Platformer. It is in the Create.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "unity-2d-starter-path-1-s1",
+    "unity-2d-starter-path-3-s1",
+    "unreal-engine-5-blueprints-2-s1",
+    "game-design-basics-1-s1",
+    "game-design-basics-2-s1",
+    "game-design-basics-3-s1"
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "id": "godot-4-fundamentals-3-s1",
+  "kind": "tutorial",
+  "title": "Move a CharacterBody2D: Move and jump with CharacterBody2D",
+  "parent": "godot-4-fundamentals-3",
+  "order": 1,
+  "what": {
+    "goal": "Make the player jump when you press Space, and run with the arrow keys.",
+    "why": "Run and jump are the base of every platformer. move_and_slide handles slopes and floors for you.",
+    "result": "A player that runs, jumps only when on the floor and lands smoothly.",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 11,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Connect a signal"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Jump node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "On Key Pressed",
+          "Add node"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Jump",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Rigidbody 2D",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Add Component",
+          "Rigidbody 2D"
+        ],
+        [
+          "Inspector",
+          "Add Component",
+          "your Jump script"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Rigidbody2D.AddForce.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Jump",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Add",
+          "Input",
+          "Input Action"
+        ],
+        [
+          "Event Graph",
+          "Right-click",
+          "Jump"
+        ]
+      ],
+      "panel": "Event Graph",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-character-movement?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "CharacterBody2D",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "Player",
+          "Inspector",
+          "Script"
+        ],
+        [
+          "Project",
+          "Project Settings",
+          "Input Map"
+        ]
+      ],
+      "panel": "Script editor and Input Map",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_characterbody2d.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add On Key Pressed and Jump, then connect them.",
+          "where": "Node ▸ Jump ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Set Jump height in the Inspector.",
+          "where": "Inspector ▸ Jump height",
+          "image": ""
+        },
+        {
+          "action": "Press Play and press Space.",
+          "where": "Create toolbar ▸ Play",
+          "image": "",
+          "see": "The player jumps and lands."
+        }
+      ],
+      "code": {
+        "lang": "nodes",
+        "text": "On Key Pressed (Space) → Jump (310)"
+      },
+      "check": "Space makes the player jump.",
+      "mistakes": [
+        {
+          "problem": "The jump is tiny.",
+          "fix": "Increase Jump height."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Select Player with a Rigidbody 2D.",
+          "where": "Hierarchy ▸ Player",
+          "image": ""
+        },
+        {
+          "action": "Add a Jump script.",
+          "where": "Inspector ▸ Add Component ▸ Jump",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "using UnityEngine;\nusing UnityEngine.InputSystem;\n\npublic class Jump : MonoBehaviour\n{\n    [SerializeField] float force = 7f;\n    Rigidbody2D body;\n    void Awake() => body = GetComponent<Rigidbody2D>();\n    void Update()\n    {\n        bool grounded = Mathf.Abs(body.linearVelocity.y) < 0.01f;\n        if (grounded && Keyboard.current.spaceKey.wasPressedThisFrame)\n            body.AddForce(Vector2.up * force, ForceMode2D.Impulse);\n    }\n}"
+          }
+        },
+        {
+          "action": "Press Play and press Space.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Space jumps once per press, not in mid-air.",
+      "mistakes": [
+        {
+          "problem": "Infinite jumps.",
+          "fix": "Only jump when grounded."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create IA_Jump (Digital) and map Space Bar in your mapping context.",
+          "where": "Content Browser ▸ Add ▸ Input ▸ Input Action",
+          "image": ""
+        },
+        {
+          "action": "Call Jump on Started and Stop Jumping on Completed.",
+          "where": "Event Graph ▸ Right-click ▸ Jump",
+          "image": "",
+          "code": {
+            "lang": "blueprint",
+            "text": "IA_Jump (Started) → Jump\nIA_Jump (Completed) → Stop Jumping"
+          }
+        },
+        {
+          "action": "Set Jump Z Velocity on Character Movement.",
+          "where": "Components ▸ Character Movement ▸ Details ▸ Jump Z Velocity",
+          "image": ""
+        },
+        {
+          "action": "Play and press Space.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The character jumps and lands.",
+      "mistakes": [
+        {
+          "problem": "No jump.",
+          "fix": "Make sure IA_Jump is in the mapping context you added."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Open the Player script.",
+          "where": "Scene dock ▸ Player ▸ script icon",
+          "image": ""
+        },
+        {
+          "action": "Add the jump.",
+          "where": "Script editor",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "extends CharacterBody2D\n\nconst SPEED = 300.0\nconst JUMP_VELOCITY = -400.0\n\nfunc _physics_process(delta):\n\tif not is_on_floor():\n\t\tvelocity += get_gravity() * delta\n\tif Input.is_action_just_pressed(\"ui_accept\") and is_on_floor():\n\t\tvelocity.y = JUMP_VELOCITY\n\tvelocity.x = Input.get_axis(\"ui_left\", \"ui_right\") * SPEED\n\tmove_and_slide()"
+          }
+        },
+        {
+          "action": "Run and press Space.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": "",
+          "see": "The player jumps only from the floor."
+        }
+      ],
+      "check": "Space jumps only when the player is on the floor.",
+      "mistakes": [
+        {
+          "problem": "The player jumps down.",
+          "fix": "In Godot 2D, up is negative Y; use a negative jump velocity."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "spot",
+      "prompt": "The Godot player can jump forever in the air. What's missing?",
+      "options": [
+        "A check for is_on_floor()",
+        "A Sprite2D",
+        "A Label"
+      ],
+      "correct": 0,
+      "explanation": "Only allow the jump when is_on_floor() is true.",
+      "review": 2,
+      "code": "if Input.is_action_just_pressed(\"ui_accept\"):\n\tvelocity.y = JUMP_VELOCITY"
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Rigidbody 2D?",
+      "options": [
+        "Inspector ▸ Add Component ▸ Rigidbody 2D",
+        "Hierarchy ▸ Right-click ▸ 2D Object ▸ Sprites ▸ Square",
+        "Inspector ▸ Add Component ▸ Audio Source"
+      ],
+      "correct": 0,
+      "explanation": "Unity: Inspector ▸ Add Component ▸ Rigidbody 2D. It is in the Inspector.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "Open the Player script.",
+        "Add the jump.",
+        "Run and press Space."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. Open the Player script. 2. Add the jump. 3. Run and press Space.",
+      "review": 1
+    }
+  ],
+  "practice": {
+    "label": "Practise in Code Practice: Jump on command",
+    "to": "/code-lab?track=unity&exercise=unity-3"
+  },
+  "links": []
+}

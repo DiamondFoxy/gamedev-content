@@ -1,0 +1,293 @@
+{
+  "id": "game-design-basics-2-s1",
+  "kind": "tutorial",
+  "title": "Rules and feedback: Change one rule and watch feedback",
+  "parent": "game-design-basics-2",
+  "order": 1,
+  "what": {
+    "goal": "Change one rule in your prototype and check that players notice the change through feedback.",
+    "why": "Rules only matter if players can see their effect. Feedback (sound, text, motion) connects an action to its result.",
+    "result": "A prototype with one changed rule and visible feedback when it applies.",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 9,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Core loops"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Show Text node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Show Text",
+          "Add node"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Play Sound",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Audio Source",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Add Component",
+          "Audio Source"
+        ],
+        [
+          "Hierarchy",
+          "Right-click",
+          "UI",
+          "Text - TextMeshPro"
+        ]
+      ],
+      "panel": "Inspector and Hierarchy",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-AudioSource.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Play Sound 2D",
+      "breadcrumb": [
+        [
+          "Event Graph",
+          "Right-click",
+          "Play Sound 2D"
+        ],
+        [
+          "Content Browser",
+          "Add",
+          "User Interface",
+          "Widget Blueprint"
+        ]
+      ],
+      "panel": "Event Graph and Content Browser",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "AudioStreamPlayer",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "AudioStreamPlayer"
+        ],
+        [
+          "Scene dock",
+          "+",
+          "Label"
+        ]
+      ],
+      "panel": "Scene dock and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_audiostreamplayer.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Change one rule, e.g. coins give 2 points.",
+          "where": "Inspector ▸ Add Score value",
+          "image": ""
+        },
+        {
+          "action": "Add Play Sound and Show Text when it happens.",
+          "where": "Node ▸ Play Sound ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Connect On Collision to both.",
+          "where": "Choose output ▸ Choose input ▸ Connect nodes",
+          "image": ""
+        },
+        {
+          "action": "Ask a partner to play and say what they notice.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "nodes",
+        "text": "On Collision → Add Score (2)\nOn Collision → Play Sound\nOn Collision → Show Text (\"+2\")"
+      },
+      "check": "Your partner notices the new rule without being told.",
+      "mistakes": [
+        {
+          "problem": "The change is invisible.",
+          "fix": "Add sound or text exactly when the rule applies."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Change one value in a script (e.g. score per coin).",
+          "where": "Inspector ▸ script field",
+          "image": ""
+        },
+        {
+          "action": "Add an Audio Source to the coin and assign a clip.",
+          "where": "Inspector ▸ Add Component ▸ Audio Source",
+          "image": ""
+        },
+        {
+          "action": "Show the score on screen.",
+          "where": "Hierarchy ▸ Right-click ▸ UI ▸ Text - TextMeshPro",
+          "image": ""
+        },
+        {
+          "action": "Let someone play and narrate.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "AudioSource.PlayClipAtPoint(pickupClip, transform.position);"
+      },
+      "check": "The player reacts to the new rule.",
+      "mistakes": [
+        {
+          "problem": "Sound cut off on Destroy.",
+          "fix": "Use AudioSource.PlayClipAtPoint so the sound outlives the coin."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Change one rule (e.g. score per coin).",
+          "where": "Blueprint ▸ My Blueprint ▸ Variables",
+          "image": ""
+        },
+        {
+          "action": "Play a sound when the rule applies.",
+          "where": "Event Graph ▸ Right-click ▸ Play Sound 2D",
+          "image": ""
+        },
+        {
+          "action": "Show the score in a Widget Blueprint.",
+          "where": "Content Browser ▸ Add ▸ User Interface ▸ Widget Blueprint",
+          "image": ""
+        },
+        {
+          "action": "Let someone play and narrate.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "blueprint",
+        "text": "On Coin Collected → Play Sound 2D (S_Pickup) → Set Score (Score + 2)"
+      },
+      "check": "The player notices the changed rule.",
+      "mistakes": [
+        {
+          "problem": "No feedback.",
+          "fix": "Add sound or text at the moment the rule applies."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Change one rule in the script.",
+          "where": "Script editor",
+          "image": ""
+        },
+        {
+          "action": "Add an AudioStreamPlayer and set Stream to a sound.",
+          "where": "Scene dock ▸ + ▸ AudioStreamPlayer",
+          "image": ""
+        },
+        {
+          "action": "Add a Label for the score.",
+          "where": "Scene dock ▸ + ▸ Label",
+          "image": ""
+        },
+        {
+          "action": "Let someone play and narrate.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "$PickupSound.play()\n$ScoreLabel.text = \"Score: %d\" % score"
+      },
+      "check": "The player notices the changed rule.",
+      "mistakes": [
+        {
+          "problem": "The sound doesn't play after queue_free().",
+          "fix": "Play the sound from a node that isn't freed."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "truefalse",
+      "prompt": "True or false: changing a rule is enough even if nothing on screen shows it.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 1,
+      "explanation": "Players need feedback to connect an action with its result.",
+      "review": 2
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Audio Source?",
+      "options": [
+        "Inspector ▸ Add Component ▸ Audio Source",
+        "Project ▸ Select frames ▸ Drag into Scene",
+        "Project ▸ Right-click ▸ Create ▸ Audio ▸ Audio Mixer"
+      ],
+      "correct": 0,
+      "explanation": "Unity: Inspector ▸ Add Component ▸ Audio Source. It is in the Inspector and Hierarchy.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "Change one rule in the script.",
+        "Add an AudioStreamPlayer and set Stream to a sound.",
+        "Add a Label for the score.",
+        "Let someone play and narrate."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. Change one rule in the script. 2. Add an AudioStreamPlayer and set Stream to a sound. 3. Add a Label for the score. 4. Let someone play and narrate.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,307 @@
+{
+  "id": "unity-2d-starter-path-2-s1",
+  "kind": "tutorial",
+  "title": "Player Movement & Physics: Move the player with physics",
+  "parent": "unity-2d-starter-path-2",
+  "order": 1,
+  "what": {
+    "goal": "Make the player move left and right with the keyboard using a physics body.",
+    "why": "Moving through the physics body keeps collisions working. Reading input every frame and applying it in the physics step gives smooth, fair movement.",
+    "result": "A player that walks left and right with A/D or the arrow keys and still falls with gravity.",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 9,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Setting Up Your First 2D Scene"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Move node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "On Key Pressed",
+          "Add node"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Move",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list, Inspector and graph",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Rigidbody 2D",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Add Component",
+          "Rigidbody 2D"
+        ],
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Scripting",
+          "MonoBehaviour Script"
+        ]
+      ],
+      "panel": "Inspector and Project window",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Rigidbody2D-linearVelocity.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Character Movement",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Add",
+          "Blueprint Class",
+          "Character"
+        ],
+        [
+          "Details panel",
+          "Character Movement"
+        ]
+      ],
+      "panel": "Content Browser, Components and Details",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-character-movement?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "CharacterBody2D",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "CharacterBody2D"
+        ],
+        [
+          "Inspector",
+          "Script",
+          "New Script"
+        ]
+      ],
+      "panel": "Scene dock and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_characterbody2d.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open your Platformer project.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Add On Key Pressed and Move nodes.",
+          "where": "Node ▸ On Key Pressed / Move ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Connect On Key Pressed to Move.",
+          "where": "Choose output ▸ Choose input ▸ Connect nodes",
+          "image": ""
+        },
+        {
+          "action": "Select Move and set Move value to 4.",
+          "where": "Inspector ▸ Move value",
+          "image": ""
+        },
+        {
+          "action": "Press Play and use the arrow keys.",
+          "where": "Create toolbar ▸ Play",
+          "image": "",
+          "see": "The player walks left and right."
+        }
+      ],
+      "code": {
+        "lang": "nodes",
+        "text": "On Key Pressed → Move (4)"
+      },
+      "check": "The player moves left and right and still lands on platforms.",
+      "mistakes": [
+        {
+          "problem": "The player doesn't move.",
+          "fix": "Check that On Key Pressed is connected to Move."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Select Player and check it has a Rigidbody 2D. Tick Constraints ▸ Freeze Rotation Z.",
+          "where": "Inspector ▸ Rigidbody 2D ▸ Constraints",
+          "image": ""
+        },
+        {
+          "action": "Create a script named PlayerMove.",
+          "where": "Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "using UnityEngine;\nusing UnityEngine.InputSystem;\n\npublic class PlayerMove : MonoBehaviour\n{\n    [SerializeField] float speed = 5f;\n    Rigidbody2D body;\n    float input;\n\n    void Awake() => body = GetComponent<Rigidbody2D>();\n\n    void Update()\n    {\n        var keys = Keyboard.current;\n        input = (keys.dKey.isPressed || keys.rightArrowKey.isPressed ? 1 : 0)\n              - (keys.aKey.isPressed || keys.leftArrowKey.isPressed ? 1 : 0);\n    }\n\n    void FixedUpdate()\n    {\n        // Keep the vertical speed so gravity still works.\n        body.linearVelocity = new Vector2(input * speed, body.linearVelocity.y);\n    }\n}"
+          }
+        },
+        {
+          "action": "Drag the script onto Player.",
+          "where": "Hierarchy ▸ Player ▸ Inspector",
+          "image": ""
+        },
+        {
+          "action": "Press Play and use A/D.",
+          "where": "Toolbar ▸ Play",
+          "image": "",
+          "see": "The player slides left and right and still falls."
+        }
+      ],
+      "check": "The player moves with A/D and still falls with gravity.",
+      "mistakes": [
+        {
+          "problem": "The player stops falling while moving.",
+          "fix": "Keep body.linearVelocity.y instead of setting Y to 0."
+        },
+        {
+          "problem": "InvalidOperationException about the Input class.",
+          "fix": "Use the Input System code above, or set Edit ▸ Project Settings ▸ Player ▸ Active Input Handling to Both."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create a Character Blueprint named BP_Player.",
+          "where": "Content Browser ▸ Add ▸ Blueprint Class ▸ Character",
+          "image": ""
+        },
+        {
+          "action": "Select Character Movement and set Max Walk Speed to 500.",
+          "where": "Components ▸ Character Movement ▸ Details",
+          "image": ""
+        },
+        {
+          "action": "In the Event Graph, use the IA_Move action to call Add Movement Input.",
+          "where": "My Blueprint ▸ Event Graph",
+          "image": "",
+          "code": {
+            "lang": "blueprint",
+            "text": "EnhancedInputAction IA_Move (Triggered)\n  → Add Movement Input (World Direction = Get Actor Right Vector, Scale = Action Value X)"
+          }
+        },
+        {
+          "action": "Set BP_Player as Default Pawn Class and press Play.",
+          "where": "World Settings ▸ GameMode Override ▸ Default Pawn Class",
+          "image": ""
+        }
+      ],
+      "check": "The character walks left and right with your move keys.",
+      "mistakes": [
+        {
+          "problem": "Input does nothing.",
+          "fix": "Add the Input Mapping Context with Add Mapping Context on BeginPlay."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Replace the player with a CharacterBody2D that has a Sprite2D and CollisionShape2D.",
+          "where": "Scene dock ▸ + ▸ CharacterBody2D",
+          "image": ""
+        },
+        {
+          "action": "Attach a new script.",
+          "where": "Inspector ▸ Script ▸ New Script",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "extends CharacterBody2D\n\nconst SPEED = 300.0\n\nfunc _physics_process(delta):\n\tif not is_on_floor():\n\t\tvelocity += get_gravity() * delta\n\tvelocity.x = Input.get_axis(\"ui_left\", \"ui_right\") * SPEED\n\tmove_and_slide()"
+          }
+        },
+        {
+          "action": "Press Run Current Scene and use the arrow keys.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": "",
+          "see": "The player walks and lands on the ground."
+        }
+      ],
+      "check": "The player walks with the arrow keys and lands on the ground.",
+      "mistakes": [
+        {
+          "problem": "The player never falls.",
+          "fix": "Add gravity to velocity when not is_on_floor()."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "spot",
+      "prompt": "This Unity line makes the player stop falling while it moves. What is wrong?",
+      "options": [
+        "It sets Y to 0 instead of keeping the current vertical speed",
+        "It uses Vector2 instead of Vector3",
+        "FixedUpdate never runs"
+      ],
+      "correct": 0,
+      "explanation": "Keep body.linearVelocity.y so gravity still affects the player.",
+      "review": 2,
+      "code": "body.linearVelocity = new Vector2(input * speed, 0);"
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you find CharacterBody2D?",
+      "options": [
+        "Scene dock ▸ + ▸ CharacterBody2D",
+        "Scene dock ▸ + ▸ AnimationPlayer",
+        "Inspector ▸ Texture ▸ New AtlasTexture"
+      ],
+      "correct": 0,
+      "explanation": "Godot: Scene dock ▸ + ▸ CharacterBody2D. It is in the Scene dock and Inspector.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unreal steps in order.",
+      "options": [
+        "Create a Character Blueprint named BP_Player.",
+        "Select Character Movement and set Max Walk Speed to 500.",
+        "In the Event Graph, use the IA_Move action to call Add Movement Input.",
+        "Set BP_Player as Default Pawn Class and press Play."
+      ],
+      "correct": 0,
+      "explanation": "In Unreal: 1. Create a Character Blueprint named BP_Player. 2. Select Character Movement and set Max Walk Speed to 500. 3. In the Event Graph, use the IA_Move action to call Add Movement Input. 4. Set BP_Player as Default Pawn Class and press Play.",
+      "review": 1
+    }
+  ],
+  "practice": {
+    "label": "Practise in Code Practice: Move a 2D character",
+    "to": "/code-lab?track=unity&exercise=unity-1"
+  },
+  "links": []
+}

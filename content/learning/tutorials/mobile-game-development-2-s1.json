@@ -1,0 +1,251 @@
+{
+  "id": "mobile-game-development-2-s1",
+  "kind": "tutorial",
+  "title": "Respect safe areas: Respect safe areas",
+  "parent": "mobile-game-development-2",
+  "order": 1,
+  "what": {
+    "goal": "Keep HUD buttons inside the phone's safe area so notches and rounded corners don't cover them.",
+    "why": "Notches and gesture bars hide parts of the screen. Safe-area layouts keep controls reachable on every phone.",
+    "result": "A HUD that stays inside the safe area on a notched phone.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 9,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Design touch input"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "safe-area setting",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "Our editor has no safe-area setting. Closest alternative: keep buttons away from screen edges and test in the phone layout.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Screen.safeArea",
+      "breadcrumb": [
+        [
+          "Window",
+          "General",
+          "Device Simulator"
+        ],
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Scripting",
+          "MonoBehaviour Script"
+        ]
+      ],
+      "panel": "Device Simulator and Code editor",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Screen-safeArea.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Safe Zone",
+      "breadcrumb": [
+        [
+          "Widget Blueprint",
+          "Palette",
+          "Panel",
+          "Safe Zone"
+        ]
+      ],
+      "panel": "Widget Designer Palette",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/umg-safe-zones-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "get_display_safe_area",
+      "breadcrumb": [
+        [
+          "Script editor"
+        ],
+        [
+          "Scene dock",
+          "+",
+          "MarginContainer"
+        ]
+      ],
+      "panel": "Script editor and Scene dock",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_displayserver.html#class-displayserver-method-get-display-safe-area"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open your project.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Apply the alternative described above.",
+          "where": "Inspector",
+          "image": ""
+        },
+        {
+          "action": "Press Play and observe.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You can describe how the idea would apply to your project.",
+      "mistakes": [
+        {
+          "problem": "Skipping the idea.",
+          "fix": "Try it in Unity, Unreal or Godot using their tabs."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Add a SafeArea script to the HUD panel.",
+          "where": "Code editor",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "[RequireComponent(typeof(RectTransform))]\npublic class SafeArea : MonoBehaviour\n{\n    void Start()\n    {\n        var r = Screen.safeArea;\n        var rt = (RectTransform)transform;\n        rt.anchorMin = new Vector2(r.xMin / Screen.width, r.yMin / Screen.height);\n        rt.anchorMax = new Vector2(r.xMax / Screen.width, r.yMax / Screen.height);\n    }\n}"
+          }
+        },
+        {
+          "action": "Open the Device Simulator and pick a notched phone.",
+          "where": "Window ▸ General ▸ Device Simulator",
+          "image": ""
+        },
+        {
+          "action": "Play and check the HUD.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "No HUD element sits under the notch.",
+      "mistakes": [
+        {
+          "problem": "Works only in portrait.",
+          "fix": "Re-apply on orientation change."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Wrap the HUD in a Safe Zone widget.",
+          "where": "Widget Blueprint ▸ Palette ▸ Panel ▸ Safe Zone",
+          "image": ""
+        },
+        {
+          "action": "Preview with a device profile.",
+          "where": "Widget Designer ▸ Screen Size dropdown",
+          "image": ""
+        },
+        {
+          "action": "Play in Mobile Preview.",
+          "where": "Play ▸ ⋮ ▸ Mobile Preview ES3.1",
+          "image": ""
+        }
+      ],
+      "check": "The HUD stays inside the safe area.",
+      "mistakes": [
+        {
+          "problem": "Safe Zone ignored.",
+          "fix": "Put the HUD inside it, not beside it."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Wrap the HUD in a MarginContainer.",
+          "where": "Scene dock ▸ + ▸ MarginContainer",
+          "image": ""
+        },
+        {
+          "action": "Set margins from the safe area.",
+          "where": "Script editor",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "func _ready():\n\tvar safe := DisplayServer.get_display_safe_area()\n\tvar size := DisplayServer.screen_get_size()\n\tadd_theme_constant_override(\"margin_top\", safe.position.y)\n\tadd_theme_constant_override(\"margin_left\", safe.position.x)\n\tadd_theme_constant_override(\"margin_right\", size.x - safe.end.x)\n\tadd_theme_constant_override(\"margin_bottom\", size.y - safe.end.y)"
+          }
+        },
+        {
+          "action": "Export to a phone and check.",
+          "where": "Project ▸ Export… ▸ Android",
+          "image": ""
+        }
+      ],
+      "check": "The HUD avoids the notch.",
+      "mistakes": [
+        {
+          "problem": "Same on desktop.",
+          "fix": "Desktop safe area equals the full screen; test on a phone."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What hides parts of a phone screen?",
+      "options": [
+        "Notches, rounded corners and gesture bars",
+        "The game's sprites",
+        "The audio mixer"
+      ],
+      "correct": 0,
+      "explanation": "The safe area excludes those regions.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you find get_display_safe_area?",
+      "options": [
+        "Scene dock ▸ + ▸ MarginContainer",
+        "Project Manager ▸ Create",
+        "Project ▸ Export…"
+      ],
+      "correct": 0,
+      "explanation": "Godot: Scene dock ▸ + ▸ MarginContainer. It is in the Script editor and Scene dock.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unreal steps in order.",
+      "options": [
+        "Wrap the HUD in a Safe Zone widget.",
+        "Preview with a device profile.",
+        "Play in Mobile Preview."
+      ],
+      "correct": 0,
+      "explanation": "In Unreal: 1. Wrap the HUD in a Safe Zone widget. 2. Preview with a device profile. 3. Play in Mobile Preview.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

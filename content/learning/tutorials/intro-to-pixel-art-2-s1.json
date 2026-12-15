@@ -1,0 +1,247 @@
+{
+  "id": "intro-to-pixel-art-2-s1",
+  "kind": "tutorial",
+  "title": "Choose a palette: Choose a palette",
+  "parent": "intro-to-pixel-art-2",
+  "order": 1,
+  "what": {
+    "goal": "Pick a palette of 8–16 colours and recolour your sprite with it.",
+    "why": "A small palette makes all your art look like it belongs together and keeps characters readable.",
+    "result": "A palette image and a sprite using only those colours.",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 9,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Silhouette first"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Assets panel",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Assets"
+        ]
+      ],
+      "panel": "Assets panel",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Main Camera Background",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Main Camera"
+        ],
+        [
+          "Inspector",
+          "Camera",
+          "Environment",
+          "Background"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "unreal": {
+      "available": true,
+      "name": "Sprite",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Import"
+        ],
+        [
+          "Content Browser",
+          "Right-click texture",
+          "Sprite Actions",
+          "Create Sprite"
+        ]
+      ],
+      "panel": "Content Browser",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": true,
+      "name": "Clear Color",
+      "breadcrumb": [
+        [
+          "Project",
+          "Project Settings",
+          "Rendering",
+          "Environment",
+          "Defaults",
+          "Default Clear Color"
+        ]
+      ],
+      "panel": "Project Settings",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Pick 8–16 colours.",
+          "where": "Your art tool",
+          "image": ""
+        },
+        {
+          "action": "Recolour your sprite and add it.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Press Play and compare against the background.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The sprite stands out from the background.",
+      "mistakes": [
+        {
+          "problem": "Character blends in.",
+          "fix": "Use your darkest and lightest colours for contrast."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Make the palette image and recolour the sprite.",
+          "where": "Your art tool",
+          "image": ""
+        },
+        {
+          "action": "Import with Point filtering.",
+          "where": "Inspector ▸ Filter Mode",
+          "image": ""
+        },
+        {
+          "action": "Set the camera background to a palette colour.",
+          "where": "Inspector ▸ Camera ▸ Environment ▸ Background",
+          "image": ""
+        },
+        {
+          "action": "Play and compare.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Sprite and background use the same palette and stay readable.",
+      "mistakes": [
+        {
+          "problem": "Compression changes colours.",
+          "fix": "Set Compression to None."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Recolour the sprite with the palette.",
+          "where": "Your art tool",
+          "image": ""
+        },
+        {
+          "action": "Import and create a sprite.",
+          "where": "Content Browser ▸ Right-click texture ▸ Sprite Actions ▸ Create Sprite",
+          "image": ""
+        },
+        {
+          "action": "Play and compare.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Colours match the palette in-game.",
+      "mistakes": [
+        {
+          "problem": "Colours shift.",
+          "fix": "Use the Paper2D texture settings (no compression)."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Recolour the sprite with the palette.",
+          "where": "Your art tool",
+          "image": ""
+        },
+        {
+          "action": "Set the background to a palette colour.",
+          "where": "Project ▸ Project Settings ▸ Rendering ▸ Environment ▸ Defaults ▸ Default Clear Color",
+          "image": ""
+        },
+        {
+          "action": "Run and compare.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "Sprite and background share the palette.",
+      "mistakes": [
+        {
+          "problem": "Too many colours.",
+          "fix": "Merge near-duplicates."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Why limit the palette?",
+      "options": [
+        "Art looks consistent and readable",
+        "The game won't run with more colours",
+        "It's required by stores"
+      ],
+      "correct": 0,
+      "explanation": "A small palette unifies the art.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you find Clear Color?",
+      "options": [
+        "Scene dock ▸ + ▸ AnimatedSprite2D",
+        "Project ▸ Project Settings ▸ Rendering ▸ Environment ▸ Defaults ▸ Default Clear Color",
+        "Scene dock ▸ + ▸ AudioStreamPlayer2D"
+      ],
+      "correct": 1,
+      "explanation": "Godot: Project ▸ Project Settings ▸ Rendering ▸ Environment ▸ Defaults ▸ Default Clear Color. It is in the Project Settings.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unreal steps in order.",
+      "options": [
+        "Recolour the sprite with the palette.",
+        "Import and create a sprite.",
+        "Play and compare."
+      ],
+      "correct": 0,
+      "explanation": "In Unreal: 1. Recolour the sprite with the palette. 2. Import and create a sprite. 3. Play and compare.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

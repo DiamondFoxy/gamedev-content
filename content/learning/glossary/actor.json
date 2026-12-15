@@ -1,0 +1,241 @@
+{
+  "id": "actor",
+  "kind": "glossary",
+  "title": "Actor",
+  "parent": "Engines",
+  "order": 0,
+  "what": {
+    "goal": "An Unreal object that can be placed in a level.",
+    "why": "Everything you place in an Unreal level is an Actor, so knowing it helps you find, select and script any object.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "Project object",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Assets"
+        ]
+      ],
+      "panel": "Assets panel",
+      "image": "",
+      "notes": "Our editor has no Actor class. Closest alternative: assets placed in the scene.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "GameObject",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Right-click",
+          "Create Empty"
+        ]
+      ],
+      "panel": "Hierarchy",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Actor",
+      "breadcrumb": [
+        [
+          "Quickly Add to the Project",
+          "Place Actors"
+        ],
+        [
+          "Outliner"
+        ]
+      ],
+      "panel": "Place Actors and Outliner",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/actors-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "Node",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+"
+        ]
+      ],
+      "panel": "Scene dock",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open a project.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Drag an asset into the scene.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Select it to see its Inspector values.",
+          "where": "Inspector",
+          "image": ""
+        }
+      ],
+      "check": "The placed object appears and can be selected.",
+      "mistakes": [
+        {
+          "problem": "Nothing placed.",
+          "fix": "Drop it inside the preview."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Right-click the Hierarchy and choose Create Empty.",
+          "where": "Hierarchy ▸ Right-click ▸ Create Empty",
+          "image": ""
+        },
+        {
+          "action": "Add components to give it behaviour.",
+          "where": "Inspector ▸ Add Component",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "var go = new GameObject(\"Crate\");"
+      },
+      "check": "The GameObject appears in the Hierarchy.",
+      "mistakes": [
+        {
+          "problem": "Expecting an Actor class.",
+          "fix": "Unity's equivalent is GameObject."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Open Place Actors.",
+          "where": "Quickly Add to the Project ▸ Place Actors",
+          "image": ""
+        },
+        {
+          "action": "Drag a Cube into the level.",
+          "where": "Place Actors ▸ Shapes ▸ Cube",
+          "image": ""
+        },
+        {
+          "action": "Find it in the Outliner.",
+          "where": "Outliner",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "blueprint",
+        "text": "Spawn Actor from Class (BP_Crate, Spawn Transform)"
+      },
+      "check": "The Actor is listed in the Outliner.",
+      "mistakes": [
+        {
+          "problem": "Can't find it.",
+          "fix": "Use the Outliner search."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Click + in the Scene dock.",
+          "where": "Scene dock ▸ +",
+          "image": ""
+        },
+        {
+          "action": "Pick Node3D or Node2D.",
+          "where": "Create New Node dialog",
+          "image": ""
+        },
+        {
+          "action": "Run the scene.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "var n := Node3D.new()\nadd_child(n)"
+      },
+      "check": "The node appears in the tree.",
+      "mistakes": [
+        {
+          "problem": "Expecting an Actor.",
+          "fix": "Godot uses nodes and scenes."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is an actor?",
+      "options": [
+        "An Unreal object that can be placed in a level.",
+        "A saved collection of objects or nodes.",
+        "A Godot notification emitted when something happens."
+      ],
+      "correct": 0,
+      "explanation": "Actor: An Unreal object that can be placed in a level.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find GameObject?",
+      "options": [
+        "Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script",
+        "Edit ▸ Project Settings ▸ Player ▸ Version",
+        "Hierarchy ▸ Right-click ▸ Create Empty"
+      ],
+      "correct": 2,
+      "explanation": "Unity: Hierarchy ▸ Right-click ▸ Create Empty. It is in the Hierarchy.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "unity-2d-starter-path-1-s1",
+    "unity-2d-starter-path-3-s1",
+    "unreal-engine-5-blueprints-1-s1",
+    "unreal-engine-5-blueprints-4-s1",
+    "godot-4-fundamentals-1-s1",
+    "unity-3d-third-person-game-4-s1"
+  ]
+}

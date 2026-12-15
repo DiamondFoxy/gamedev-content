@@ -1,0 +1,288 @@
+{
+  "id": "c-for-game-developers-1-s1",
+  "kind": "tutorial",
+  "title": "Variables and state: Store state in variables",
+  "parent": "c-for-game-developers-1",
+  "order": 1,
+  "what": {
+    "goal": "Store the player's health in a variable and lower it when they take damage.",
+    "why": "Variables are the game's memory. Health, score and ammo are all variables that change while you play.",
+    "result": "A health value you can see in the Inspector that drops by 10 each time you press H.",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 7,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "None"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Set Variable node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Set Variable",
+          "Add node"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Get Variable",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "[SerializeField] field",
+      "breadcrumb": [
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Scripting",
+          "MonoBehaviour Script"
+        ],
+        [
+          "Inspector",
+          "your script",
+          "Health"
+        ]
+      ],
+      "panel": "Project window and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/variables-in-scripts.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Blueprint variable",
+      "breadcrumb": [
+        [
+          "My Blueprint",
+          "Variables",
+          "+"
+        ],
+        [
+          "Details panel",
+          "Variable Type",
+          "Integer"
+        ]
+      ],
+      "panel": "My Blueprint and Details",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprint-variables-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "@export var",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Script",
+          "New Script"
+        ],
+        [
+          "Inspector",
+          "Script Variables"
+        ]
+      ],
+      "panel": "Script editor and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/tutorials/scripting/gdscript/gdscript_exports.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add a Set Variable node named health with value 100.",
+          "where": "Node ▸ Set Variable ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Connect On Start to it.",
+          "where": "Choose output ▸ Choose input ▸ Connect nodes",
+          "image": ""
+        },
+        {
+          "action": "Add a Health Bar node to show it.",
+          "where": "Node ▸ Health Bar ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "nodes",
+        "text": "On Start → Set Variable (health = 100)\nHealth Bar shows health"
+      },
+      "check": "The health bar starts full.",
+      "mistakes": [
+        {
+          "problem": "The name differs between nodes.",
+          "fix": "Use exactly the same variable name in Set and Get."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create a script named Health.",
+          "where": "Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script",
+          "image": ""
+        },
+        {
+          "action": "Add a health variable and a damage method.",
+          "where": "Code editor",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "using UnityEngine;\nusing UnityEngine.InputSystem;\n\npublic class Health : MonoBehaviour\n{\n    [SerializeField] int health = 100;\n\n    void Update()\n    {\n        if (Keyboard.current.hKey.wasPressedThisFrame)\n            TakeDamage(10);\n    }\n\n    void TakeDamage(int amount)\n    {\n        health -= amount;\n        Debug.Log(\"Health: \" + health);\n    }\n}"
+          }
+        },
+        {
+          "action": "Attach it to Player and watch Health in the Inspector.",
+          "where": "Inspector ▸ Health ▸ Health",
+          "image": ""
+        },
+        {
+          "action": "Press Play and press H.",
+          "where": "Toolbar ▸ Play",
+          "image": "",
+          "see": "Health drops by 10 each press."
+        }
+      ],
+      "check": "Health drops by 10 each time you press H.",
+      "mistakes": [
+        {
+          "problem": "The field doesn't show in the Inspector.",
+          "fix": "Add [SerializeField] or make it public."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Add an Integer variable named Health with default 100.",
+          "where": "My Blueprint ▸ Variables ▸ +",
+          "image": ""
+        },
+        {
+          "action": "On a key press, subtract 10.",
+          "where": "Event Graph",
+          "image": "",
+          "code": {
+            "lang": "blueprint",
+            "text": "Keyboard Event H → Set Health (Health − 10) → Print String (Health)"
+          }
+        },
+        {
+          "action": "Compile and Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The printed health drops by 10 each press.",
+      "mistakes": [
+        {
+          "problem": "Default value is 0.",
+          "fix": "Compile first, then set Default Value in Details."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Attach a script to the player.",
+          "where": "Inspector ▸ Script ▸ New Script",
+          "image": ""
+        },
+        {
+          "action": "Add an exported health variable.",
+          "where": "Script editor",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "@export var health := 100\n\nfunc _unhandled_input(event):\n\tif event is InputEventKey and event.pressed and event.keycode == KEY_H:\n\t\thealth -= 10\n\t\tprint(\"Health: \", health)"
+          }
+        },
+        {
+          "action": "Run and press H.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The Output shows health dropping by 10.",
+      "mistakes": [
+        {
+          "problem": "Variable not in the Inspector.",
+          "fix": "Add @export before var."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a variable?",
+      "options": [
+        "A named value the game can read and change",
+        "A picture on screen",
+        "A type of collider"
+      ],
+      "correct": 0,
+      "explanation": "Variables store values like health or score.",
+      "review": 2
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you find @export var?",
+      "options": [
+        "Scene dock ▸ + ▸ MultiplayerSynchronizer",
+        "Debug ▸ Customize Run Instances…",
+        "Inspector ▸ Script Variables"
+      ],
+      "correct": 2,
+      "explanation": "Godot: Inspector ▸ Script Variables. It is in the Script editor and Inspector.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unreal steps in order.",
+      "options": [
+        "Add an Integer variable named Health with default 100.",
+        "On a key press, subtract 10.",
+        "Compile and Play."
+      ],
+      "correct": 0,
+      "explanation": "In Unreal: 1. Add an Integer variable named Health with default 100. 2. On a key press, subtract 10. 3. Compile and Play.",
+      "review": 1
+    }
+  ],
+  "practice": {
+    "label": "Practise in Code Practice (Unity track)",
+    "to": "/code-lab?track=unity"
+  },
+  "links": []
+}

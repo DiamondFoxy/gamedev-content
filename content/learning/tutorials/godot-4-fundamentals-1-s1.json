@@ -1,0 +1,266 @@
+{
+  "id": "godot-4-fundamentals-1-s1",
+  "kind": "tutorial",
+  "title": "Build a node tree: Build a node tree",
+  "parent": "godot-4-fundamentals-1",
+  "order": 1,
+  "what": {
+    "goal": "Build a Player scene from nodes: a body, a sprite and a collision shape.",
+    "why": "Everything in Godot is a tree of nodes. Knowing which node does what lets you build any object.",
+    "result": "A saved player.tscn with CharacterBody2D ▸ Sprite2D + CollisionShape2D.",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 7,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "None"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Project nodes",
+      "breadcrumb": [
+        [
+          "Create",
+          "Platformer"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Collider",
+          "Add node"
+        ]
+      ],
+      "panel": "Create graph",
+      "image": "",
+      "notes": "Our editor builds objects from blocks instead of a node tree.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "GameObject hierarchy",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Right-click",
+          "Create Empty"
+        ],
+        [
+          "Inspector",
+          "Add Component",
+          "Sprite Renderer"
+        ]
+      ],
+      "panel": "Hierarchy and Inspector",
+      "image": "",
+      "notes": "Unity uses GameObjects with components instead of a node tree.",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Components",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Add",
+          "Blueprint Class",
+          "Pawn"
+        ],
+        [
+          "Components",
+          "Add"
+        ]
+      ],
+      "panel": "Blueprint Components panel",
+      "image": "",
+      "notes": "Unreal Actors hold a tree of components.",
+      "verified": false
+    },
+    "godot": {
+      "available": true,
+      "name": "CharacterBody2D",
+      "breadcrumb": [
+        [
+          "Scene",
+          "New Scene",
+          "Other Node",
+          "CharacterBody2D"
+        ],
+        [
+          "Scene dock",
+          "+",
+          "Sprite2D"
+        ]
+      ],
+      "panel": "Scene dock and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/getting_started/step_by_step/nodes_and_scenes.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open a Platformer project and look at the node graph.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Add a Collider node.",
+          "where": "Node ▸ Collider ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The player is visible and solid.",
+      "mistakes": [
+        {
+          "problem": "The player isn't solid.",
+          "fix": "Add the Collider node."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create an empty GameObject named Player.",
+          "where": "Hierarchy ▸ Right-click ▸ Create Empty",
+          "image": ""
+        },
+        {
+          "action": "Add Sprite Renderer, Rigidbody 2D and Box Collider 2D.",
+          "where": "Inspector ▸ Add Component",
+          "image": ""
+        },
+        {
+          "action": "Save it as a prefab.",
+          "where": "Hierarchy ▸ drag ▸ Project window",
+          "image": ""
+        }
+      ],
+      "check": "One Player object holds a sprite, body and collider.",
+      "mistakes": [
+        {
+          "problem": "The collider is on a different object.",
+          "fix": "Keep the collider on the same object as the Rigidbody 2D or its children."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create a Pawn Blueprint.",
+          "where": "Content Browser ▸ Add ▸ Blueprint Class ▸ Pawn",
+          "image": ""
+        },
+        {
+          "action": "Add a Box Collision as root, then a Static Mesh child.",
+          "where": "Components ▸ Add ▸ Box Collision",
+          "image": ""
+        },
+        {
+          "action": "Compile and place it in the level.",
+          "where": "Blueprint toolbar ▸ Compile",
+          "image": ""
+        }
+      ],
+      "check": "The component tree shows collision with the mesh under it.",
+      "mistakes": [
+        {
+          "problem": "The mesh moves without the collision.",
+          "fix": "Make the collision the root component."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Create a new scene with a CharacterBody2D root named Player.",
+          "where": "Scene ▸ New Scene ▸ Other Node ▸ CharacterBody2D",
+          "image": ""
+        },
+        {
+          "action": "Add a Sprite2D child and drag icon.svg into its Texture.",
+          "where": "Scene dock ▸ + ▸ Sprite2D",
+          "image": ""
+        },
+        {
+          "action": "Add a CollisionShape2D child and set Shape to New CapsuleShape2D.",
+          "where": "Scene dock ▸ + ▸ CollisionShape2D",
+          "image": "",
+          "see": "The yellow warning on the body disappears."
+        },
+        {
+          "action": "Save as player.tscn.",
+          "where": "Scene ▸ Save Scene (Ctrl+S)",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "# Tree:\n# Player (CharacterBody2D)\n# ├─ Sprite2D\n# └─ CollisionShape2D"
+      },
+      "check": "player.tscn has the body with sprite and shape children, and no warning icon.",
+      "mistakes": [
+        {
+          "problem": "Yellow warning triangle on Player.",
+          "fix": "Add a CollisionShape2D child with a Shape."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Which node makes the Godot player solid?",
+      "options": [
+        "CollisionShape2D",
+        "Sprite2D",
+        "Label"
+      ],
+      "correct": 0,
+      "explanation": "The collision shape gives the body its solid outline.",
+      "review": 3
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Components?",
+      "options": [
+        "Content Browser ▸ Add ▸ Blueprint Class ▸ Character",
+        "Components ▸ Add",
+        "Content Browser ▸ Add ▸ Blueprint Class ▸ Actor"
+      ],
+      "correct": 1,
+      "explanation": "Unreal: Components ▸ Add. It is in the Blueprint Components panel.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these our Visual Editor steps in order.",
+      "options": [
+        "Open a Platformer project and look at the node graph.",
+        "Add a Collider node.",
+        "Press Play."
+      ],
+      "correct": 0,
+      "explanation": "In our Visual Editor: 1. Open a Platformer project and look at the node graph. 2. Add a Collider node. 3. Press Play.",
+      "review": 1
+    }
+  ],
+  "practice": {
+    "label": "Practise in Code Practice: Move with input",
+    "to": "/code-lab?track=godot&exercise=godot-1"
+  },
+  "links": []
+}

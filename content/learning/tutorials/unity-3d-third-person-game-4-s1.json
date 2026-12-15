@@ -1,0 +1,293 @@
+{
+  "id": "unity-3d-third-person-game-4-s1",
+  "kind": "tutorial",
+  "title": "Finish a checkpoint: Add a checkpoint",
+  "parent": "unity-3d-third-person-game-4",
+  "order": 1,
+  "what": {
+    "goal": "Add a checkpoint that saves the player's position and respawns them there after falling.",
+    "why": "Checkpoints reduce frustration. Players retry hard parts instead of replaying the whole level.",
+    "result": "A trigger that saves a respawn point, and a kill zone that sends the player back to it.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 13,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Build a jump"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "On Collision node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "On Collision",
+          "Add node"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Change Scene",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "Our editor has no saved respawn point. Closest alternative: use On Collision → Change Scene to restart a shorter scene.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Box Collider (Is Trigger)",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Right-click",
+          "3D Object",
+          "Cube"
+        ],
+        [
+          "Inspector",
+          "Box Collider",
+          "Is Trigger"
+        ]
+      ],
+      "panel": "Hierarchy and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Collider.OnTriggerEnter.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Trigger Box",
+      "breadcrumb": [
+        [
+          "Quickly Add to the Project",
+          "Place Actors",
+          "Volumes",
+          "Trigger Box"
+        ],
+        [
+          "Quickly Add to the Project",
+          "Place Actors",
+          "Volumes",
+          "Kill Z Volume"
+        ]
+      ],
+      "panel": "Place Actors",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": true,
+      "name": "Area3D",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "Area3D"
+        ],
+        [
+          "Node dock",
+          "Signals",
+          "body_entered"
+        ]
+      ],
+      "panel": "Scene dock and Node dock",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Split the level into two scenes.",
+          "where": "Create ▸ Add scene",
+          "image": ""
+        },
+        {
+          "action": "Use On Collision → Change Scene at the halfway point.",
+          "where": "Node ▸ Change Scene ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Play and fall after the halfway point.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You restart from the second scene.",
+      "mistakes": [
+        {
+          "problem": "Wrong scene.",
+          "fix": "Pick the Destination scene in the Inspector."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create a Cube named Checkpoint, tick Is Trigger and hide its Mesh Renderer.",
+          "where": "Inspector ▸ Box Collider ▸ Is Trigger",
+          "image": ""
+        },
+        {
+          "action": "Add a Checkpoint script.",
+          "where": "Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "public class Checkpoint : MonoBehaviour\n{\n    public static Vector3 respawn;\n    void OnTriggerEnter(Collider other)\n    {\n        if (other.CompareTag(\"Player\")) respawn = transform.position;\n    }\n}"
+          }
+        },
+        {
+          "action": "Make a KillZone trigger below the level that moves the player back.",
+          "where": "Code editor",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "void OnTriggerEnter(Collider other)\n{\n    if (!other.CompareTag(\"Player\")) return;\n    var cc = other.GetComponent<CharacterController>();\n    cc.enabled = false; // allow teleport\n    other.transform.position = Checkpoint.respawn;\n    cc.enabled = true;\n}"
+          }
+        },
+        {
+          "action": "Play, pass the checkpoint and fall.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "After falling you reappear at the checkpoint.",
+      "mistakes": [
+        {
+          "problem": "Teleport ignored.",
+          "fix": "Disable the CharacterController before moving it."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Place a Trigger Box as the checkpoint.",
+          "where": "Quickly Add to the Project ▸ Place Actors ▸ Volumes ▸ Trigger Box",
+          "image": ""
+        },
+        {
+          "action": "In the Level Blueprint, store the location on overlap.",
+          "where": "Blueprints ▸ Open Level Blueprint",
+          "image": "",
+          "code": {
+            "lang": "blueprint",
+            "text": "OnActorBeginOverlap (Trigger Box) → Set RespawnLocation (Trigger Box Location)"
+          }
+        },
+        {
+          "action": "When the player falls, Set Actor Location to RespawnLocation.",
+          "where": "Event Graph ▸ Right-click ▸ Set Actor Location",
+          "image": ""
+        },
+        {
+          "action": "Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The player respawns at the checkpoint.",
+      "mistakes": [
+        {
+          "problem": "Kill Z destroys the pawn.",
+          "fix": "Handle falling in Blueprint before Kill Z, or respawn on Destroyed."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add an Area3D checkpoint with a CollisionShape3D.",
+          "where": "Scene dock ▸ + ▸ Area3D",
+          "image": ""
+        },
+        {
+          "action": "Store the respawn point on body_entered.",
+          "where": "Node dock ▸ Signals ▸ body_entered ▸ Connect",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "func _on_body_entered(body):\n\tif body.is_in_group(\"player\"):\n\t\tbody.respawn = global_position"
+          }
+        },
+        {
+          "action": "In the player, respawn when falling too low.",
+          "where": "Script editor",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "var respawn := Vector3.ZERO\nfunc _physics_process(delta):\n\tif global_position.y < -10:\n\t\tglobal_position = respawn\n\t\tvelocity = Vector3.ZERO"
+          }
+        },
+        {
+          "action": "Run.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The player respawns at the checkpoint.",
+      "mistakes": [
+        {
+          "problem": "Signal not firing.",
+          "fix": "Add the player to the group player."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What should a checkpoint store?",
+      "options": [
+        "The position to respawn at",
+        "The player's sound volume",
+        "The camera colour"
+      ],
+      "correct": 0,
+      "explanation": "The respawn point is where the player returns after failing.",
+      "review": 2
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Box Collider (Is Trigger)?",
+      "options": [
+        "Project ▸ Right-click ▸ Create ▸ Shader Graph ▸ URP ▸ Unlit Shader Graph",
+        "Inspector ▸ Box Collider ▸ Is Trigger",
+        "Hierarchy ▸ Right-click ▸ Effects ▸ Particle System"
+      ],
+      "correct": 1,
+      "explanation": "Unity: Inspector ▸ Box Collider ▸ Is Trigger. It is in the Hierarchy and Inspector.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "Add an Area3D checkpoint with a CollisionShape3D.",
+        "Store the respawn point on body_entered.",
+        "In the player, respawn when falling too low.",
+        "Run."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. Add an Area3D checkpoint with a CollisionShape3D. 2. Store the respawn point on body_entered. 3. In the player, respawn when falling too low. 4. Run.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

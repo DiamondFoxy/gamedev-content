@@ -1,0 +1,250 @@
+{
+  "id": "feedback",
+  "kind": "glossary",
+  "title": "Feedback",
+  "parent": "Design",
+  "order": 14,
+  "what": {
+    "goal": "A cue that tells the player what an action accomplished.",
+    "why": "Feedback tells players their action worked. Without it, games feel unresponsive.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Play Sound / Show Text",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Play Sound",
+          "Add node"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Show Text",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Audio Source + Particle System",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Add Component",
+          "Audio Source"
+        ],
+        [
+          "Hierarchy",
+          "Right-click",
+          "Effects",
+          "Particle System"
+        ]
+      ],
+      "panel": "Inspector and Hierarchy",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Play Sound + Niagara",
+      "breadcrumb": [
+        [
+          "Event Graph",
+          "Right-click",
+          "Play Sound 2D"
+        ],
+        [
+          "Event Graph",
+          "Right-click",
+          "Spawn System at Location"
+        ]
+      ],
+      "panel": "Event Graph",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "AudioStreamPlayer + particles",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "AudioStreamPlayer"
+        ],
+        [
+          "Scene dock",
+          "+",
+          "GPUParticles2D"
+        ]
+      ],
+      "panel": "Scene dock",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add Play Sound.",
+          "where": "Node ▸ Play Sound ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Add Show Text.",
+          "where": "Node ▸ Show Text ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Connect both to the event.",
+          "where": "Choose output ▸ Choose input ▸ Connect nodes",
+          "image": ""
+        }
+      ],
+      "check": "Each action has a visible or audible response.",
+      "mistakes": [
+        {
+          "problem": "Delayed feedback.",
+          "fix": "Trigger it on the same event."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Add an Audio Source.",
+          "where": "Inspector ▸ Add Component ▸ Audio Source",
+          "image": ""
+        },
+        {
+          "action": "Add a Particle System burst.",
+          "where": "Hierarchy ▸ Right-click ▸ Effects ▸ Particle System",
+          "image": ""
+        },
+        {
+          "action": "Trigger both on the event.",
+          "where": "Code editor",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "source.PlayOneShot(hit);\nsparks.Play();"
+      },
+      "check": "Sound and particles play on the action.",
+      "mistakes": [
+        {
+          "problem": "Too much feedback.",
+          "fix": "Scale it to the importance."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Play Sound 2D on the event.",
+          "where": "Event Graph ▸ Right-click ▸ Play Sound 2D",
+          "image": ""
+        },
+        {
+          "action": "Spawn a Niagara burst.",
+          "where": "Event Graph ▸ Right-click ▸ Spawn System at Location",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Feedback plays on the action.",
+      "mistakes": [
+        {
+          "problem": "Feedback late.",
+          "fix": "Call it on the event, not after a delay."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add an AudioStreamPlayer.",
+          "where": "Scene dock ▸ + ▸ AudioStreamPlayer",
+          "image": ""
+        },
+        {
+          "action": "Add GPUParticles2D (One Shot).",
+          "where": "Scene dock ▸ + ▸ GPUParticles2D",
+          "image": ""
+        },
+        {
+          "action": "Trigger both on the event.",
+          "where": "Script editor",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "$Hit.play()\n$Sparks.restart()"
+      },
+      "check": "Feedback plays.",
+      "mistakes": [
+        {
+          "problem": "Particles don't restart.",
+          "fix": "Call restart()."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a feedback?",
+      "options": [
+        "A cue that tells the player what an action accomplished.",
+        "A session in which players try a game and share feedback.",
+        "A quick model used to test an idea."
+      ],
+      "correct": 0,
+      "explanation": "Feedback: A cue that tells the player what an action accomplished.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Play Sound + Niagara?",
+      "options": [
+        "Event Graph ▸ Right-click ▸ Spawn System at Location",
+        "Platforms ▸ Windows ▸ Package Project",
+        "Content Browser ▸ Import"
+      ],
+      "correct": 0,
+      "explanation": "Unreal: Event Graph ▸ Right-click ▸ Spawn System at Location. It is in the Event Graph.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "game-design-basics-2-s1"
+  ]
+}

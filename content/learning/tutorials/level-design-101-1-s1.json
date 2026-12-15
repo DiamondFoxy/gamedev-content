@@ -1,0 +1,266 @@
+{
+  "id": "level-design-101-1-s1",
+  "kind": "tutorial",
+  "title": "Graybox a route: Graybox a route",
+  "parent": "level-design-101-1",
+  "order": 1,
+  "what": {
+    "goal": "Build a playable route from plain shapes before adding any art.",
+    "why": "Grayboxing tests layout and timing cheaply. Moving a gray block takes seconds; moving finished art takes hours.",
+    "result": "A start, a goal and a route between them made of plain blocks that you can play.",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 7,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "None"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Tile",
+      "breadcrumb": [
+        [
+          "Create",
+          "Platformer"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Assets"
+        ]
+      ],
+      "panel": "Assets and scene preview",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "ProBuilder / primitives",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Right-click",
+          "3D Object",
+          "Cube"
+        ],
+        [
+          "Tools",
+          "ProBuilder",
+          "ProBuilder Window"
+        ]
+      ],
+      "panel": "Hierarchy and Scene view",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://docs.unity3d.com/Packages/com.unity.probuilder@6.0/manual/index.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Cube Grid / Shapes",
+      "breadcrumb": [
+        [
+          "Quickly Add to the Project",
+          "Place Actors",
+          "Shapes",
+          "Cube"
+        ],
+        [
+          "Modes",
+          "Modeling"
+        ]
+      ],
+      "panel": "Place Actors and viewport",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/modeling-mode-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "CSGBox3D",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "CSGBox3D"
+        ],
+        [
+          "Inspector",
+          "Use Collision"
+        ]
+      ],
+      "panel": "Scene dock and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/tutorials/3d/csg_tools.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open a Platformer project.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Place tiles from Assets to make a route.",
+          "where": "Create ▸ Assets ▸ drag into the scene",
+          "image": ""
+        },
+        {
+          "action": "Press Play and reach the end.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You can play from start to goal.",
+      "mistakes": [
+        {
+          "problem": "Jumps are impossible.",
+          "fix": "Lower gaps to what Jump height allows."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Place cubes for floor, walls and steps.",
+          "where": "Hierarchy ▸ Right-click ▸ 3D Object ▸ Cube",
+          "image": ""
+        },
+        {
+          "action": "Snap them with grid snapping (hold Ctrl while moving).",
+          "where": "Scene view",
+          "image": ""
+        },
+        {
+          "action": "Mark start and goal.",
+          "where": "Hierarchy ▸ Create Empty",
+          "image": ""
+        },
+        {
+          "action": "Play the route.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The route is playable start to finish.",
+      "mistakes": [
+        {
+          "problem": "ProBuilder menu missing.",
+          "fix": "Install ProBuilder from the Package Manager."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Place cubes for the route.",
+          "where": "Quickly Add to the Project ▸ Place Actors ▸ Shapes ▸ Cube",
+          "image": ""
+        },
+        {
+          "action": "Use grid snapping in the viewport toolbar.",
+          "where": "Viewport toolbar ▸ grid snap",
+          "image": ""
+        },
+        {
+          "action": "Add a Player Start at the beginning.",
+          "where": "Place Actors ▸ Basic ▸ Player Start",
+          "image": ""
+        },
+        {
+          "action": "Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The route is playable.",
+      "mistakes": [
+        {
+          "problem": "Spawns in the wrong place.",
+          "fix": "Move the Player Start."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add CSGBox3D nodes for the route.",
+          "where": "Scene dock ▸ + ▸ CSGBox3D",
+          "image": ""
+        },
+        {
+          "action": "Tick Use Collision on each.",
+          "where": "Inspector ▸ Use Collision",
+          "image": ""
+        },
+        {
+          "action": "Place the player at the start.",
+          "where": "3D viewport",
+          "image": ""
+        },
+        {
+          "action": "Run.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The route is walkable.",
+      "mistakes": [
+        {
+          "problem": "Player falls through.",
+          "fix": "Tick Use Collision."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Why graybox first?",
+      "options": [
+        "Layout changes are cheap before art",
+        "Gray looks better",
+        "Engines require it"
+      ],
+      "correct": 0,
+      "explanation": "Plain shapes are fast to move while you test.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Cube Grid / Shapes?",
+      "options": [
+        "Platforms ▸ Windows ▸ Package Project",
+        "Quickly Add to the Project ▸ Place Actors ▸ Shapes ▸ Cube",
+        "Content Browser ▸ Add ▸ Blueprint Class ▸ Actor"
+      ],
+      "correct": 1,
+      "explanation": "Unreal: Quickly Add to the Project ▸ Place Actors ▸ Shapes ▸ Cube. It is in the Place Actors and viewport.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these our Visual Editor steps in order.",
+      "options": [
+        "Open a Platformer project.",
+        "Place tiles from Assets to make a route.",
+        "Press Play and reach the end."
+      ],
+      "correct": 0,
+      "explanation": "In our Visual Editor: 1. Open a Platformer project. 2. Place tiles from Assets to make a route. 3. Press Play and reach the end.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

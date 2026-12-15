@@ -1,0 +1,227 @@
+{
+  "id": "3d-8",
+  "kind": "chapter",
+  "title": "Build and share",
+  "parent": "3d",
+  "order": 15,
+  "what": {
+    "goal": "Package the game and check a fresh build starts, reaches the goal and can be shared.",
+    "why": "A release build packages the game and assets for another player.",
+    "result": "A tested build file and a short sharing checklist.",
+    "image": "",
+    "difficulty": "Boss",
+    "minutes": 15,
+    "reward": {
+      "xp": 250,
+      "gems": 100
+    },
+    "prerequisites": [
+      "Lighting and UI"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Export to Web",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Export to Web"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Build Profiles",
+      "breadcrumb": [
+        [
+          "File",
+          "Build Profiles"
+        ]
+      ],
+      "panel": "Build Profiles",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "unreal": {
+      "available": true,
+      "name": "Package Project",
+      "breadcrumb": [
+        [
+          "Platforms",
+          "Windows",
+          "Package Project"
+        ]
+      ],
+      "panel": "Platforms menu",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "Export",
+      "breadcrumb": [
+        [
+          "Project",
+          "Export…"
+        ]
+      ],
+      "panel": "Export dialog",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Export.",
+          "where": "Create toolbar ▸ Export to Web",
+          "image": ""
+        },
+        {
+          "action": "Open the exported file and reach the goal.",
+          "where": "Browser",
+          "image": ""
+        },
+        {
+          "action": "Share the file.",
+          "where": "Your notes",
+          "image": ""
+        }
+      ],
+      "check": "The exported build works.",
+      "mistakes": [
+        {
+          "problem": "Untested export.",
+          "fix": "Play the exported file first."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Add scenes to the Scene List.",
+          "where": "File ▸ Build Profiles ▸ Scene List",
+          "image": ""
+        },
+        {
+          "action": "Build.",
+          "where": "File ▸ Build Profiles ▸ Build",
+          "image": ""
+        },
+        {
+          "action": "Run the build and reach the goal.",
+          "where": "Build folder",
+          "image": ""
+        }
+      ],
+      "check": "The build starts and can be finished.",
+      "mistakes": [
+        {
+          "problem": "Missing scene.",
+          "fix": "Add it to the Scene List."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Set Game Default Map.",
+          "where": "Edit ▸ Project Settings ▸ Maps & Modes",
+          "image": ""
+        },
+        {
+          "action": "Package.",
+          "where": "Platforms ▸ Windows ▸ Package Project",
+          "image": ""
+        },
+        {
+          "action": "Run and finish.",
+          "where": "Packaged folder",
+          "image": ""
+        }
+      ],
+      "check": "The package runs.",
+      "mistakes": [
+        {
+          "problem": "Black screen.",
+          "fix": "Set Game Default Map."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Set Main Scene.",
+          "where": "Project ▸ Project Settings ▸ Application ▸ Run",
+          "image": ""
+        },
+        {
+          "action": "Export.",
+          "where": "Project ▸ Export… ▸ Export Project",
+          "image": ""
+        },
+        {
+          "action": "Run and finish.",
+          "where": "Export folder",
+          "image": ""
+        }
+      ],
+      "check": "The export runs.",
+      "mistakes": [
+        {
+          "problem": "Templates missing.",
+          "fix": "Editor ▸ Manage Export Templates."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What should you do before sharing a build?",
+      "options": [
+        "Send only the source scene file",
+        "Share the editor project folder only",
+        "Test the packaged build"
+      ],
+      "correct": 2,
+      "explanation": "A release build packages the game and assets for another player.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In our Visual Editor, where do you find Export to Web?",
+      "options": [
+        "Create ▸ Your project ▸ Export to Web",
+        "Create ▸ Top-down collector",
+        "Create ▸ Your project ▸ Node ▸ Compare ▸ Add node"
+      ],
+      "correct": 0,
+      "explanation": "Our editor: Create ▸ Your project ▸ Export to Web. It is in the Create toolbar.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unity steps in order.",
+      "options": [
+        "Add scenes to the Scene List.",
+        "Build.",
+        "Run the build and reach the goal."
+      ],
+      "correct": 0,
+      "explanation": "In Unity: 1. Add scenes to the Scene List. 2. Build. 3. Run the build and reach the goal.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

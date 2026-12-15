@@ -1,0 +1,298 @@
+{
+  "id": "unreal-engine-5-blueprints-2-s1",
+  "kind": "tutorial",
+  "title": "Third-Person Character Blueprint: Map movement input",
+  "parent": "unreal-engine-5-blueprints-2",
+  "order": 1,
+  "what": {
+    "goal": "Move a third-person character with Enhanced Input and Add Movement Input.",
+    "why": "Enhanced Input separates keys from actions, so players can rebind controls and you can support gamepads without new logic.",
+    "result": "A character that walks forward, back, left and right relative to the camera.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 9,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Intro to UE5 & Blueprints"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "On Key Pressed node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "On Key Pressed",
+          "Add node"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Move",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Input Actions",
+      "breadcrumb": [
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Input Actions"
+        ],
+        [
+          "Inspector",
+          "Add Component",
+          "Player Input"
+        ]
+      ],
+      "panel": "Project and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.11/manual/Actions.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Add Movement Input",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Add",
+          "Input",
+          "Input Action"
+        ],
+        [
+          "Content Browser",
+          "Add",
+          "Input",
+          "Input Mapping Context"
+        ]
+      ],
+      "panel": "Content Browser and Blueprint Event Graph",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "Input Map",
+      "breadcrumb": [
+        [
+          "Project",
+          "Project Settings",
+          "Input Map"
+        ],
+        [
+          "Scene dock",
+          "+",
+          "CharacterBody3D"
+        ]
+      ],
+      "panel": "Project Settings and Scene dock",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/tutorials/inputs/input_examples.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open the Top-down collector template.",
+          "where": "Create ▸ Top-down collector",
+          "image": ""
+        },
+        {
+          "action": "Add On Key Pressed and Move, then connect them.",
+          "where": "Node ▸ On Key Pressed ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Set Move value and press Play.",
+          "where": "Inspector ▸ Move value",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "nodes",
+        "text": "On Key Pressed → Move (3)"
+      },
+      "check": "Arrow keys move the player in four directions.",
+      "mistakes": [
+        {
+          "problem": "Only one direction works.",
+          "fix": "Use the Top-down collector template for four-direction movement."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Open the project's InputSystem_Actions asset (or create one).",
+          "where": "Project ▸ Assets ▸ InputSystem_Actions",
+          "image": ""
+        },
+        {
+          "action": "Check the Player map has a Move action bound to WASD.",
+          "where": "Input Actions editor ▸ Player ▸ Move",
+          "image": ""
+        },
+        {
+          "action": "Read Move in a script and move a CharacterController.",
+          "where": "Inspector ▸ Add Component ▸ Character Controller",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "using UnityEngine;\nusing UnityEngine.InputSystem;\n\npublic class Walk : MonoBehaviour\n{\n    [SerializeField] float speed = 4f;\n    InputAction move;\n    CharacterController controller;\n\n    void Awake()\n    {\n        move = InputSystem.actions.FindAction(\"Move\");\n        controller = GetComponent<CharacterController>();\n    }\n\n    void Update()\n    {\n        Vector2 v = move.ReadValue<Vector2>();\n        controller.Move(new Vector3(v.x, 0, v.y) * speed * Time.deltaTime);\n    }\n}"
+          }
+        },
+        {
+          "action": "Press Play and use WASD.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "WASD moves the character on the ground plane.",
+      "mistakes": [
+        {
+          "problem": "FindAction returns null.",
+          "fix": "Use the action name exactly as written in the Input Actions asset."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create IA_Move and set Value Type to Axis2D (Vector2D).",
+          "where": "Content Browser ▸ Add ▸ Input ▸ Input Action",
+          "image": ""
+        },
+        {
+          "action": "Create IMC_Default and map W/S to Y and A/D to X (use Swizzle and Negate modifiers).",
+          "where": "Content Browser ▸ Add ▸ Input ▸ Input Mapping Context",
+          "image": ""
+        },
+        {
+          "action": "In BP_Player BeginPlay, add the mapping context.",
+          "where": "Event Graph ▸ Event BeginPlay",
+          "image": "",
+          "code": {
+            "lang": "blueprint",
+            "text": "Event BeginPlay → Get Player Controller → Enhanced Input Local Player Subsystem → Add Mapping Context (IMC_Default)"
+          }
+        },
+        {
+          "action": "Feed forward and right vectors into Add Movement Input.",
+          "where": "Event Graph ▸ EnhancedInputAction IA_Move",
+          "image": "",
+          "code": {
+            "lang": "blueprint",
+            "text": "IA_Move (Triggered)\n  → Add Movement Input (Get Forward Vector(Get Control Rotation Yaw), Action Value Y)\n  → Add Movement Input (Get Right Vector(Get Control Rotation Yaw), Action Value X)"
+          }
+        },
+        {
+          "action": "Press Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The character walks in the direction the camera faces.",
+      "mistakes": [
+        {
+          "problem": "The character moves sideways when pressing W.",
+          "fix": "Swap X and Y, or add the Swizzle Input Axis Values modifier to W/S."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add actions move_forward, move_back, move_left, move_right with WASD keys.",
+          "where": "Project ▸ Project Settings ▸ Input Map",
+          "image": ""
+        },
+        {
+          "action": "Attach a script to a CharacterBody3D.",
+          "where": "Inspector ▸ Script ▸ New Script",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "extends CharacterBody3D\n\nconst SPEED = 5.0\n\nfunc _physics_process(delta):\n\tvar input = Input.get_vector(\"move_left\", \"move_right\", \"move_forward\", \"move_back\")\n\tvar dir = (transform.basis * Vector3(input.x, 0, input.y)).normalized()\n\tvelocity.x = dir.x * SPEED\n\tvelocity.z = dir.z * SPEED\n\tmove_and_slide()"
+          }
+        },
+        {
+          "action": "Run the scene.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "WASD moves the body relative to where it faces.",
+      "mistakes": [
+        {
+          "problem": "Error: action not found.",
+          "fix": "Spell the action names exactly as in the Input Map."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Why use an Input Action instead of reading the W key directly?",
+      "options": [
+        "Players can rebind keys and gamepads work without new logic",
+        "It makes the character jump higher",
+        "Keys can't be read directly in Unreal"
+      ],
+      "correct": 0,
+      "explanation": "Actions describe what the player wants to do; mappings decide which keys trigger them.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Input Actions?",
+      "options": [
+        "Hierarchy ▸ Main Camera",
+        "Project ▸ Right-click ▸ Create ▸ Input Actions",
+        "Project ▸ Select frames ▸ Drag into Scene"
+      ],
+      "correct": 1,
+      "explanation": "Unity: Project ▸ Right-click ▸ Create ▸ Input Actions. It is in the Project and Inspector.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "Add actions move_forward, move_back, move_left, move_right with WASD keys.",
+        "Attach a script to a CharacterBody3D.",
+        "Run the scene."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. Add actions move_forward, move_back, move_left, move_right with WASD keys. 2. Attach a script to a CharacterBody3D. 3. Run the scene.",
+      "review": 1
+    }
+  ],
+  "practice": {
+    "label": "Practise in Code Practice: Move a character with an axis",
+    "to": "/code-lab?track=unreal&exercise=unreal-8"
+  },
+  "links": []
+}

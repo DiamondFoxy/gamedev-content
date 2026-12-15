@@ -1,0 +1,235 @@
+{
+  "id": "contrast",
+  "kind": "glossary",
+  "title": "Contrast",
+  "parent": "Art",
+  "order": 9,
+  "what": {
+    "goal": "The difference in brightness or color between details.",
+    "why": "Contrast makes important things stand out: the player against the background, the goal against the level.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Asset colours",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Assets"
+        ]
+      ],
+      "panel": "Assets panel",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Color",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Sprite Renderer",
+          "Color"
+        ],
+        [
+          "Hierarchy",
+          "Main Camera",
+          "Inspector",
+          "Background"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Post Process Volume",
+      "breadcrumb": [
+        [
+          "Quickly Add to the Project",
+          "Place Actors",
+          "Volumes",
+          "Post Process Volume"
+        ]
+      ],
+      "panel": "Place Actors and Details",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": true,
+      "name": "Environment adjustments",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "WorldEnvironment"
+        ],
+        [
+          "Inspector",
+          "Environment",
+          "Adjustments",
+          "Contrast"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Place the player on the background.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Swap to a lighter or darker tile if they blend.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Play",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The player stands out.",
+      "mistakes": [
+        {
+          "problem": "Similar values.",
+          "fix": "Use a light/dark difference, not only hue."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Set the background colour.",
+          "where": "Main Camera ▸ Inspector ▸ Background",
+          "image": ""
+        },
+        {
+          "action": "Tint sprites with Sprite Renderer ▸ Color.",
+          "where": "Inspector ▸ Sprite Renderer ▸ Color",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Key objects stand out.",
+      "mistakes": [
+        {
+          "problem": "Everything bright.",
+          "fix": "Keep the background calmer."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Place a Post Process Volume.",
+          "where": "Place Actors ▸ Volumes ▸ Post Process Volume",
+          "image": ""
+        },
+        {
+          "action": "Tick Infinite Extent (Unbound).",
+          "where": "Details panel ▸ Post Process Volume Settings",
+          "image": ""
+        },
+        {
+          "action": "Adjust Color Grading ▸ Global ▸ Contrast.",
+          "where": "Details panel ▸ Color Grading",
+          "image": ""
+        }
+      ],
+      "check": "Contrast changes in the viewport.",
+      "mistakes": [
+        {
+          "problem": "No effect.",
+          "fix": "Tick Infinite Extent."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add a WorldEnvironment with a New Environment.",
+          "where": "Scene dock ▸ + ▸ WorldEnvironment",
+          "image": ""
+        },
+        {
+          "action": "Enable Adjustments and set Contrast.",
+          "where": "Inspector ▸ Environment ▸ Adjustments",
+          "image": ""
+        },
+        {
+          "action": "Run the scene.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "Contrast changes.",
+      "mistakes": [
+        {
+          "problem": "No change in 2D.",
+          "fix": "Use CanvasModulate or recolour art in 2D."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a contrast?",
+      "options": [
+        "The difference in brightness or color between details.",
+        "Position, rotation, and scale of an object.",
+        "A collider that reports overlaps without physically blocking movement."
+      ],
+      "correct": 0,
+      "explanation": "Contrast: The difference in brightness or color between details.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you find Environment adjustments?",
+      "options": [
+        "Script editor",
+        "Inspector ▸ Script ▸ New Script",
+        "Inspector ▸ Environment ▸ Adjustments ▸ Contrast"
+      ],
+      "correct": 2,
+      "explanation": "Godot: Inspector ▸ Environment ▸ Adjustments ▸ Contrast. It is in the Inspector.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "2d-game-art-animation-1-s1",
+    "intro-to-pixel-art-2-s1",
+    "level-design-101-2-s1",
+    "shaders-vfx-1-s1",
+    "shaders-vfx-2-s1",
+    "ui-ux-for-games-2-s1"
+  ]
+}

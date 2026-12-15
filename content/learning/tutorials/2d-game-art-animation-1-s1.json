@@ -1,0 +1,251 @@
+{
+  "id": "2d-game-art-animation-1-s1",
+  "kind": "tutorial",
+  "title": "Silhouette studies: Test a character silhouette",
+  "parent": "2d-game-art-animation-1",
+  "order": 1,
+  "what": {
+    "goal": "Fill your character in solid black and check it is still recognisable in the game.",
+    "why": "Players read shapes before details. A strong silhouette stays clear when the character is small or moving fast.",
+    "result": "A black-silhouette version of your sprite that you have tested in-game at real size.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 7,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "None"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Assets panel",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Assets"
+        ]
+      ],
+      "panel": "Assets panel and scene preview",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Sprite Renderer Color",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Player"
+        ],
+        [
+          "Inspector",
+          "Sprite Renderer",
+          "Color"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/sprite/renderer/sprite-renderer-reference.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Paper2D Sprite",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Right-click texture",
+          "Sprite Actions",
+          "Create Sprite"
+        ],
+        [
+          "Details panel",
+          "Sprite Color"
+        ]
+      ],
+      "panel": "Content Browser and Details",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/paper-2d-overview-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "Modulate",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "Sprite2D"
+        ],
+        [
+          "Inspector",
+          "CanvasItem",
+          "Visibility",
+          "Modulate"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_canvasitem.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open your project and pick your character.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Generate or place a dark version of the sprite.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Press Play and check it at game size.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You can tell what the character is from its outline alone.",
+      "mistakes": [
+        {
+          "problem": "Shapes merge.",
+          "fix": "Make arms, weapon or ears stick out from the body."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Select the player.",
+          "where": "Hierarchy ▸ Player",
+          "image": ""
+        },
+        {
+          "action": "Set Sprite Renderer ▸ Color to black.",
+          "where": "Inspector ▸ Sprite Renderer ▸ Color",
+          "image": ""
+        },
+        {
+          "action": "Press Play and view it at game size.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Set the colour back to white when done.",
+          "where": "Inspector ▸ Sprite Renderer ▸ Color",
+          "image": ""
+        }
+      ],
+      "check": "The black shape is still readable in the Game view.",
+      "mistakes": [
+        {
+          "problem": "You only check zoomed in.",
+          "fix": "Look in the Game view at real size."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create a sprite from your texture (Paper2D plugin).",
+          "where": "Content Browser ▸ Right-click texture ▸ Sprite Actions ▸ Create Sprite",
+          "image": ""
+        },
+        {
+          "action": "Place it and set Sprite Color to black.",
+          "where": "Details panel ▸ Sprite Color",
+          "image": ""
+        },
+        {
+          "action": "Play and check it at game size.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The outline is readable in play.",
+      "mistakes": [
+        {
+          "problem": "Sprite Actions is missing.",
+          "fix": "Enable the Paper2D plugin in Edit ▸ Plugins."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Select the Sprite2D.",
+          "where": "Scene dock ▸ Sprite2D",
+          "image": ""
+        },
+        {
+          "action": "Set Modulate to black.",
+          "where": "Inspector ▸ CanvasItem ▸ Visibility ▸ Modulate",
+          "image": ""
+        },
+        {
+          "action": "Run and check it at game size.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The silhouette reads clearly.",
+      "mistakes": [
+        {
+          "problem": "You forget to reset Modulate.",
+          "fix": "Set it back to white after the test."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Why test a silhouette in solid black?",
+      "options": [
+        "To check the shape is readable without colour or detail",
+        "To save memory",
+        "To make it load faster"
+      ],
+      "correct": 0,
+      "explanation": "Readable shapes stay clear at small sizes and high speed.",
+      "review": 2
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you find Modulate?",
+      "options": [
+        "Inspector ▸ CanvasItem ▸ Visibility ▸ Modulate",
+        "Bottom panel ▸ Debugger ▸ Profiler",
+        "Bottom panel ▸ Debugger ▸ Visual Profiler"
+      ],
+      "correct": 0,
+      "explanation": "Godot: Inspector ▸ CanvasItem ▸ Visibility ▸ Modulate. It is in the Inspector.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unreal steps in order.",
+      "options": [
+        "Create a sprite from your texture (Paper2D plugin).",
+        "Place it and set Sprite Color to black.",
+        "Play and check it at game size."
+      ],
+      "correct": 0,
+      "explanation": "In Unreal: 1. Create a sprite from your texture (Paper2D plugin). 2. Place it and set Sprite Color to black. 3. Play and check it at game size.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

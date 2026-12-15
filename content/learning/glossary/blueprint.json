@@ -1,0 +1,240 @@
+{
+  "id": "blueprint",
+  "kind": "glossary",
+  "title": "Blueprint",
+  "parent": "Engines",
+  "order": 3,
+  "what": {
+    "goal": "Unreal's visual scripting asset.",
+    "why": "Blueprints let you script gameplay without C++, so you can build interactions quickly in Unreal.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Node graph",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "On Start",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list and graph",
+      "image": "",
+      "notes": "Our node graph is the closest equivalent to Blueprints.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Visual Scripting Script Graph",
+      "breadcrumb": [
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Visual Scripting",
+          "Script Graph"
+        ]
+      ],
+      "panel": "Project window",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "unreal": {
+      "available": true,
+      "name": "Blueprint Class",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Add",
+          "Blueprint Class"
+        ]
+      ],
+      "panel": "Content Browser",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprints-visual-scripting-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": false,
+      "name": "VisualShader / scripts",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Script",
+          "New Script"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "Godot 4 has no general visual scripting. Closest alternative: GDScript (VisualShader exists only for shaders).",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add an event node.",
+          "where": "Node ▸ On Start ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Add an action and connect it.",
+          "where": "Choose output ▸ Choose input ▸ Connect nodes",
+          "image": ""
+        },
+        {
+          "action": "Play",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The connected nodes run when you press Play.",
+      "mistakes": [
+        {
+          "problem": "Unconnected nodes.",
+          "fix": "Connect event to action."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create a Script Graph.",
+          "where": "Project ▸ Right-click ▸ Create ▸ Visual Scripting ▸ Script Graph",
+          "image": ""
+        },
+        {
+          "action": "Add a Script Machine to an object and assign it.",
+          "where": "Inspector ▸ Add Component ▸ Script Machine",
+          "image": ""
+        },
+        {
+          "action": "Press Play.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The graph runs in Play mode.",
+      "mistakes": [
+        {
+          "problem": "Menu missing.",
+          "fix": "Install Visual Scripting from the Package Manager."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Add a Blueprint Class.",
+          "where": "Content Browser ▸ Add ▸ Blueprint Class",
+          "image": ""
+        },
+        {
+          "action": "Pick Actor.",
+          "where": "Pick Parent Class ▸ Actor",
+          "image": ""
+        },
+        {
+          "action": "Open it and add nodes to the Event Graph.",
+          "where": "Blueprint editor ▸ Event Graph",
+          "image": ""
+        },
+        {
+          "action": "Compile and Play.",
+          "where": "Blueprint toolbar ▸ Compile",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "blueprint",
+        "text": "Event BeginPlay → Print String (\"Hello\")"
+      },
+      "check": "Your nodes run in Play.",
+      "mistakes": [
+        {
+          "problem": "Changes ignored.",
+          "fix": "Compile and Save."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Attach a GDScript.",
+          "where": "Inspector ▸ Script ▸ New Script",
+          "image": ""
+        },
+        {
+          "action": "Write the logic in _ready.",
+          "where": "Script editor",
+          "image": ""
+        },
+        {
+          "action": "Run the scene.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "func _ready():\n\tprint(\"Hello\")"
+      },
+      "check": "The script runs.",
+      "mistakes": [
+        {
+          "problem": "Looking for VisualScript.",
+          "fix": "VisualScript was removed in Godot 4; use GDScript."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a blueprint?",
+      "options": [
+        "The part of a display clear of cutouts and system gestures.",
+        "A saved collection of objects or nodes.",
+        "Unreal's visual scripting asset."
+      ],
+      "correct": 2,
+      "explanation": "Blueprint: Unreal's visual scripting asset.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In our Visual Editor, where do you find Node graph?",
+      "options": [
+        "Create ▸ Your project ▸ Assets",
+        "Create ▸ Your project ▸ Node ▸ On Key Pressed ▸ Add node",
+        "Create ▸ Your project ▸ Node ▸ On Start ▸ Add node"
+      ],
+      "correct": 2,
+      "explanation": "Our editor: Create ▸ Your project ▸ Node ▸ On Start ▸ Add node. It is in the Node list and graph.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "unity-2d-starter-path-2-s1",
+    "unity-2d-starter-path-3-s1",
+    "unreal-engine-5-blueprints-1-s1",
+    "unreal-engine-5-blueprints-2-s1",
+    "unreal-engine-5-blueprints-4-s1",
+    "game-design-basics-2-s1"
+  ]
+}

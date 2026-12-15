@@ -1,0 +1,242 @@
+{
+  "id": "attack",
+  "kind": "glossary",
+  "title": "Attack",
+  "parent": "Audio",
+  "order": 1,
+  "what": {
+    "goal": "The beginning of a sound as it reaches peak level.",
+    "why": "A sharp attack makes hits feel punchy; a soft attack makes sounds feel gentle. It shapes how responsive actions feel.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Sound",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Assets",
+          "Sound category"
+        ]
+      ],
+      "panel": "Assets panel",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": false,
+      "name": "AudioClip",
+      "breadcrumb": [
+        [
+          "Project",
+          "Select audio file"
+        ],
+        [
+          "Inspector",
+          "Preview"
+        ]
+      ],
+      "panel": "Project and Inspector",
+      "image": "",
+      "notes": "Unity has no envelope editor for clips. Closest alternative: edit the attack in an audio editor before importing.",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "ADSR Envelope",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Add",
+          "Audio",
+          "MetaSound Source"
+        ],
+        [
+          "MetaSound editor",
+          "Right-click",
+          "ADSR Envelope (Audio)"
+        ]
+      ],
+      "panel": "MetaSound editor",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": false,
+      "name": "AudioStream",
+      "breadcrumb": [
+        [
+          "FileSystem",
+          "Select audio"
+        ],
+        [
+          "Import dock"
+        ]
+      ],
+      "panel": "FileSystem and Import dock",
+      "image": "",
+      "notes": "Godot has no envelope editor. Closest alternative: shape the attack in an audio editor before importing.",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open Assets and pick a sound category.",
+          "where": "Create ▸ Assets ▸ Sound category",
+          "image": ""
+        },
+        {
+          "action": "Preview a sharp and a soft sound.",
+          "where": "Create ▸ Assets ▸ Preview",
+          "image": ""
+        },
+        {
+          "action": "Assign one to Play Sound.",
+          "where": "Inspector",
+          "image": ""
+        }
+      ],
+      "check": "You can hear the difference in the start of each sound.",
+      "mistakes": [
+        {
+          "problem": "Wrong feel.",
+          "fix": "Choose a sharper sound for hits."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Select a WAV in the Project.",
+          "where": "Project ▸ Select audio file",
+          "image": ""
+        },
+        {
+          "action": "Play the preview at the bottom of the Inspector.",
+          "where": "Inspector ▸ Preview",
+          "image": ""
+        },
+        {
+          "action": "Trim the start in an audio editor if the attack is too soft.",
+          "where": "Your audio editor",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "source.PlayOneShot(hitClip);"
+      },
+      "check": "The sound starts as sharply as you want.",
+      "mistakes": [
+        {
+          "problem": "Silence before the sound.",
+          "fix": "Trim leading silence."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create a MetaSound Source.",
+          "where": "Content Browser ▸ Add ▸ Audio ▸ MetaSound Source",
+          "image": ""
+        },
+        {
+          "action": "Add an ADSR Envelope node.",
+          "where": "MetaSound editor ▸ Right-click ▸ ADSR Envelope (Audio)",
+          "image": ""
+        },
+        {
+          "action": "Set Attack Time.",
+          "where": "MetaSound editor ▸ ADSR ▸ Attack Time",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "blueprint",
+        "text": "Trigger → ADSR Envelope (Attack Time 0.01) → Multiply (Audio) → Output"
+      },
+      "check": "Changing Attack Time changes how quickly the sound reaches full volume.",
+      "mistakes": [
+        {
+          "problem": "Node not found.",
+          "fix": "Search for ADSR in the MetaSound node menu."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Select the audio file.",
+          "where": "FileSystem ▸ Select audio",
+          "image": ""
+        },
+        {
+          "action": "Preview it in the Inspector.",
+          "where": "Inspector ▸ play button",
+          "image": ""
+        },
+        {
+          "action": "Edit the attack in an audio editor if needed.",
+          "where": "Your audio editor",
+          "image": ""
+        }
+      ],
+      "check": "The sound's start matches the action.",
+      "mistakes": [
+        {
+          "problem": "Too soft.",
+          "fix": "Trim or sharpen the start."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is an attack?",
+      "options": [
+        "The balance between audio sources.",
+        "An Unreal object that can be placed in a level.",
+        "The beginning of a sound as it reaches peak level."
+      ],
+      "correct": 2,
+      "explanation": "Attack: The beginning of a sound as it reaches peak level.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find ADSR Envelope?",
+      "options": [
+        "Quickly Add to the Project ▸ Place Actors ▸ Volumes ▸ Post Process Volume",
+        "MetaSound editor ▸ Right-click ▸ ADSR Envelope (Audio)",
+        "Quickly Add to the Project ▸ Place Actors ▸ Shapes ▸ Cube"
+      ],
+      "correct": 1,
+      "explanation": "Unreal: MetaSound editor ▸ Right-click ▸ ADSR Envelope (Audio). It is in the MetaSound editor.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "game-design-basics-2-s1",
+    "game-audio-basics-1-s1",
+    "game-audio-basics-2-s1",
+    "game-audio-basics-3-s1",
+    "enemy-ai-behavior-trees-3-s1",
+    "2d-7"
+  ]
+}

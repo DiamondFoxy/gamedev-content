@@ -1,0 +1,262 @@
+{
+  "id": "multiplayer-basics-2-s1",
+  "kind": "tutorial",
+  "title": "Replicate state: Replicate state",
+  "parent": "multiplayer-basics-2",
+  "order": 1,
+  "what": {
+    "goal": "Make a door's open state sync from the server to every player.",
+    "why": "Replication sends the authority's state to everyone, so all players see the same world.",
+    "result": "A door that opens for every connected player when the server opens it.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 9,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Establish authority"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "network replication",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "Our editor has no network replication. Closest alternative: plan which values every player must see the same.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "NetworkVariable",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Add Component",
+          "NetworkObject"
+        ],
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Scripting",
+          "MonoBehaviour Script"
+        ]
+      ],
+      "panel": "Inspector and Code editor",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://docs-multiplayer.unity3d.com/netcode/current/basics/networkvariable/"
+    },
+    "unreal": {
+      "available": true,
+      "name": "RepNotify",
+      "breadcrumb": [
+        [
+          "My Blueprint",
+          "Variables",
+          "IsOpen"
+        ],
+        [
+          "Details panel",
+          "Replication",
+          "RepNotify"
+        ]
+      ],
+      "panel": "My Blueprint and Details",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/replicate-actor-properties-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "MultiplayerSynchronizer",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "MultiplayerSynchronizer"
+        ],
+        [
+          "Bottom panel",
+          "Replication"
+        ]
+      ],
+      "panel": "Scene dock and Replication panel",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_multiplayersynchronizer.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open your project.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Apply the alternative described above.",
+          "where": "Inspector",
+          "image": ""
+        },
+        {
+          "action": "Press Play and observe.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You can describe how the idea would apply to your project.",
+      "mistakes": [
+        {
+          "problem": "Skipping the idea.",
+          "fix": "Try it in Unity, Unreal or Godot using their tabs."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Add NetworkObject to the door.",
+          "where": "Inspector ▸ Add Component ▸ NetworkObject",
+          "image": ""
+        },
+        {
+          "action": "Sync the open state.",
+          "where": "Code editor",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "public class Door : NetworkBehaviour\n{\n    public NetworkVariable<bool> open = new();\n    public override void OnNetworkSpawn() =>\n        open.OnValueChanged += (_, now) => Animate(now);\n}"
+          }
+        },
+        {
+          "action": "Set open.Value on the server; test with Host + Client.",
+          "where": "NetworkManager ▸ Start Host",
+          "image": ""
+        }
+      ],
+      "check": "The client sees the door open when the host opens it.",
+      "mistakes": [
+        {
+          "problem": "Client sets the value.",
+          "fix": "Only the server writes NetworkVariables by default."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Tick Replicates on the door Blueprint.",
+          "where": "Class Defaults ▸ Details panel ▸ Replication ▸ Replicates",
+          "image": ""
+        },
+        {
+          "action": "Add bool IsOpen with Replication: RepNotify.",
+          "where": "Details panel ▸ Replication ▸ RepNotify",
+          "image": ""
+        },
+        {
+          "action": "Animate the door in OnRep_IsOpen.",
+          "where": "My Blueprint ▸ Functions ▸ OnRep_IsOpen",
+          "image": ""
+        },
+        {
+          "action": "Play as Listen Server with 2 players.",
+          "where": "Play ▸ ⋮ ▸ Net Mode ▸ Play As Listen Server",
+          "image": ""
+        }
+      ],
+      "check": "Both players see the door open.",
+      "mistakes": [
+        {
+          "problem": "Door opens only on server.",
+          "fix": "Tick Replicates on the actor."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add a MultiplayerSynchronizer to the door.",
+          "where": "Scene dock ▸ + ▸ MultiplayerSynchronizer",
+          "image": ""
+        },
+        {
+          "action": "Add the is_open property in the Replication panel.",
+          "where": "Bottom panel ▸ Replication ▸ Add property",
+          "image": ""
+        },
+        {
+          "action": "Run two instances and open the door on the server.",
+          "where": "Debug ▸ Customize Run Instances…",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "@export var is_open := false:\n\tset(value):\n\t\tis_open = value\n\t\t$AnimationPlayer.play(\"open\" if value else \"close\")"
+      },
+      "check": "All instances see the door open.",
+      "mistakes": [
+        {
+          "problem": "Property not syncing.",
+          "fix": "Use an exported property and add it in Replication."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What does replication do?",
+      "options": [
+        "Sends the authority's state to all players",
+        "Lets each player keep their own version",
+        "Speeds up the game"
+      ],
+      "correct": 0,
+      "explanation": "Everyone sees the same state.",
+      "review": 2
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you find MultiplayerSynchronizer?",
+      "options": [
+        "Scene dock ▸ + ▸ Area2D",
+        "Scene ▸ New Scene ▸ Other Node ▸ StaticBody3D",
+        "Scene dock ▸ + ▸ MultiplayerSynchronizer"
+      ],
+      "correct": 2,
+      "explanation": "Godot: Scene dock ▸ + ▸ MultiplayerSynchronizer. It is in the Scene dock and Replication panel.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unreal steps in order.",
+      "options": [
+        "Tick Replicates on the door Blueprint.",
+        "Add bool IsOpen with Replication: RepNotify.",
+        "Animate the door in OnRep_IsOpen.",
+        "Play as Listen Server with 2 players."
+      ],
+      "correct": 0,
+      "explanation": "In Unreal: 1. Tick Replicates on the door Blueprint. 2. Add bool IsOpen with Replication: RepNotify. 3. Animate the door in OnRep_IsOpen. 4. Play as Listen Server with 2 players.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

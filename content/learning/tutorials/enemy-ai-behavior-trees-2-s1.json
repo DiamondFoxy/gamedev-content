@@ -1,0 +1,249 @@
+{
+  "id": "enemy-ai-behavior-trees-2-s1",
+  "kind": "tutorial",
+  "title": "Store blackboard clues: Store clues on a blackboard",
+  "parent": "enemy-ai-behavior-trees-2",
+  "order": 1,
+  "what": {
+    "goal": "Store the player's last known location so the enemy searches there after losing sight.",
+    "why": "A blackboard is the AI's memory. Remembering the last sighting makes enemies feel smart, not psychic.",
+    "result": "An enemy that walks to where it last saw you before giving up.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 9,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Design states"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Set Variable node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Set Variable",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Field as memory",
+      "breadcrumb": [
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Scripting",
+          "MonoBehaviour Script"
+        ]
+      ],
+      "panel": "Code editor",
+      "image": "",
+      "notes": "Unity has no built-in blackboard; a field (or the Behavior package's Blackboard) does the job.",
+      "verified": false
+    },
+    "unreal": {
+      "available": true,
+      "name": "Blackboard Key",
+      "breadcrumb": [
+        [
+          "Blackboard editor",
+          "New Key",
+          "Vector"
+        ],
+        [
+          "Event Graph",
+          "Right-click",
+          "Set Blackboard Value as Vector"
+        ]
+      ],
+      "panel": "Blackboard editor",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---user-guide?application_version=5.4"
+    },
+    "godot": {
+      "available": false,
+      "name": "Variable as memory",
+      "breadcrumb": [
+        [
+          "Script editor"
+        ]
+      ],
+      "panel": "Script editor",
+      "image": "",
+      "notes": "Godot has no built-in blackboard. Closest alternative: a variable in the enemy script or a shared Dictionary.",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Store a value when the player is seen.",
+          "where": "Node ▸ Set Variable ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Read it later with Get Variable.",
+          "where": "Node ▸ Get Variable ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Play.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The stored value is used after the event.",
+      "mistakes": [
+        {
+          "problem": "Name mismatch.",
+          "fix": "Use identical names."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Add a lastSeen field.",
+          "where": "Code editor",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "Vector3? lastSeen;\n\nvoid Update()\n{\n    if (CanSee(player)) lastSeen = player.position;\n    else if (lastSeen.HasValue)\n    {\n        agent.SetDestination(lastSeen.Value);\n        if (agent.remainingDistance < 0.5f) lastSeen = null;\n    }\n}"
+          }
+        },
+        {
+          "action": "Play, break line of sight and watch.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The enemy goes to your last position, then stops searching.",
+      "mistakes": [
+        {
+          "problem": "Enemy always knows where you are.",
+          "fix": "Only update lastSeen while it can see you."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Add a Vector key LastKnownLocation.",
+          "where": "Blackboard editor ▸ New Key ▸ Vector",
+          "image": ""
+        },
+        {
+          "action": "Set it when the player is seen.",
+          "where": "AI Controller ▸ Event Graph",
+          "image": "",
+          "code": {
+            "lang": "blueprint",
+            "text": "On Target Perception Updated (Successfully Sensed)\n  → Get Blackboard → Set Value as Vector (LastKnownLocation, Stimulus Location)"
+          }
+        },
+        {
+          "action": "Add a Move To task using LastKnownLocation.",
+          "where": "Behavior Tree ▸ Tasks ▸ Move To",
+          "image": ""
+        },
+        {
+          "action": "Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The enemy moves to your last known location.",
+      "mistakes": [
+        {
+          "problem": "Key never set.",
+          "fix": "Check the key name matches exactly."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add var last_seen = null.",
+          "where": "Script editor",
+          "image": ""
+        },
+        {
+          "action": "Set it while the player is visible; move there otherwise.",
+          "where": "Script editor",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "if can_see(player):\n\tlast_seen = player.global_position\nelif last_seen != null:\n\t$NavigationAgent3D.target_position = last_seen"
+          }
+        },
+        {
+          "action": "Run.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The enemy searches your last position.",
+      "mistakes": [
+        {
+          "problem": "Searches forever.",
+          "fix": "Clear last_seen on arrival."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What should the enemy remember after losing sight?",
+      "options": [
+        "The player's last known location",
+        "The player's current location at all times",
+        "Nothing"
+      ],
+      "correct": 0,
+      "explanation": "Using the last sighting is fair and believable.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Blackboard Key?",
+      "options": [
+        "My Blueprint ▸ Variables ▸ IsOpen",
+        "Event Graph ▸ Right-click ▸ Set Blackboard Value as Vector",
+        "Edit ▸ Editor Preferences ▸ Level Editor ▸ Play ▸ Multiplayer Options ▸ Enable Network Emulation"
+      ],
+      "correct": 1,
+      "explanation": "Unreal: Event Graph ▸ Right-click ▸ Set Blackboard Value as Vector. It is in the Blackboard editor.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these our Visual Editor steps in order.",
+      "options": [
+        "Store a value when the player is seen.",
+        "Read it later with Get Variable.",
+        "Play."
+      ],
+      "correct": 0,
+      "explanation": "In our Visual Editor: 1. Store a value when the player is seen. 2. Read it later with Get Variable. 3. Play.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

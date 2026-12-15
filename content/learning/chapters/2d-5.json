@@ -1,0 +1,262 @@
+{
+  "id": "2d-5",
+  "kind": "chapter",
+  "title": "Coins and score",
+  "parent": "2d",
+  "order": 4,
+  "what": {
+    "goal": "Collect a coin that adds one point once, then disappears.",
+    "why": "A pickup should award points once. Remove or flag it when it is collected.",
+    "result": "A score that goes up by exactly one per coin.",
+    "image": "",
+    "difficulty": "Medium",
+    "minutes": 15,
+    "reward": {
+      "xp": 50,
+      "gems": 25
+    },
+    "prerequisites": [
+      "Collisions"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Add Score node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "On Collision",
+          "Add node"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Add Score",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "OnTriggerEnter2D",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Circle Collider 2D",
+          "Is Trigger"
+        ],
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Scripting",
+          "MonoBehaviour Script"
+        ]
+      ],
+      "panel": "Inspector and Code editor",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/MonoBehaviour.OnTriggerEnter2D.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "On Component Begin Overlap",
+      "breadcrumb": [
+        [
+          "Details panel",
+          "Events",
+          "On Component Begin Overlap"
+        ]
+      ],
+      "panel": "Details panel and Event Graph",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "body_entered",
+      "breadcrumb": [
+        [
+          "Node dock",
+          "Signals",
+          "body_entered"
+        ]
+      ],
+      "panel": "Node dock",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add On Collision → Add Score and On Collision → Destroy.",
+          "where": "Node ▸ Add Score ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Add a Score Label.",
+          "where": "Node ▸ Score Label ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Play and collect a coin.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Score +1 per coin; coin disappears.",
+      "mistakes": [
+        {
+          "problem": "Score keeps rising.",
+          "fix": "Connect Destroy."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Give the coin a trigger collider.",
+          "where": "Inspector ▸ Circle Collider 2D ▸ Is Trigger",
+          "image": ""
+        },
+        {
+          "action": "Add score once and destroy.",
+          "where": "Code editor",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "bool collected;\nvoid OnTriggerEnter2D(Collider2D other)\n{\n    if (collected || !other.CompareTag(\"Player\")) return;\n    collected = true;\n    Score.Add(1);\n    Destroy(gameObject);\n}"
+          }
+        },
+        {
+          "action": "Play.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Score rises by one per coin.",
+      "mistakes": [
+        {
+          "problem": "Never triggers.",
+          "fix": "The player needs a Rigidbody 2D."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Select the coin's collision; add On Component Begin Overlap.",
+          "where": "Details panel ▸ Events ▸ On Component Begin Overlap",
+          "image": ""
+        },
+        {
+          "action": "Add score and Destroy Actor.",
+          "where": "Event Graph",
+          "image": "",
+          "code": {
+            "lang": "blueprint",
+            "text": "On Component Begin Overlap → Cast To BP_Player → Add Score (+1) → Destroy Actor"
+          }
+        },
+        {
+          "action": "Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Score +1 per coin.",
+      "mistakes": [
+        {
+          "problem": "No overlap.",
+          "fix": "Enable Generate Overlap Events on both."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Connect the coin Area2D's body_entered.",
+          "where": "Node dock ▸ Signals ▸ body_entered ▸ Connect",
+          "image": ""
+        },
+        {
+          "action": "Add score and free.",
+          "where": "Script editor",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "func _on_body_entered(body):\n\tif body.is_in_group(\"player\"):\n\t\tGame.score += 1\n\t\tqueue_free()"
+          }
+        },
+        {
+          "action": "Run.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "Score +1 per coin.",
+      "mistakes": [
+        {
+          "problem": "Signal not firing.",
+          "fix": "Check collision layers and masks."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "How do you stop a coin from being counted twice?",
+      "options": [
+        "Keep awarding every frame",
+        "Make the coin bigger",
+        "Mark the coin as collected"
+      ],
+      "correct": 2,
+      "explanation": "A pickup should award points once. Remove or flag it when it is collected.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find OnTriggerEnter2D?",
+      "options": [
+        "Inspector ▸ Sphere Collider ▸ Is Trigger",
+        "Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script",
+        "Inspector ▸ Add Component ▸ Nav Mesh Agent"
+      ],
+      "correct": 1,
+      "explanation": "Unity: Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script. It is in the Inspector and Code editor.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "Connect the coin Area2D's body_entered.",
+        "Add score and free.",
+        "Run."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. Connect the coin Area2D's body_entered. 2. Add score and free. 3. Run.",
+      "review": 1
+    }
+  ],
+  "practice": {
+    "label": "Practise in Code Practice: Collect a coin",
+    "to": "/code-lab?track=unity&exercise=unity-2"
+  },
+  "links": []
+}

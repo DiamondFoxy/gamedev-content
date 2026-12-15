@@ -1,0 +1,247 @@
+{
+  "id": "enemy-ai-behavior-trees-4-s1",
+  "kind": "tutorial",
+  "title": "Tune perception: Tune perception",
+  "parent": "enemy-ai-behavior-trees-4",
+  "order": 1,
+  "what": {
+    "goal": "Give the enemy a sight range and angle, and tune them so sneaking feels fair.",
+    "why": "Perception decides when the enemy notices you. Fair, readable values make stealth fun.",
+    "result": "An enemy that sees you only inside a cone in front of it.",
+    "image": "",
+    "difficulty": "Intermediate",
+    "minutes": 13,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Build a selector"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "perception",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "Our editor has no perception. Closest alternative: use On Collision with a larger collider as a simple detection zone.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "View cone check",
+      "breadcrumb": [
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Scripting",
+          "MonoBehaviour Script"
+        ]
+      ],
+      "panel": "Code editor and Scene view Gizmos",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "AIPerception",
+      "breadcrumb": [
+        [
+          "AI Controller",
+          "Components",
+          "Add",
+          "AIPerception"
+        ],
+        [
+          "Details panel",
+          "AI Perception",
+          "Senses Config",
+          "AI Sight config"
+        ]
+      ],
+      "panel": "AI Controller Components and Details",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/ai-perception-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "RayCast3D + angle",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "RayCast3D"
+        ]
+      ],
+      "panel": "Scene dock and Script editor",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open your project.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Apply the alternative described above.",
+          "where": "Inspector",
+          "image": ""
+        },
+        {
+          "action": "Press Play and observe.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You can describe how the idea would apply to your project.",
+      "mistakes": [
+        {
+          "problem": "Skipping the idea.",
+          "fix": "Try it in Unity, Unreal or Godot using their tabs."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Check distance and angle.",
+          "where": "Code editor",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "[SerializeField] float range = 10, angle = 60;\nbool CanSee(Transform t)\n{\n    Vector3 to = t.position - transform.position;\n    return to.magnitude < range\n        && Vector3.Angle(transform.forward, to) < angle / 2\n        && !Physics.Linecast(transform.position, t.position, obstacles);\n}"
+          }
+        },
+        {
+          "action": "Draw the cone with OnDrawGizmos.",
+          "where": "Scene view ▸ Gizmos",
+          "image": ""
+        },
+        {
+          "action": "Play and sneak around it.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The enemy notices you only inside its cone with clear line of sight.",
+      "mistakes": [
+        {
+          "problem": "Sees through walls.",
+          "fix": "Add the Linecast obstacle check."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Add an AIPerception component to the AI Controller.",
+          "where": "Components ▸ Add ▸ AIPerception",
+          "image": ""
+        },
+        {
+          "action": "Add AI Sight config; set Sight Radius and Peripheral Vision Half Angle.",
+          "where": "Details panel ▸ AI Perception ▸ Senses Config",
+          "image": ""
+        },
+        {
+          "action": "Show perception debug: press ' then 4 during Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The enemy senses you only within the cone.",
+      "mistakes": [
+        {
+          "problem": "Never senses.",
+          "fix": "Tick Detect Neutrals / set affiliation, or the player won't be seen."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add a RayCast3D on the enemy's head.",
+          "where": "Scene dock ▸ + ▸ RayCast3D",
+          "image": ""
+        },
+        {
+          "action": "Check range, angle and ray.",
+          "where": "Script editor",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "func can_see(t: Node3D) -> bool:\n\tvar to := t.global_position - global_position\n\tif to.length() > 10.0: return false\n\tif rad_to_deg((-global_basis.z).angle_to(to)) > 30.0: return false\n\t$RayCast3D.target_position = $RayCast3D.to_local(t.global_position)\n\t$RayCast3D.force_raycast_update()\n\treturn $RayCast3D.get_collider() == t"
+          }
+        },
+        {
+          "action": "Run.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The enemy sees you only in front and in range.",
+      "mistakes": [
+        {
+          "problem": "Ray hits the enemy itself.",
+          "fix": "Add the enemy to the ray's exceptions."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What makes stealth feel fair?",
+      "options": [
+        "Readable sight range and angle that don't see through walls",
+        "Enemies that always know where you are",
+        "Random detection"
+      ],
+      "correct": 0,
+      "explanation": "Players need clear, consistent rules.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find View cone check?",
+      "options": [
+        "Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script",
+        "File ▸ Build Profiles ▸ Web ▸ Build",
+        "Hierarchy ▸ Right-click ▸ 3D Object ▸ Capsule"
+      ],
+      "correct": 0,
+      "explanation": "Unity: Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script. It is in the Code editor and Scene view Gizmos.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "Add a RayCast3D on the enemy's head.",
+        "Check range, angle and ray.",
+        "Run."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. Add a RayCast3D on the enemy's head. 2. Check range, angle and ray. 3. Run.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

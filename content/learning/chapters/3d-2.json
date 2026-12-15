@@ -1,0 +1,241 @@
+{
+  "id": "3d-2",
+  "kind": "chapter",
+  "title": "Objects and materials",
+  "parent": "3d",
+  "order": 9,
+  "what": {
+    "goal": "Give the floor and a pickup different shapes and materials.",
+    "why": "Meshes describe shape. Materials describe how a surface looks.",
+    "result": "A blue floor and a gold pickup, each with its own material.",
+    "image": "",
+    "difficulty": "Easy",
+    "minutes": 15,
+    "reward": {
+      "xp": 20,
+      "gems": 10
+    },
+    "prerequisites": [
+      "3D space and camera"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": false,
+      "name": "Assets",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Assets"
+        ]
+      ],
+      "panel": "Assets panel",
+      "image": "",
+      "notes": "Our editor has no 3D materials. Closest alternative: choose differently coloured tiles and items in Assets.",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Material",
+      "breadcrumb": [
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Material"
+        ],
+        [
+          "Inspector",
+          "Base Map"
+        ]
+      ],
+      "panel": "Project and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/Materials.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Material",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Add",
+          "Material"
+        ],
+        [
+          "Details panel",
+          "Materials",
+          "Element 0"
+        ]
+      ],
+      "panel": "Content Browser and Details",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "StandardMaterial3D",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Surface Material Override",
+          "New StandardMaterial3D"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/tutorials/3d/standard_material_3d.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Pick a floor tile and an item.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Make them clearly different colours.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Play.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Floor and pickup look different.",
+      "mistakes": [
+        {
+          "problem": "Similar colours.",
+          "fix": "Use contrasting colours."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create two materials.",
+          "where": "Project ▸ Right-click ▸ Create ▸ Material",
+          "image": ""
+        },
+        {
+          "action": "Set Base Map colour to blue and gold.",
+          "where": "Inspector ▸ Base Map",
+          "image": ""
+        },
+        {
+          "action": "Drag each onto its object.",
+          "where": "Scene view",
+          "image": ""
+        }
+      ],
+      "check": "Floor is blue; pickup is gold.",
+      "mistakes": [
+        {
+          "problem": "Pink material.",
+          "fix": "Use URP/Lit materials in a URP project."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create two materials with a Constant3Vector → Base Color.",
+          "where": "Content Browser ▸ Add ▸ Material",
+          "image": ""
+        },
+        {
+          "action": "Assign them.",
+          "where": "Details panel ▸ Materials ▸ Element 0",
+          "image": ""
+        },
+        {
+          "action": "Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "Different colours.",
+      "mistakes": [
+        {
+          "problem": "Changes not visible.",
+          "fix": "Apply and Save the material."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Select the floor mesh.",
+          "where": "Scene dock ▸ MeshInstance3D",
+          "image": ""
+        },
+        {
+          "action": "Add a New StandardMaterial3D and set Albedo Color.",
+          "where": "Inspector ▸ Surface Material Override ▸ New StandardMaterial3D",
+          "image": ""
+        },
+        {
+          "action": "Repeat for the pickup.",
+          "where": "Inspector",
+          "image": ""
+        }
+      ],
+      "check": "Different colours.",
+      "mistakes": [
+        {
+          "problem": "Shared material changes both.",
+          "fix": "Make Unique before editing."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What controls how a surface looks?",
+      "options": [
+        "The input action",
+        "The collider",
+        "The material"
+      ],
+      "correct": 2,
+      "explanation": "Meshes describe shape. Materials describe how a surface looks.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In Godot, where do you find StandardMaterial3D?",
+      "options": [
+        "Scene dock ▸ + ▸ CanvasLayer",
+        "Script editor",
+        "Inspector ▸ Surface Material Override ▸ New StandardMaterial3D"
+      ],
+      "correct": 2,
+      "explanation": "Godot: Inspector ▸ Surface Material Override ▸ New StandardMaterial3D. It is in the Inspector.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unreal steps in order.",
+      "options": [
+        "Create two materials with a Constant3Vector → Base Color.",
+        "Assign them.",
+        "Play."
+      ],
+      "correct": 0,
+      "explanation": "In Unreal: 1. Create two materials with a Constant3Vector → Base Color. 2. Assign them. 3. Play.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

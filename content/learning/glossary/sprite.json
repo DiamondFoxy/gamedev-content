@@ -1,0 +1,236 @@
+{
+  "id": "sprite",
+  "kind": "glossary",
+  "title": "Sprite",
+  "parent": "Engines",
+  "order": 43,
+  "what": {
+    "goal": "A two-dimensional image used in a game.",
+    "why": "Sprites are the pictures players see. Movement and collision stay separate, so you can swap art freely.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Generate placeholder sprite",
+      "breadcrumb": [
+        [
+          "Create",
+          "Platformer",
+          "Generate placeholder sprite"
+        ]
+      ],
+      "panel": "Project editor",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Sprite (2D and UI)",
+      "breadcrumb": [
+        [
+          "Project",
+          "Image asset",
+          "Inspector",
+          "Texture Type",
+          "Sprite (2D and UI)"
+        ]
+      ],
+      "panel": "Project and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/texture-type-sprite.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Paper2D Sprite",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Right-click texture",
+          "Sprite Actions",
+          "Create Sprite"
+        ]
+      ],
+      "panel": "Content Browser",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/paper-2d-sprites-in-unreal-engine?application_version=5.4"
+    },
+    "godot": {
+      "available": true,
+      "name": "Sprite2D",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "Sprite2D"
+        ]
+      ],
+      "panel": "Scene dock and Inspector",
+      "image": "",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_sprite2d.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Open a Platformer project.",
+          "where": "Create ▸ Platformer",
+          "image": ""
+        },
+        {
+          "action": "Generate a placeholder sprite.",
+          "where": "Create ▸ Generate placeholder sprite",
+          "image": ""
+        },
+        {
+          "action": "Play",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The player shows the new art and still moves.",
+      "mistakes": [
+        {
+          "problem": "Expecting new movement.",
+          "fix": "Art doesn't change movement."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Import a PNG.",
+          "where": "Project ▸ Import New Asset",
+          "image": ""
+        },
+        {
+          "action": "Set Texture Type to Sprite (2D and UI).",
+          "where": "Inspector ▸ Texture Type",
+          "image": ""
+        },
+        {
+          "action": "Drag it into the Scene.",
+          "where": "Scene view",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "csharp",
+        "text": "GetComponent<SpriteRenderer>().sprite = playerImage;"
+      },
+      "check": "A Sprite Renderer shows the image.",
+      "mistakes": [
+        {
+          "problem": "Sprite Mode Multiple.",
+          "fix": "Use Single for one image."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Import a PNG.",
+          "where": "Content Browser ▸ Import",
+          "image": ""
+        },
+        {
+          "action": "Create a sprite.",
+          "where": "Right-click texture ▸ Sprite Actions ▸ Create Sprite",
+          "image": ""
+        },
+        {
+          "action": "Drag it into the level.",
+          "where": "Viewport",
+          "image": ""
+        }
+      ],
+      "check": "The sprite is visible.",
+      "mistakes": [
+        {
+          "problem": "Blurry.",
+          "fix": "Apply Paper2D Texture Settings."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add a Sprite2D.",
+          "where": "Scene dock ▸ + ▸ Sprite2D",
+          "image": ""
+        },
+        {
+          "action": "Set Texture.",
+          "where": "Inspector ▸ Texture",
+          "image": ""
+        },
+        {
+          "action": "Run the scene.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "$Sprite2D.texture = preload(\"res://player.png\")"
+      },
+      "check": "The sprite is visible.",
+      "mistakes": [
+        {
+          "problem": "Off-screen.",
+          "fix": "Check Position."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a sprite?",
+      "options": [
+        "A value that is either true or false.",
+        "A two-dimensional image used in a game.",
+        "An exported version of a game."
+      ],
+      "correct": 1,
+      "explanation": "Sprite: A two-dimensional image used in a game.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In our Visual Editor, where do you find Generate placeholder sprite?",
+      "options": [
+        "Create ▸ Platformer ▸ Generate placeholder sprite",
+        "Create ▸ Your project ▸ Node ▸ On Key Pressed ▸ Add node",
+        "Create ▸ Your project ▸ Node ▸ Every X Seconds ▸ Add node"
+      ],
+      "correct": 0,
+      "explanation": "Our editor: Create ▸ Platformer ▸ Generate placeholder sprite. It is in the Project editor.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "unity-2d-starter-path-1-s1",
+    "unity-2d-starter-path-2-s1",
+    "unity-2d-starter-path-3-s1",
+    "godot-4-fundamentals-1-s1",
+    "2d-game-art-animation-1-s1",
+    "2d-game-art-animation-2-s1"
+  ]
+}

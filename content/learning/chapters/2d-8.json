@@ -1,0 +1,252 @@
+{
+  "id": "2d-8",
+  "kind": "chapter",
+  "title": "Win, lose and polish",
+  "parent": "2d",
+  "order": 7,
+  "what": {
+    "goal": "End the game with a win screen at the target score and a lose screen at 0 health.",
+    "why": "A win or lose condition should switch the game to a clear end state.",
+    "result": "Clear win and lose screens with a restart button.",
+    "image": "",
+    "difficulty": "Boss",
+    "minutes": 15,
+    "reward": {
+      "xp": 250,
+      "gems": 100
+    },
+    "prerequisites": [
+      "Sound and UI"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Game Over Screen node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Game Over Screen",
+          "Add node"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Compare",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "SceneManager",
+      "breadcrumb": [
+        [
+          "File",
+          "Build Profiles",
+          "Scene List"
+        ],
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Scripting",
+          "MonoBehaviour Script"
+        ]
+      ],
+      "panel": "Build Profiles and Code editor",
+      "image": "",
+      "notes": "",
+      "verified": false,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/SceneManagement.SceneManager.LoadScene.html"
+    },
+    "unreal": {
+      "available": true,
+      "name": "Open Level",
+      "breadcrumb": [
+        [
+          "Event Graph",
+          "Right-click",
+          "Open Level (by Name)"
+        ]
+      ],
+      "panel": "Event Graph",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "godot": {
+      "available": true,
+      "name": "change_scene_to_file",
+      "breadcrumb": [
+        [
+          "Script editor"
+        ]
+      ],
+      "panel": "Script editor",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add Compare (score ≥ 10) → If → Game Over Screen (You win!).",
+          "where": "Node ▸ Game Over Screen ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Set the message.",
+          "where": "Inspector ▸ Node text or name",
+          "image": ""
+        },
+        {
+          "action": "Play to 10 points.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The win screen appears at 10.",
+      "mistakes": [
+        {
+          "problem": "Shows at start.",
+          "fix": "Check the Compare direction."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create Win and Lose scenes and add them to the Scene List.",
+          "where": "File ▸ Build Profiles ▸ Scene List",
+          "image": ""
+        },
+        {
+          "action": "Load them on the condition.",
+          "where": "Code editor",
+          "image": "",
+          "code": {
+            "lang": "csharp",
+            "text": "if (score >= target) SceneManager.LoadScene(\"Win\");\nelse if (health <= 0) SceneManager.LoadScene(\"Lose\");"
+          }
+        },
+        {
+          "action": "Play.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The right end screen appears.",
+      "mistakes": [
+        {
+          "problem": "Scene not loaded.",
+          "fix": "Add it to the Scene List."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create Win and Lose levels.",
+          "where": "File ▸ New Level",
+          "image": ""
+        },
+        {
+          "action": "Branch on the condition and Open Level.",
+          "where": "Event Graph ▸ Right-click ▸ Open Level (by Name)",
+          "image": ""
+        },
+        {
+          "action": "Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The end level opens.",
+      "mistakes": [
+        {
+          "problem": "Wrong level name.",
+          "fix": "Use the exact asset name."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Create win.tscn and lose.tscn.",
+          "where": "Scene ▸ New Scene",
+          "image": ""
+        },
+        {
+          "action": "Change scene on the condition.",
+          "where": "Script editor",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "if score >= target:\n\tget_tree().change_scene_to_file(\"res://win.tscn\")"
+          }
+        },
+        {
+          "action": "Run.",
+          "where": "Run bar ▸ Run Project (F5)",
+          "image": ""
+        }
+      ],
+      "check": "The end screen appears.",
+      "mistakes": [
+        {
+          "problem": "Path wrong.",
+          "fix": "Copy the path from the FileSystem dock."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What triggers the win state?",
+      "options": [
+        "The current screen resolution",
+        "Pressing Escape",
+        "A target score"
+      ],
+      "correct": 2,
+      "explanation": "A win or lose condition should switch the game to a clear end state.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In our Visual Editor, where do you find Game Over Screen node?",
+      "options": [
+        "Create ▸ Your project ▸ Node ▸ Game Over Screen ▸ Add node",
+        "Create ▸ Top-down collector",
+        "Create ▸ Your project ▸ Node ▸ Compare ▸ Add node"
+      ],
+      "correct": 0,
+      "explanation": "Our editor: Create ▸ Your project ▸ Node ▸ Game Over Screen ▸ Add node. It is in the Node list.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unity steps in order.",
+      "options": [
+        "Create Win and Lose scenes and add them to the Scene List.",
+        "Load them on the condition.",
+        "Play."
+      ],
+      "correct": 0,
+      "explanation": "In Unity: 1. Create Win and Lose scenes and add them to the Scene List. 2. Load them on the condition. 3. Play.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

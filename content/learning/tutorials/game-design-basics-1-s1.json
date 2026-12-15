@@ -1,0 +1,267 @@
+{
+  "id": "game-design-basics-1-s1",
+  "kind": "tutorial",
+  "title": "Core loops: Design a core loop",
+  "parent": "game-design-basics-1",
+  "order": 1,
+  "what": {
+    "goal": "Write a verb, a goal and a reward for a 20-second game, then build it as a tiny prototype.",
+    "why": "The core loop is what the player does again and again. If it is fun in 20 seconds, the rest of the game has something solid to grow from.",
+    "result": "A one-line loop (e.g. “jump → reach coin → score”) and a playable 20-second prototype.",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 7,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "None"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Clicker template",
+      "breadcrumb": [
+        [
+          "Create",
+          "Clicker"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Add Score",
+          "Add node"
+        ]
+      ],
+      "panel": "Create and Node list",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Gray-box prototype",
+      "breadcrumb": [
+        [
+          "Hierarchy",
+          "Right-click",
+          "2D Object",
+          "Sprites",
+          "Square"
+        ]
+      ],
+      "panel": "Hierarchy and Scene view",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unreal": {
+      "available": true,
+      "name": "Gray-box prototype",
+      "breadcrumb": [
+        [
+          "Quickly Add to the Project",
+          "Place Actors",
+          "Shapes",
+          "Cube"
+        ]
+      ],
+      "panel": "Level viewport and Place Actors",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": true,
+      "name": "Gray-box prototype",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "ColorRect"
+        ]
+      ],
+      "panel": "Scene dock and 2D viewport",
+      "image": "",
+      "notes": "",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Write your loop: verb → goal → reward.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Open the Clicker template.",
+          "where": "Create ▸ Clicker",
+          "image": ""
+        },
+        {
+          "action": "Add On Click → Add Score so each click gives a reward.",
+          "where": "Node ▸ On Click ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Play for 20 seconds and note if you want to keep going.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "nodes",
+        "text": "On Click → Add Score (1)"
+      },
+      "check": "One action gives a clear reward you can repeat.",
+      "mistakes": [
+        {
+          "problem": "The loop has no goal.",
+          "fix": "Add a target score so the player knows what to aim for."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Write your loop on paper: verb → goal → reward.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Block out the goal with squares (no art).",
+          "where": "Hierarchy ▸ Right-click ▸ 2D Object ▸ Sprites ▸ Square",
+          "image": ""
+        },
+        {
+          "action": "Reuse your movement and coin scripts for the verb and reward.",
+          "where": "Inspector ▸ Add Component",
+          "image": ""
+        },
+        {
+          "action": "Play for 20 seconds.",
+          "where": "Toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You can describe the loop in one line and play it.",
+      "mistakes": [
+        {
+          "problem": "The prototype keeps growing.",
+          "fix": "Cut anything that isn't the verb, the goal or the reward."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Write the loop on paper.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start from the Third Person template.",
+          "where": "Unreal Project Browser ▸ Games ▸ Third Person",
+          "image": ""
+        },
+        {
+          "action": "Block out the goal with cubes.",
+          "where": "Quickly Add to the Project ▸ Place Actors ▸ Shapes ▸ Cube",
+          "image": ""
+        },
+        {
+          "action": "Play for 20 seconds.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The loop is playable with gray shapes.",
+      "mistakes": [
+        {
+          "problem": "Time goes into art.",
+          "fix": "Use plain shapes until the loop is fun."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Write the loop on paper.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Block out shapes with ColorRect nodes.",
+          "where": "Scene dock ▸ + ▸ ColorRect",
+          "image": ""
+        },
+        {
+          "action": "Reuse your movement and coin scenes.",
+          "where": "Scene dock ▸ Instantiate Child Scene",
+          "image": ""
+        },
+        {
+          "action": "Play for 20 seconds.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The loop is playable with plain shapes.",
+      "mistakes": [
+        {
+          "problem": "No reward.",
+          "fix": "Show the score so the reward is visible."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Which is a complete core loop?",
+      "options": [
+        "Jump → reach coin → score goes up",
+        "A cool title screen",
+        "A long story intro"
+      ],
+      "correct": 0,
+      "explanation": "A loop has a repeatable action, a goal and a reward.",
+      "review": 1
+    },
+    {
+      "type": "location",
+      "prompt": "In our Visual Editor, where do you find Clicker template?",
+      "options": [
+        "Create ▸ Clicker",
+        "Create ▸ Your project ▸ Node ▸ Set Variable ▸ Add node",
+        "Create ▸ Your project ▸ Node ▸ If ▸ Add node"
+      ],
+      "correct": 0,
+      "explanation": "Our editor: Create ▸ Clicker. It is in the Create and Node list.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Unity steps in order.",
+      "options": [
+        "Write your loop on paper: verb → goal → reward.",
+        "Block out the goal with squares (no art).",
+        "Reuse your movement and coin scripts for the verb and reward.",
+        "Play for 20 seconds."
+      ],
+      "correct": 0,
+      "explanation": "In Unity: 1. Write your loop on paper: verb → goal → reward. 2. Block out the goal with squares (no art). 3. Reuse your movement and coin scripts for the verb and reward. 4. Play for 20 seconds.",
+      "review": 1
+    }
+  ],
+  "practice": {
+    "label": "Open Create to prototype",
+    "to": "/create"
+  },
+  "links": []
+}

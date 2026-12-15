@@ -1,0 +1,220 @@
+{
+  "id": "regression",
+  "kind": "glossary",
+  "title": "Regression",
+  "parent": "Publishing",
+  "order": 35,
+  "what": {
+    "goal": "A problem introduced after a change.",
+    "why": "Regressions are bugs that come back. Catching them early stops old problems returning.",
+    "result": "",
+    "image": "",
+    "difficulty": "Beginner",
+    "minutes": 3,
+    "reward": {
+      "xp": 5,
+      "gems": 1
+    },
+    "prerequisites": []
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Undo",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Undo"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Test Runner",
+      "breadcrumb": [
+        [
+          "Window",
+          "General",
+          "Test Runner"
+        ]
+      ],
+      "panel": "Test Runner",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "unreal": {
+      "available": true,
+      "name": "Automation tests",
+      "breadcrumb": [
+        [
+          "Tools",
+          "Session Frontend",
+          "Automation"
+        ]
+      ],
+      "panel": "Session Frontend",
+      "image": "",
+      "notes": "",
+      "verified": false
+    },
+    "godot": {
+      "available": false,
+      "name": "assert / test add-on",
+      "breadcrumb": [
+        [
+          "Script editor"
+        ]
+      ],
+      "panel": "Script editor",
+      "image": "",
+      "notes": "Godot has no built-in test runner. Closest alternative: asserts or a test add-on like GUT.",
+      "verified": true
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Notice the problem.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        },
+        {
+          "action": "Undo recent changes one by one.",
+          "where": "Create toolbar ▸ Undo",
+          "image": ""
+        },
+        {
+          "action": "Find the change that caused it.",
+          "where": "Your notes",
+          "image": ""
+        }
+      ],
+      "check": "You find the cause.",
+      "mistakes": [
+        {
+          "problem": "Undoing many at once.",
+          "fix": "One step at a time."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Write a test for the bug.",
+          "where": "Code editor",
+          "image": ""
+        },
+        {
+          "action": "Run it.",
+          "where": "Window ▸ General ▸ Test Runner ▸ Run All",
+          "image": ""
+        },
+        {
+          "action": "Keep it to catch the bug if it returns.",
+          "where": "Test Runner",
+          "image": ""
+        }
+      ],
+      "check": "The test fails if the bug returns.",
+      "mistakes": [
+        {
+          "problem": "No test.",
+          "fix": "Add one for every fixed bug."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Open Session Frontend.",
+          "where": "Tools ▸ Session Frontend",
+          "image": ""
+        },
+        {
+          "action": "Run automation tests.",
+          "where": "Session Frontend ▸ Automation",
+          "image": ""
+        },
+        {
+          "action": "Add a test for the bug.",
+          "where": "C++ or Functional Test actor",
+          "image": ""
+        }
+      ],
+      "check": "Tests catch the regression.",
+      "mistakes": [
+        {
+          "problem": "No tests.",
+          "fix": "Add a Functional Test."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add an assert for the bug.",
+          "where": "Script editor",
+          "image": ""
+        },
+        {
+          "action": "Run the scene.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        },
+        {
+          "action": "Keep the check.",
+          "where": "Script editor",
+          "image": ""
+        }
+      ],
+      "code": {
+        "lang": "gdscript",
+        "text": "assert(damage(5, 10) == 0)"
+      },
+      "check": "The assert fails if the bug returns.",
+      "mistakes": [
+        {
+          "problem": "assert in release.",
+          "fix": "asserts only run in debug."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a regression?",
+      "options": [
+        "Temporarily lowering one sound when another needs attention.",
+        "A problem introduced after a change.",
+        "A cue that tells the player what an action accomplished."
+      ],
+      "correct": 1,
+      "explanation": "Regression: A problem introduced after a change.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In our Visual Editor, where do you find Undo?",
+      "options": [
+        "Create ▸ Your project ▸ Assets ▸ Sound category",
+        "Create ▸ Your project ▸ Undo",
+        "Create ▸ Your project ▸ Inspector"
+      ],
+      "correct": 1,
+      "explanation": "Our editor: Create ▸ Your project ▸ Undo. It is in the Create toolbar.",
+      "review": 0
+    }
+  ],
+  "links": [
+    "c-for-game-developers-3-s1",
+    "optimization-performance-4-s1"
+  ]
+}
