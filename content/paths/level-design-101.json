@@ -6,7 +6,7 @@
   "pro": false,
   "position": 9,
   "difficulty": "Beginner",
-  "cover": "",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-place-actors.jpg",
   "lessons": [
     {
       "id": "level-design-101-1",

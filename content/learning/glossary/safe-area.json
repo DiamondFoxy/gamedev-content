@@ -8,7 +8,7 @@
     "goal": "The part of a display clear of cutouts and system gestures.",
     "why": "Phones have notches and gesture bars. Keeping UI in the safe area keeps it visible and tappable.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/device-simulator.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -29,7 +29,7 @@
         ]
       ],
       "panel": "Scene preview",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-scene-preview.svg",
       "notes": "Our editor has no safe-area setting. Closest alternative: leave margins at the edges.",
       "verified": true
     },
@@ -44,10 +44,21 @@
         ]
       ],
       "panel": "Device Simulator",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/device-simulator.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Screen-safeArea.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Screen-safeArea.html",
+      "highlight": [
+        {
+          "label": "Device Simulator",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -61,9 +72,20 @@
         ]
       ],
       "panel": "Widget Designer",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Widget Blueprint Designer",
+          "box": [
+            0,
+            2.87,
+            100,
+            93.03
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -74,7 +96,7 @@
         ]
       ],
       "panel": "Script editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-script-editor.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/classes/class_displayserver.html"
@@ -112,17 +134,50 @@
         {
           "action": "Open the Device Simulator.",
           "where": "Window ▸ General ▸ Device Simulator",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/device-simulator.jpg",
+          "highlight": [
+            {
+              "label": "Device Simulator",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Pick a notched phone.",
           "where": "Device Simulator ▸ device list",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/device-simulator.jpg",
+          "highlight": [
+            {
+              "label": "Device Simulator",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Anchor UI to Screen.safeArea.",
           "where": "Code editor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         }
       ],
       "code": {
@@ -142,17 +197,59 @@
         {
           "action": "Add a Safe Zone.",
           "where": "Widget Blueprint ▸ Palette ▸ Panel ▸ Safe Zone",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg",
+          "highlight": [
+            {
+              "label": "Widget Blueprint Designer",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Put the HUD inside it.",
           "where": "Hierarchy",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         },
         {
           "action": "Preview a device.",
           "where": "Widget Designer ▸ Screen Size",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg",
+          "highlight": [
+            {
+              "label": "Widget Blueprint Designer",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         }
       ],
       "check": "HUD stays inside.",

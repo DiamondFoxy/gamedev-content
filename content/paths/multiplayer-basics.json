@@ -6,7 +6,7 @@
   "pro": true,
   "position": 14,
   "difficulty": "Intermediate",
-  "cover": "",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
   "lessons": [
     {
       "id": "multiplayer-basics-1",

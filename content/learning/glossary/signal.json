@@ -8,7 +8,7 @@
     "goal": "A Godot notification emitted when something happens.",
     "why": "Signals let one node tell others something happened without them being tightly linked.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Node list",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-node-list.svg",
       "notes": "Our event nodes work like signals.",
       "verified": true
     },
@@ -46,9 +46,20 @@
         ]
       ],
       "panel": "Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
       "notes": "",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Inspector",
+          "box": [
+            76.41,
+            7.76,
+            23.48,
+            87.21
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -61,10 +72,30 @@
         ]
       ],
       "panel": "My Blueprint",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/event-dispatchers-in-unreal-engine?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/event-dispatchers-in-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "My Blueprint",
+          "box": [
+            0,
+            35.34,
+            15.31,
+            38.51
+          ]
+        },
+        {
+          "label": "Details",
+          "box": [
+            75.08,
+            8.76,
+            24.92,
+            87.07
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -76,7 +107,7 @@
         ]
       ],
       "panel": "Node dock",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-node-dock.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/getting_started/step_by_step/signals.html"
@@ -114,17 +145,50 @@
         {
           "action": "Declare a UnityEvent.",
           "where": "Code editor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         },
         {
           "action": "Assign listeners in the Inspector.",
           "where": "Inspector ▸ On Click ()",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Invoke it.",
           "where": "Code editor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         }
       ],
       "code": {
@@ -144,17 +208,77 @@
         {
           "action": "Add an Event Dispatcher.",
           "where": "My Blueprint ▸ Event Dispatchers ▸ +",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
+          "highlight": [
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                75.08,
+                8.76,
+                24.92,
+                87.07
+              ]
+            }
+          ]
         },
         {
           "action": "Call it.",
           "where": "Event Graph",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "Bind to it elsewhere.",
           "where": "Event Graph ▸ Bind Event",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         }
       ],
       "check": "Bound events run.",

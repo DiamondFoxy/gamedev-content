@@ -8,7 +8,7 @@
     "goal": "A rule or action that changes game state.",
     "why": "Mechanics are the actions players can take. Clear mechanics make a game easy to learn and deep to master.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-script.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Node list",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-node-list.svg",
       "notes": "",
       "verified": true
     },
@@ -52,9 +52,29 @@
         ]
       ],
       "panel": "Project and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
       "notes": "Unity has no dedicated tool for this design idea. Closest alternative: one script per mechanic.",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Project window",
+          "box": [
+            0.04,
+            60.78,
+            76.33,
+            34.12
+          ]
+        },
+        {
+          "label": "Inspector",
+          "box": [
+            76.41,
+            7.76,
+            23.48,
+            87.21
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": false,
@@ -67,9 +87,29 @@
         ]
       ],
       "panel": "My Blueprint",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
       "notes": "Unreal has no dedicated tool for this design idea. Closest alternative: one function or component per mechanic.",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "My Blueprint",
+          "box": [
+            0,
+            35.34,
+            15.31,
+            38.51
+          ]
+        },
+        {
+          "label": "Details",
+          "box": [
+            75.08,
+            8.76,
+            24.92,
+            87.07
+          ]
+        }
+      ]
     },
     "godot": {
       "available": false,
@@ -80,7 +120,7 @@
         ]
       ],
       "panel": "Script editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-script-editor.svg",
       "notes": "Godot has no dedicated tool for this design idea. Closest alternative: one function or node per mechanic.",
       "verified": true
     }
@@ -117,17 +157,50 @@
         {
           "action": "Write the mechanic as a script.",
           "where": "Code editor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         },
         {
           "action": "Attach it.",
           "where": "Inspector ▸ Add Component",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Press Play.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         }
       ],
       "check": "The mechanic works.",
@@ -143,17 +216,68 @@
         {
           "action": "Create a function for the mechanic.",
           "where": "My Blueprint ▸ Functions ▸ +",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
+          "highlight": [
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                75.08,
+                8.76,
+                24.92,
+                87.07
+              ]
+            }
+          ]
         },
         {
           "action": "Call it from input.",
           "where": "Event Graph",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "Press Play.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         }
       ],
       "check": "The mechanic works.",

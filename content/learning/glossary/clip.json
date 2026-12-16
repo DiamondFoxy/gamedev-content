@@ -8,7 +8,7 @@
     "goal": "A saved audio recording or segment.",
     "why": "Clips are the sound files you trigger. Organising and choosing clips well shapes how the game sounds.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-audio-clip.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -30,7 +30,7 @@
         ]
       ],
       "panel": "Assets panel",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-assets-panel.svg",
       "notes": "",
       "verified": true
     },
@@ -50,9 +50,29 @@
         ]
       ],
       "panel": "Project and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Project window",
+          "box": [
+            0.04,
+            60.78,
+            76.33,
+            34.12
+          ]
+        },
+        {
+          "label": "Inspector",
+          "box": [
+            76.41,
+            7.76,
+            23.48,
+            87.21
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -64,9 +84,20 @@
         ]
       ],
       "panel": "Content Browser",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
       "notes": "",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Content Browser",
+          "box": [
+            0,
+            65.52,
+            79.77,
+            30.32
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -82,7 +113,7 @@
         ]
       ],
       "panel": "FileSystem and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-filesystem-and-inspector.svg",
       "notes": "",
       "verified": true
     }
@@ -119,17 +150,59 @@
         {
           "action": "Import a WAV.",
           "where": "Project ▸ Right-click ▸ Import New Asset",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
+          "highlight": [
+            {
+              "label": "Project window",
+              "box": [
+                0.04,
+                60.78,
+                76.33,
+                34.12
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Drag it into an Audio Source.",
           "where": "Inspector ▸ Audio Source ▸ Audio Resource",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Press Play.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         }
       ],
       "code": {
@@ -149,17 +222,59 @@
         {
           "action": "Import a WAV.",
           "where": "Content Browser ▸ Import",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            }
+          ]
         },
         {
           "action": "Double-click to preview.",
           "where": "Content Browser",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            }
+          ]
         },
         {
           "action": "Use it in Play Sound 2D.",
           "where": "Event Graph ▸ Right-click ▸ Play Sound 2D",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         }
       ],
       "code": {

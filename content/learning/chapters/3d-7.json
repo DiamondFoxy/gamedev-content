@@ -8,7 +8,7 @@
     "goal": "Place a key light near the goal and show a coins counter in the HUD.",
     "why": "Light shapes how objects look. The HUD shows information such as health or collectibles.",
     "result": "A lit goal and a HUD reading Coins: 0/5.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg",
     "difficulty": "Hard",
     "minutes": 15,
     "reward": {
@@ -33,7 +33,7 @@
         ]
       ],
       "panel": "Node list",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-node-list.svg",
       "notes": "",
       "verified": true
     },
@@ -55,9 +55,29 @@
         ]
       ],
       "panel": "Hierarchy",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
       "notes": "",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Hierarchy",
+          "box": [
+            0.04,
+            7.76,
+            18.79,
+            50.65
+          ]
+        },
+        {
+          "label": "Inspector",
+          "box": [
+            76.41,
+            7.76,
+            23.48,
+            87.21
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -77,9 +97,29 @@
         ]
       ],
       "panel": "Place Actors and Content Browser",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-place-actors.jpg",
       "notes": "",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Place Actors",
+          "box": [
+            0,
+            8.91,
+            18.44,
+            56.47
+          ]
+        },
+        {
+          "label": "Details",
+          "box": [
+            79.88,
+            34.05,
+            20.12,
+            61.78
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -97,7 +137,7 @@
         ]
       ],
       "panel": "Scene dock",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-scene-dock.svg",
       "notes": "",
       "verified": true
     }
@@ -134,21 +174,72 @@
         {
           "action": "Add a Point Light at the goal.",
           "where": "Hierarchy ▸ Right-click ▸ Light ▸ Point Light",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Hierarchy",
+              "box": [
+                0.04,
+                7.76,
+                18.79,
+                50.65
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Add a HUD text.",
           "where": "Hierarchy ▸ Right-click ▸ UI ▸ Text - TextMeshPro",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Hierarchy",
+              "box": [
+                0.04,
+                7.76,
+                18.79,
+                50.65
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Update it.",
           "where": "Code editor",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
           "code": {
             "lang": "csharp",
             "text": "hud.text = $\"Coins: {count}/{total}\";"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         }
       ],
       "check": "Lit goal and correct counter.",
@@ -164,17 +255,59 @@
         {
           "action": "Place a Point Light at the goal.",
           "where": "Quickly Add to the Project ▸ Place Actors ▸ Lights ▸ Point Light",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-place-actors.jpg",
+          "highlight": [
+            {
+              "label": "Place Actors",
+              "box": [
+                0,
+                8.91,
+                18.44,
+                56.47
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                79.88,
+                34.05,
+                20.12,
+                61.78
+              ]
+            }
+          ]
         },
         {
           "action": "Make a HUD widget with Coins text.",
           "where": "Content Browser ▸ Add ▸ User Interface ▸ Widget Blueprint",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg",
+          "highlight": [
+            {
+              "label": "Widget Blueprint Designer",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Add to Viewport on BeginPlay.",
           "where": "Event Graph ▸ Create Widget ▸ Add to Viewport",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg",
+          "highlight": [
+            {
+              "label": "Widget Blueprint Designer",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         }
       ],
       "check": "Lit goal and counter.",

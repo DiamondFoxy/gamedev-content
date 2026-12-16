@@ -1088,6 +1088,246 @@
     "search": "Play Create Your project Play mode Toolbar Window General Console Play In Editor Level Editor toolbar Output Log Run Current Scene Run bar Run Current Scene (F6) Bottom panel Output"
   },
   {
+    "id": "puzzle-game-design-1-s1",
+    "kind": "tutorial",
+    "title": "Teach one rule: Build a room that teaches one rule",
+    "parent": "puzzle-game-design-1",
+    "order": 1,
+    "search": "On Collision node Create Your project Node On Collision Add node Set Variable Is Trigger Inspector Box Collider 2D Project Right-click Scripting MonoBehaviour Script Box Collision Content Browser Add Blueprint Class Actor Components Area2D Scene dock + Right-click node Attach Script"
+  },
+  {
+    "id": "puzzle-game-design-1-s2",
+    "kind": "tutorial",
+    "title": "Teach one rule: Test and improve",
+    "parent": "puzzle-game-design-1",
+    "order": 2,
+    "search": "Play Create Your project Play mode Toolbar Window General Console Play In Editor Level Editor toolbar Output Log Run Current Scene Run bar Run Current Scene (F6) Bottom panel Output"
+  },
+  {
+    "id": "puzzle-game-design-2-s1",
+    "kind": "tutorial",
+    "title": "Combine two rules: Combine two rules in one puzzle",
+    "parent": "puzzle-game-design-2",
+    "order": 1,
+    "search": "Timer node Create Your project Node Timer Add node Set Variable OnTriggerStay2D Project Right-click Scripting MonoBehaviour Script Inspector Rigidbody 2D Body Type On Component End Overlap Event Graph Box Collision RigidBody2D Scene dock + Right-click node Attach Script"
+  },
+  {
+    "id": "puzzle-game-design-2-s2",
+    "kind": "tutorial",
+    "title": "Combine two rules: Test and improve",
+    "parent": "puzzle-game-design-2",
+    "order": 2,
+    "search": "Play Create Your project Play mode Toolbar Window General Console Play In Editor Level Editor toolbar Output Log Run Current Scene Run bar Run Current Scene (F6) Bottom panel Output"
+  },
+  {
+    "id": "puzzle-game-design-3-s1",
+    "kind": "tutorial",
+    "title": "Hint without spoiling: Add a hint that doesn't spoil",
+    "parent": "puzzle-game-design-3",
+    "order": 1,
+    "search": "Every X Seconds node Create Your project Node Every X Seconds Add node Show Text Invoke Project Right-click Scripting MonoBehaviour Script Hierarchy UI Text - TextMeshPro Set Timer by Event Event Graph Timer Scene dock +"
+  },
+  {
+    "id": "puzzle-game-design-3-s2",
+    "kind": "tutorial",
+    "title": "Hint without spoiling: Test and improve",
+    "parent": "puzzle-game-design-3",
+    "order": 2,
+    "search": "Play Create Your project Play mode Toolbar Window General Console Play In Editor Level Editor toolbar Output Log Run Current Scene Run bar Run Current Scene (F6) Bottom panel Output"
+  },
+  {
+    "id": "roguelike-dungeons-1-s1",
+    "kind": "tutorial",
+    "title": "Seeded rooms: Generate rooms from a seed",
+    "parent": "roguelike-dungeons-1",
+    "order": 1,
+    "search": "Random node Create Your project Node Random Add node Spawn Random.InitState Project Right-click Scripting MonoBehaviour Script Random Stream My Blueprint Variables + RandomNumberGenerator Scene dock Right-click node Attach Script"
+  },
+  {
+    "id": "roguelike-dungeons-1-s2",
+    "kind": "tutorial",
+    "title": "Seeded rooms: Test and improve",
+    "parent": "roguelike-dungeons-1",
+    "order": 2,
+    "search": "Play Create Your project Play mode Toolbar Window General Console Play In Editor Level Editor toolbar Output Log Run Current Scene Run bar Run Current Scene (F6) Bottom panel Output"
+  },
+  {
+    "id": "roguelike-dungeons-2-s1",
+    "kind": "tutorial",
+    "title": "Connect the rooms: Connect rooms with corridors",
+    "parent": "roguelike-dungeons-2",
+    "order": 1,
+    "search": "Tile asset Create Your project Assets Tile Tilemap.SetTile GameObject 2D Object Tilemap Rectangular Project Right-click Scripting MonoBehaviour Script Instanced Static Mesh Components Add TileMapLayer Scene dock +"
+  },
+  {
+    "id": "roguelike-dungeons-2-s2",
+    "kind": "tutorial",
+    "title": "Connect the rooms: Test and improve",
+    "parent": "roguelike-dungeons-2",
+    "order": 2,
+    "search": "Play Create Your project Play mode Toolbar Window General Console Play In Editor Level Editor toolbar Output Log Run Current Scene Run bar Run Current Scene (F6) Bottom panel Output"
+  },
+  {
+    "id": "roguelike-dungeons-3-s1",
+    "kind": "tutorial",
+    "title": "Fair runs: Keep every run fair",
+    "parent": "roguelike-dungeons-3",
+    "order": 1,
+    "search": "Health Bar node Create Your project Node Health Bar Add node Get Variable AnimationCurve Inspector Dungeon Generator Enemies By Depth Project Right-click Scripting MonoBehaviour Script Curve Float Content Browser Add Miscellaneous Curve New Curve"
+  },
+  {
+    "id": "roguelike-dungeons-3-s2",
+    "kind": "tutorial",
+    "title": "Fair runs: Test and improve",
+    "parent": "roguelike-dungeons-3",
+    "order": 2,
+    "search": "Play Create Your project Play mode Toolbar Window General Console Play In Editor Level Editor toolbar Output Log Run Current Scene Run bar Run Current Scene (F6) Bottom panel Output"
+  },
+  {
+    "id": "boss-battle-design-1-s1",
+    "kind": "tutorial",
+    "title": "Telegraph attacks: Telegraph a boss attack",
+    "parent": "boss-battle-design-1",
+    "order": 1,
+    "search": "Timer node Create Your project Node Timer Add node Play Sound Coroutine Project Right-click Scripting MonoBehaviour Script Window Animation Animator Delay Event Graph AnimationPlayer Scene dock +"
+  },
+  {
+    "id": "boss-battle-design-1-s2",
+    "kind": "tutorial",
+    "title": "Telegraph attacks: Test and improve",
+    "parent": "boss-battle-design-1",
+    "order": 2,
+    "search": "Play Create Your project Play mode Toolbar Window General Console Play In Editor Level Editor toolbar Output Log Run Current Scene Run bar Run Current Scene (F6) Bottom panel Output"
+  },
+  {
+    "id": "boss-battle-design-2-s1",
+    "kind": "tutorial",
+    "title": "Phases at thresholds: Add phases at health thresholds",
+    "parent": "boss-battle-design-2",
+    "order": 1,
+    "search": "Health Bar node Create Your project Node Health Bar Add node Compare Animator parameter Window Animation Animator Parameters + Int Enumeration Content Browser Add Blueprint enum and match Scene dock Right-click node Attach Script"
+  },
+  {
+    "id": "boss-battle-design-2-s2",
+    "kind": "tutorial",
+    "title": "Phases at thresholds: Test and improve",
+    "parent": "boss-battle-design-2",
+    "order": 2,
+    "search": "Play Create Your project Play mode Toolbar Window General Console Play In Editor Level Editor toolbar Output Log Run Current Scene Run bar Run Current Scene (F6) Bottom panel Output"
+  },
+  {
+    "id": "boss-battle-design-3-s1",
+    "kind": "tutorial",
+    "title": "Openings to strike: Create an opening to strike back",
+    "parent": "boss-battle-design-3",
+    "order": 1,
+    "search": "Set Variable node Create Your project Node Set Variable Add node Timer WaitForSeconds Project Right-click Scripting MonoBehaviour Script Retriggerable Delay Event Graph create_timer Scene dock Right-click node Attach Script"
+  },
+  {
+    "id": "boss-battle-design-3-s2",
+    "kind": "tutorial",
+    "title": "Openings to strike: Test and improve",
+    "parent": "boss-battle-design-3",
+    "order": 2,
+    "search": "Play Create Your project Play mode Toolbar Window General Console Play In Editor Level Editor toolbar Output Log Run Current Scene Run bar Run Current Scene (F6) Bottom panel Output"
+  },
+  {
+    "id": "inventory-crafting-1-s1",
+    "kind": "tutorial",
+    "title": "Items as data: Describe items as data",
+    "parent": "inventory-crafting-1",
+    "order": 1,
+    "search": "Set Variable node Create Your project Node Set Variable Add node ScriptableObject Project Right-click Scripting MonoBehaviour Script Items Item Data Asset Content Browser Add Blueprint Class Primary Data Asset Miscellaneous Resource FileSystem New Resource…"
+  },
+  {
+    "id": "inventory-crafting-1-s2",
+    "kind": "tutorial",
+    "title": "Items as data: Test and improve",
+    "parent": "inventory-crafting-1",
+    "order": 2,
+    "search": "Play Create Your project Play mode Toolbar Window General Console Play In Editor Level Editor toolbar Output Log Run Current Scene Run bar Run Current Scene (F6) Bottom panel Output"
+  },
+  {
+    "id": "inventory-crafting-2-s1",
+    "kind": "tutorial",
+    "title": "Stack items in slots: Stack items in slots",
+    "parent": "inventory-crafting-2",
+    "order": 1,
+    "search": "Add Score node Create Your project Node Add Score Add node Score Label List<Slot> Project Right-click Scripting MonoBehaviour Script Structure Content Browser Add Blueprint Array of Dictionaries Scene dock Right-click node Attach Script"
+  },
+  {
+    "id": "inventory-crafting-2-s2",
+    "kind": "tutorial",
+    "title": "Stack items in slots: Test and improve",
+    "parent": "inventory-crafting-2",
+    "order": 2,
+    "search": "Play Create Your project Play mode Toolbar Window General Console Play In Editor Level Editor toolbar Output Log Run Current Scene Run bar Run Current Scene (F6) Bottom panel Output"
+  },
+  {
+    "id": "inventory-crafting-3-s1",
+    "kind": "tutorial",
+    "title": "Craft from a recipe: Craft from a recipe",
+    "parent": "inventory-crafting-3",
+    "order": 1,
+    "search": "Button node Create Your project Node Button Add node And / Or Recipe asset Project Right-click Scripting MonoBehaviour Script Items Recipe Data Table Content Browser Add Miscellaneous Recipe resource FileSystem New Resource…"
+  },
+  {
+    "id": "inventory-crafting-3-s2",
+    "kind": "tutorial",
+    "title": "Craft from a recipe: Test and improve",
+    "parent": "inventory-crafting-3",
+    "order": 2,
+    "search": "Play Create Your project Play mode Toolbar Window General Console Play In Editor Level Editor toolbar Output Log Run Current Scene Run bar Run Current Scene (F6) Bottom panel Output"
+  },
+  {
+    "id": "tilemaps-world-building-1-s1",
+    "kind": "tutorial",
+    "title": "Paint a tilemap: Paint a level with tiles",
+    "parent": "tilemaps-world-building-1",
+    "order": 1,
+    "search": "Tile asset Create Your project Assets Tile Tile Palette GameObject 2D Object Tilemap Rectangular Window 2D Paper2D Tile Map Content Browser Add Paper2D Tile Set Tile Map TileMapLayer Scene dock + Bottom panel TileMap"
+  },
+  {
+    "id": "tilemaps-world-building-1-s2",
+    "kind": "tutorial",
+    "title": "Paint a tilemap: Test and improve",
+    "parent": "tilemaps-world-building-1",
+    "order": 2,
+    "search": "Play Create Your project Play mode Toolbar Window General Console Play In Editor Level Editor toolbar Output Log Run Current Scene Run bar Run Current Scene (F6) Bottom panel Output"
+  },
+  {
+    "id": "tilemaps-world-building-2-s1",
+    "kind": "tutorial",
+    "title": "Auto-tiling rules: Let rules pick the right tile",
+    "parent": "tilemaps-world-building-2",
+    "order": 1,
+    "search": "Tile asset Create Your project Assets Tile Rule Tile Project Right-click 2D Tiles Terrain-style tile painting Tile Map editor Paint Terrains Inspector TileSet Terrain Sets Add Element Bottom panel TileMap"
+  },
+  {
+    "id": "tilemaps-world-building-2-s2",
+    "kind": "tutorial",
+    "title": "Auto-tiling rules: Test and improve",
+    "parent": "tilemaps-world-building-2",
+    "order": 2,
+    "search": "Play Create Your project Play mode Toolbar Window General Console Play In Editor Level Editor toolbar Output Log Run Current Scene Run bar Run Current Scene (F6) Bottom panel Output"
+  },
+  {
+    "id": "tilemaps-world-building-3-s1",
+    "kind": "tutorial",
+    "title": "Parallax backgrounds: Add parallax backgrounds",
+    "parent": "tilemaps-world-building-3",
+    "order": 1,
+    "search": "Background Create Your project Assets Parallax script Project Right-click Scripting MonoBehaviour Script Inspector Sprite Renderer Sorting Layer Depth placement Details panel Transform Location Parallax2D Scene dock +"
+  },
+  {
+    "id": "tilemaps-world-building-3-s2",
+    "kind": "tutorial",
+    "title": "Parallax backgrounds: Test and improve",
+    "parent": "tilemaps-world-building-3",
+    "order": 2,
+    "search": "Play Create Your project Play mode Toolbar Window General Console Play In Editor Level Editor toolbar Output Log Run Current Scene Run bar Run Current Scene (F6) Bottom panel Output"
+  },
+  {
     "id": "2d-1",
     "kind": "chapter",
     "title": "Game idea and loop",

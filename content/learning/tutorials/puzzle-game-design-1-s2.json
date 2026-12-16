@@ -1,0 +1,511 @@
+{
+  "id": "puzzle-game-design-1-s2",
+  "kind": "tutorial",
+  "title": "Teach one rule: Test and improve",
+  "parent": "puzzle-game-design-1",
+  "order": 2,
+  "what": {
+    "goal": "Test your “build a room that teaches one rule” result and improve one thing.",
+    "why": "Testing straight after you build something shows whether it works the way you planned. Changing one value per run tells you exactly which change made it better.",
+    "result": "A tested build a room that teaches one rule result, plus one improvement you noted.",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+    "difficulty": "Intermediate",
+    "minutes": 5,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Teach one rule: Build a room that teaches one rule"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Play",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Play mode",
+      "breadcrumb": [
+        [
+          "Toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "General",
+          "Console"
+        ]
+      ],
+      "panel": "Toolbar, Game view and Console",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/GameView.html",
+      "highlight": [
+        {
+          "label": "Toolbar",
+          "box": [
+            0.04,
+            4.45,
+            99.92,
+            3.23
+          ]
+        },
+        {
+          "label": "Game view",
+          "box": [
+            18.83,
+            7.76,
+            57.42,
+            50.65
+          ]
+        },
+        {
+          "label": "Console",
+          "box": [
+            0.04,
+            60.78,
+            76.33,
+            34.12
+          ]
+        }
+      ]
+    },
+    "unreal": {
+      "available": true,
+      "name": "Play In Editor",
+      "breadcrumb": [
+        [
+          "Level Editor toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "Output Log"
+        ]
+      ],
+      "panel": "Level Editor toolbar and Output Log",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/play-output-log.jpg",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/playing-and-simulating-in-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Level Editor toolbar",
+          "box": [
+            0,
+            5.03,
+            79.77,
+            3.59
+          ]
+        },
+        {
+          "label": "Output Log",
+          "box": [
+            0.39,
+            63.22,
+            98.83,
+            32.69
+          ]
+        }
+      ]
+    },
+    "godot": {
+      "available": true,
+      "name": "Run Current Scene",
+      "breadcrumb": [
+        [
+          "Run bar",
+          "Run Current Scene (F6)"
+        ],
+        [
+          "Bottom panel",
+          "Output"
+        ]
+      ],
+      "panel": "Run bar and Output panel",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-run-bar-and-output-panel.svg",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/getting_started/step_by_step/scripting_first_script.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The door disappears only after the player touches the switch.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Create ▸ Your project ▸ Play.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Create toolbar",
+          "image": "",
+          "see": "The door disappears only after the player touches the switch."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Node ▸ If ▸ Add node.",
+          "where": "Node ▸ If ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The door disappears only after the player touches the switch.",
+      "mistakes": [
+        {
+          "problem": "The door opens at the start.",
+          "fix": "Wire Destroy through the If node, not straight from On Start."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The door hides when the player steps on the switch.",
+          "where": "Your notes",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Start a test run with Toolbar ▸ Play.",
+          "where": "Toolbar ▸ Play",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "see": "The game runs and responds to input.",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Toolbar, Game view and Console",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "see": "The door hides when the player steps on the switch.",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            },
+            {
+              "label": "Game view",
+              "box": [
+                18.83,
+                7.76,
+                57.42,
+                50.65
+              ]
+            },
+            {
+              "label": "Console",
+              "box": [
+                0.04,
+                60.78,
+                76.33,
+                34.12
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Inspector ▸ Switch ▸ Door.",
+          "where": "Inspector ▸ Switch ▸ Door",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Toolbar ▸ Play",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
+        }
+      ],
+      "check": "The door hides when the player steps on the switch.",
+      "mistakes": [
+        {
+          "problem": "Nothing happens.",
+          "fix": "Tag the player Player and make sure one object has a Rigidbody 2D."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The door vanishes when the player overlaps the switch.",
+          "where": "Your notes",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Start a test run with Level Editor toolbar ▸ Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "see": "The game runs and responds to input.",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Level Editor toolbar and Output Log",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/play-output-log.jpg",
+          "see": "The door vanishes when the player overlaps the switch.",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            },
+            {
+              "label": "Output Log",
+              "box": [
+                0.39,
+                63.22,
+                98.83,
+                32.69
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Details panel ▸ Door.",
+          "where": "Details panel ▸ Door",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                79.88,
+                34.05,
+                20.12,
+                61.78
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
+        }
+      ],
+      "check": "The door vanishes when the player overlaps the switch.",
+      "mistakes": [
+        {
+          "problem": "Door variable is empty.",
+          "fix": "Tick Instance Editable on the variable and pick the door in the Details panel."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The door disappears when the player enters the switch.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Run bar ▸ Run Current Scene (F6).",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Run bar and Output panel",
+          "image": "",
+          "see": "The door disappears when the player enters the switch."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Scene dock ▸ Right-click node ▸ Attach Script.",
+          "where": "Scene dock ▸ Right-click node ▸ Attach Script",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The door disappears when the player enters the switch.",
+      "mistakes": [
+        {
+          "problem": "Signal never fires.",
+          "fix": "Check the switch's Mask includes the player's collision layer."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "In our Visual Editor, what should you see when “build a room that teaches one rule” works?",
+      "options": [
+        "The door opens at the start.",
+        "The door disappears only after the player touches the switch.",
+        "The hint appears after 30 seconds, and never after the puzzle is solved."
+      ],
+      "correct": 1,
+      "explanation": "Expected result: The door disappears only after the player touches the switch.",
+      "review": 3
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you start a test run?",
+      "options": [
+        "Create ▸ Your project ▸ Play",
+        "Level Editor toolbar ▸ Play",
+        "Toolbar ▸ Play"
+      ],
+      "correct": 1,
+      "explanation": "Unreal: Level Editor toolbar ▸ Play (Play In Editor).",
+      "review": 2
+    },
+    {
+      "type": "order",
+      "prompt": "Put the testing routine in order.",
+      "options": [
+        "Write what you expect to see",
+        "Start a test run",
+        "Compare the result with what you expected",
+        "Change one value and run again"
+      ],
+      "correct": 0,
+      "explanation": "Expect, run, compare, then change one value. Changing one value per run shows which change made the difference.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

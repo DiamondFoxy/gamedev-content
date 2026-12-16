@@ -8,7 +8,7 @@
     "goal": "Watch three people play, note where they hesitate, and fix the first unclear rule.",
     "why": "You know how your game works, so you can't see what's confusing. Playtesters show you.",
     "result": "Notes from three playtests and one fix you tested.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-place-actors.jpg",
     "difficulty": "Beginner",
     "minutes": 11,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "",
       "verified": true
     },
@@ -49,10 +49,21 @@
         ]
       ],
       "panel": "Build Profiles window",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/build-profiles.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/build-profiles.html",
+      "highlight": [
+        {
+          "label": "Build Profiles",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -65,10 +76,21 @@
         ]
       ],
       "panel": "Main toolbar Platforms menu",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/platforms-menu.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Platforms menu",
+          "box": [
+            16.25,
+            1.87,
+            12.34,
+            29.45
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -80,7 +102,7 @@
         ]
       ],
       "panel": "Export dialog",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-export-dialog.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/tutorials/export/exporting_projects.html"
@@ -123,22 +145,66 @@
         {
           "action": "Make a build testers can run.",
           "where": "File ▸ Build Profiles ▸ Build",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
+          "highlight": [
+            {
+              "label": "Build Profiles",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Watch three people play without helping.",
           "where": "Your notes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Fix the first unclear rule.",
           "where": "Inspector",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Run again.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         }
       ],
       "check": "Testers get further at the fixed spot.",
@@ -154,22 +220,84 @@
         {
           "action": "Package a build.",
           "where": "Platforms ▸ Windows ▸ Package Project",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/platforms-menu.jpg",
+          "highlight": [
+            {
+              "label": "Platforms menu",
+              "box": [
+                16.25,
+                1.87,
+                12.34,
+                29.45
+              ]
+            }
+          ]
         },
         {
           "action": "Watch three people play.",
           "where": "Your notes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         },
         {
           "action": "Fix the first unclear rule.",
           "where": "Blueprint editor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "Play again.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         }
       ],
       "check": "The fixed spot no longer causes hesitation.",

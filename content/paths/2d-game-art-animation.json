@@ -6,7 +6,7 @@
   "pro": true,
   "position": 4,
   "difficulty": "Intermediate",
-  "cover": "",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/animation.jpg",
   "lessons": [
     {
       "id": "2d-game-art-animation-1",

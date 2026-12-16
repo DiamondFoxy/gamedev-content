@@ -1,0 +1,520 @@
+{
+  "id": "puzzle-game-design-3-s2",
+  "kind": "tutorial",
+  "title": "Hint without spoiling: Test and improve",
+  "parent": "puzzle-game-design-3",
+  "order": 2,
+  "what": {
+    "goal": "Test your “add a hint that doesn't spoil” result and improve one thing.",
+    "why": "Testing straight after you build something shows whether it works the way you planned. Changing one value per run tells you exactly which change made it better.",
+    "result": "A tested add a hint that doesn't spoil result, plus one improvement you noted.",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+    "difficulty": "Intermediate",
+    "minutes": 7,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "Hint without spoiling: Add a hint that doesn't spoil"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Play",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Play"
+        ]
+      ],
+      "panel": "Create toolbar",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Play mode",
+      "breadcrumb": [
+        [
+          "Toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "General",
+          "Console"
+        ]
+      ],
+      "panel": "Toolbar, Game view and Console",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/GameView.html",
+      "highlight": [
+        {
+          "label": "Toolbar",
+          "box": [
+            0.04,
+            4.45,
+            99.92,
+            3.23
+          ]
+        },
+        {
+          "label": "Game view",
+          "box": [
+            18.83,
+            7.76,
+            57.42,
+            50.65
+          ]
+        },
+        {
+          "label": "Console",
+          "box": [
+            0.04,
+            60.78,
+            76.33,
+            34.12
+          ]
+        }
+      ]
+    },
+    "unreal": {
+      "available": true,
+      "name": "Play In Editor",
+      "breadcrumb": [
+        [
+          "Level Editor toolbar",
+          "Play"
+        ],
+        [
+          "Window",
+          "Output Log"
+        ]
+      ],
+      "panel": "Level Editor toolbar and Output Log",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/play-output-log.jpg",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/playing-and-simulating-in-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Level Editor toolbar",
+          "box": [
+            0,
+            5.03,
+            79.77,
+            3.59
+          ]
+        },
+        {
+          "label": "Output Log",
+          "box": [
+            0.39,
+            63.22,
+            98.83,
+            32.69
+          ]
+        }
+      ]
+    },
+    "godot": {
+      "available": true,
+      "name": "Run Current Scene",
+      "breadcrumb": [
+        [
+          "Run bar",
+          "Run Current Scene (F6)"
+        ],
+        [
+          "Bottom panel",
+          "Output"
+        ]
+      ],
+      "panel": "Run bar and Output panel",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-run-bar-and-output-panel.svg",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/getting_started/step_by_step/scripting_first_script.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The hint appears after 30 seconds, and never after the puzzle is solved.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Create ▸ Your project ▸ Play.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Create toolbar",
+          "image": "",
+          "see": "The hint appears after 30 seconds, and never after the puzzle is solved."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Node ▸ If ▸ Add node.",
+          "where": "Node ▸ If ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Create ▸ Your project ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The hint appears after 30 seconds, and never after the puzzle is solved.",
+      "mistakes": [
+        {
+          "problem": "The hint gives the answer.",
+          "fix": "Point at the object, not the action: name the switch, not \"push the box on it\"."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The hint label appears after 30 seconds unless you solved the room first.",
+          "where": "Your notes",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Start a test run with Toolbar ▸ Play.",
+          "where": "Toolbar ▸ Play",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "see": "The game runs and responds to input.",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Toolbar, Game view and Console",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "see": "The hint label appears after 30 seconds unless you solved the room first.",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            },
+            {
+              "label": "Game view",
+              "box": [
+                18.83,
+                7.76,
+                57.42,
+                50.65
+              ]
+            },
+            {
+              "label": "Console",
+              "box": [
+                0.04,
+                60.78,
+                76.33,
+                34.12
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script.",
+          "where": "Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
+          "highlight": [
+            {
+              "label": "Project window",
+              "box": [
+                0.04,
+                60.78,
+                76.33,
+                34.12
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Toolbar ▸ Play",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
+        }
+      ],
+      "check": "The hint label appears after 30 seconds unless you solved the room first.",
+      "mistakes": [
+        {
+          "problem": "The hint appears instantly.",
+          "fix": "Untick the label's GameObject in the Inspector so it starts hidden."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The hint shows after 30 seconds unless the puzzle was solved.",
+          "where": "Your notes",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Start a test run with Level Editor toolbar ▸ Play.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "see": "The game runs and responds to input.",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Level Editor toolbar and Output Log",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/play-output-log.jpg",
+          "see": "The hint shows after 30 seconds unless the puzzle was solved.",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            },
+            {
+              "label": "Output Log",
+              "box": [
+                0.39,
+                63.22,
+                98.83,
+                32.69
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Event Graph.",
+          "where": "Event Graph",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Level Editor toolbar ▸ Play",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
+        }
+      ],
+      "check": "The hint shows after 30 seconds unless the puzzle was solved.",
+      "mistakes": [
+        {
+          "problem": "The timer never clears.",
+          "fix": "Promote the timer's return value to a variable and clear that handle."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Write one sentence about what you expect to see: The Label appears after 30 seconds unless the puzzle was solved.",
+          "where": "Your notes",
+          "image": ""
+        },
+        {
+          "action": "Start a test run with Run bar ▸ Run Current Scene (F6).",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": "",
+          "see": "The game runs and responds to input."
+        },
+        {
+          "action": "Repeat the action from the previous task and watch the result.",
+          "where": "Run bar and Output panel",
+          "image": "",
+          "see": "The Label appears after 30 seconds unless the puzzle was solved."
+        },
+        {
+          "action": "Stop the run and change one value you set in the previous task, in Scene dock ▸ Right-click node ▸ Attach Script.",
+          "where": "Scene dock ▸ Right-click node ▸ Attach Script",
+          "image": ""
+        },
+        {
+          "action": "Run it again and write down what changed. Keep the version that plays better.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The Label appears after 30 seconds unless the puzzle was solved.",
+      "mistakes": [
+        {
+          "problem": "The hint repeats.",
+          "fix": "Tick One Shot so the Timer fires once."
+        },
+        {
+          "problem": "You changed several things at once and can’t tell which change helped.",
+          "fix": "Undo back to the working version and change one value per run."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "In Godot, what should you see when “add a hint that doesn't spoil” works?",
+      "options": [
+        "The hint repeats.",
+        "The Label appears after 30 seconds unless the puzzle was solved.",
+        "The camera orbits and stays behind walls."
+      ],
+      "correct": 1,
+      "explanation": "Expected result: The Label appears after 30 seconds unless the puzzle was solved.",
+      "review": 3
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you start a test run?",
+      "options": [
+        "Create ▸ Your project ▸ Play",
+        "Level Editor toolbar ▸ Play",
+        "Toolbar ▸ Play"
+      ],
+      "correct": 2,
+      "explanation": "Unity: Toolbar ▸ Play (Play mode).",
+      "review": 2
+    },
+    {
+      "type": "order",
+      "prompt": "Put the testing routine in order.",
+      "options": [
+        "Write what you expect to see",
+        "Start a test run",
+        "Compare the result with what you expected",
+        "Change one value and run again"
+      ],
+      "correct": 0,
+      "explanation": "Expect, run, compare, then change one value. Changing one value per run shows which change made the difference.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

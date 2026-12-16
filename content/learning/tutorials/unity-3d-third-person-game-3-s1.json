@@ -8,7 +8,7 @@
     "goal": "Make the player jump when you press Space, only when grounded.",
     "why": "A consistent jump is the base of 3D platforming. Grounded checks stop infinite jumps.",
     "result": "A 3D character that jumps a set height and can't jump in mid-air.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/play-output-log.jpg",
     "difficulty": "Intermediate",
     "minutes": 11,
     "reward": {
@@ -33,7 +33,7 @@
         ]
       ],
       "panel": "Node list and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-node-list-and-inspector.svg",
       "notes": "",
       "verified": true
     },
@@ -55,10 +55,21 @@
         ]
       ],
       "panel": "Code editor and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/CharacterController-isGrounded.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/CharacterController-isGrounded.html",
+      "highlight": [
+        {
+          "label": "Code editor",
+          "box": [
+            0,
+            7.18,
+            82.42,
+            71.84
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -76,9 +87,29 @@
         ]
       ],
       "panel": "Components and Details",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
       "notes": "",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Components",
+          "box": [
+            0,
+            8.76,
+            15.31,
+            26.72
+          ]
+        },
+        {
+          "label": "Details",
+          "box": [
+            75.08,
+            8.76,
+            24.92,
+            87.07
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -94,7 +125,7 @@
         ]
       ],
       "panel": "Script editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-script-editor.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/classes/class_characterbody3d.html"
@@ -132,22 +163,64 @@
         {
           "action": "Open ThirdPersonMove.",
           "where": "Project ▸ double-click script",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
+          "highlight": [
+            {
+              "label": "Project window",
+              "box": [
+                0.04,
+                60.78,
+                76.33,
+                34.12
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Add a jump.",
           "where": "Code editor",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
           "code": {
             "lang": "csharp",
             "text": "[SerializeField] float jumpHeight = 1.5f;\n// in Update, after the grounded check:\nif (controller.isGrounded && Keyboard.current.spaceKey.wasPressedThisFrame)\n    fall.y = Mathf.Sqrt(jumpHeight * -2f * Physics.gravity.y);"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         },
         {
           "action": "Play and press Space.",
           "where": "Toolbar ▸ Play",
-          "image": "",
-          "see": "The player jumps about 1.5 m."
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "see": "The player jumps about 1.5 m.",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         }
       ],
       "check": "The player jumps 1.5 m and only from the ground.",
@@ -163,17 +236,68 @@
         {
           "action": "Set Jump Z Velocity (e.g. 600).",
           "where": "Components ▸ Character Movement ▸ Jump Z Velocity",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
+          "highlight": [
+            {
+              "label": "Components",
+              "box": [
+                0,
+                8.76,
+                15.31,
+                26.72
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                75.08,
+                8.76,
+                24.92,
+                87.07
+              ]
+            }
+          ]
         },
         {
           "action": "Bind IA_Jump to Jump / Stop Jumping.",
           "where": "Event Graph ▸ Right-click ▸ Jump",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "Play.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         }
       ],
       "check": "The character jumps and can't double jump.",

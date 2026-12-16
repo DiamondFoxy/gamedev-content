@@ -8,7 +8,7 @@
     "goal": "A named block of code attached to a type or object.",
     "why": "Methods name a job so you can reuse and test it, keeping code readable.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Node list",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-node-list.svg",
       "notes": "Our editor has no custom methods. Closest alternative: group and name nodes clearly.",
       "verified": true
     },
@@ -48,9 +48,20 @@
         ]
       ],
       "panel": "Code editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
       "notes": "",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Code editor",
+          "box": [
+            0,
+            7.18,
+            82.42,
+            71.84
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -63,10 +74,30 @@
         ]
       ],
       "panel": "My Blueprint",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprint-functions-in-unreal-engine?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprint-functions-in-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "My Blueprint",
+          "box": [
+            0,
+            35.34,
+            15.31,
+            38.51
+          ]
+        },
+        {
+          "label": "Details",
+          "box": [
+            75.08,
+            8.76,
+            24.92,
+            87.07
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -77,7 +108,7 @@
         ]
       ],
       "panel": "Script editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-script-editor.svg",
       "notes": "",
       "verified": true
     }
@@ -114,17 +145,59 @@
         {
           "action": "Open a script.",
           "where": "Project ▸ double-click script",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
+          "highlight": [
+            {
+              "label": "Project window",
+              "box": [
+                0.04,
+                60.78,
+                76.33,
+                34.12
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Write a method.",
           "where": "Code editor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         },
         {
           "action": "Call it.",
           "where": "Code editor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         }
       ],
       "code": {
@@ -144,17 +217,77 @@
         {
           "action": "Add a function.",
           "where": "My Blueprint ▸ Functions ▸ +",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
+          "highlight": [
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                75.08,
+                8.76,
+                24.92,
+                87.07
+              ]
+            }
+          ]
         },
         {
           "action": "Add inputs and outputs.",
           "where": "Details panel ▸ Inputs / Outputs",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                79.88,
+                34.05,
+                20.12,
+                61.78
+              ]
+            }
+          ]
         },
         {
           "action": "Call it.",
           "where": "Event Graph",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         }
       ],
       "check": "The function runs.",

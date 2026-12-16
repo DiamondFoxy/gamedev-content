@@ -6,7 +6,7 @@
   "pro": true,
   "position": 18,
   "difficulty": "Intermediate",
-  "cover": "",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/project-settings-player.jpg",
   "lessons": [
     {
       "id": "building-a-game-dev-portfolio-1",

@@ -9,14 +9,14 @@
     {
       "title": "Try it",
       "text": "Create a 2D scene. Add a Sprite for the player, create a ground object, and give it a Collider.",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
       "code": "",
       "language": "plaintext"
     },
     {
       "title": "Review your result",
       "text": "Run the exercise for setting up your first 2d scene twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
       "code": "",
       "language": "plaintext"
     }

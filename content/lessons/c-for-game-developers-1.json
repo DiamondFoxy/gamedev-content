@@ -9,14 +9,14 @@
     {
       "title": "Try it",
       "text": "Use an int for score and a Boolean for whether the round ended.",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
       "code": "int score = 0;\nbool roundEnded = false;\nscore += 10;",
       "language": "csharp"
     },
     {
       "title": "Review your result",
       "text": "Run the exercise for variables and state twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
       "code": "",
       "language": "plaintext"
     }

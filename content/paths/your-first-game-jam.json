@@ -6,7 +6,7 @@
   "pro": false,
   "position": 10,
   "difficulty": "Beginner",
-  "cover": "",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/project-browser.jpg",
   "lessons": [
     {
       "id": "your-first-game-jam-1",

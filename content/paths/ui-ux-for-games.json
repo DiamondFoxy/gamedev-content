@@ -6,7 +6,7 @@
   "pro": true,
   "position": 16,
   "difficulty": "Intermediate",
-  "cover": "",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg",
   "lessons": [
     {
       "id": "ui-ux-for-games-1",

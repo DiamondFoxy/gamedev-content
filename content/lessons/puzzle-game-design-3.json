@@ -1,0 +1,34 @@
+{
+  "id": "puzzle-game-design-3",
+  "path_id": "puzzle-game-design",
+  "title": "Hint without spoiling",
+  "position": 2,
+  "duration": 18,
+  "pro": false,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Show a small hint after 30 seconds that points at the key object.",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for hint without spoiling twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Hint without spoiling”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

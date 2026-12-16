@@ -8,7 +8,7 @@
     "goal": "An Unreal object that can be placed in a level.",
     "why": "Everything you place in an Unreal level is an Actor, so knowing it helps you find, select and script any object.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/unreal/r1b-pick-actor.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -29,7 +29,7 @@
         ]
       ],
       "panel": "Assets panel",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-assets-panel.svg",
       "notes": "Our editor has no Actor class. Closest alternative: assets placed in the scene.",
       "verified": true
     },
@@ -44,9 +44,29 @@
         ]
       ],
       "panel": "Hierarchy",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
       "notes": "",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Hierarchy",
+          "box": [
+            0.04,
+            7.76,
+            18.79,
+            50.65
+          ]
+        },
+        {
+          "label": "Inspector",
+          "box": [
+            76.41,
+            7.76,
+            23.48,
+            87.21
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -61,10 +81,30 @@
         ]
       ],
       "panel": "Place Actors and Outliner",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-place-actors.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/actors-in-unreal-engine?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/actors-in-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Place Actors",
+          "box": [
+            0,
+            8.91,
+            18.44,
+            56.47
+          ]
+        },
+        {
+          "label": "Details",
+          "box": [
+            79.88,
+            34.05,
+            20.12,
+            61.78
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -76,7 +116,7 @@
         ]
       ],
       "panel": "Scene dock",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-scene-dock.svg",
       "notes": "",
       "verified": true
     }
@@ -113,17 +153,59 @@
         {
           "action": "Right-click the Hierarchy and choose Create Empty.",
           "where": "Hierarchy ▸ Right-click ▸ Create Empty",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Hierarchy",
+              "box": [
+                0.04,
+                7.76,
+                18.79,
+                50.65
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Add components to give it behaviour.",
           "where": "Inspector ▸ Add Component",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Press Play.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         }
       ],
       "code": {
@@ -143,22 +225,93 @@
         {
           "action": "Open Place Actors.",
           "where": "Quickly Add to the Project ▸ Place Actors",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-place-actors.jpg",
+          "highlight": [
+            {
+              "label": "Place Actors",
+              "box": [
+                0,
+                8.91,
+                18.44,
+                56.47
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                79.88,
+                34.05,
+                20.12,
+                61.78
+              ]
+            }
+          ]
         },
         {
           "action": "Drag a Cube into the level.",
           "where": "Place Actors ▸ Shapes ▸ Cube",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-place-actors.jpg",
+          "highlight": [
+            {
+              "label": "Place Actors",
+              "box": [
+                0,
+                8.91,
+                18.44,
+                56.47
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                79.88,
+                34.05,
+                20.12,
+                61.78
+              ]
+            }
+          ]
         },
         {
           "action": "Find it in the Outliner.",
           "where": "Outliner",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         },
         {
           "action": "Press Play.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         }
       ],
       "code": {

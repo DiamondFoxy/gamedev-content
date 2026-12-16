@@ -8,7 +8,7 @@
     "goal": "A record of contributors and sources.",
     "why": "Credits thank contributors and respect asset licences, which many licences require.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Node list",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-node-list.svg",
       "notes": "",
       "verified": true
     },
@@ -47,9 +47,29 @@
         ]
       ],
       "panel": "Hierarchy",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
       "notes": "Unity has no dedicated tool for this design idea. Closest alternative: a scene with UI text.",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Hierarchy",
+          "box": [
+            0.04,
+            7.76,
+            18.79,
+            50.65
+          ]
+        },
+        {
+          "label": "Inspector",
+          "box": [
+            76.41,
+            7.76,
+            23.48,
+            87.21
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": false,
@@ -63,9 +83,20 @@
         ]
       ],
       "panel": "Content Browser",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
       "notes": "Unreal has no dedicated tool for this design idea. Closest alternative: a Widget Blueprint.",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Content Browser",
+          "box": [
+            0,
+            65.52,
+            79.77,
+            30.32
+          ]
+        }
+      ]
     },
     "godot": {
       "available": false,
@@ -78,7 +109,7 @@
         ]
       ],
       "panel": "Scene dock",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-scene-dock.svg",
       "notes": "Godot has no dedicated tool for this design idea. Closest alternative: a scene with a RichTextLabel.",
       "verified": true
     }
@@ -115,17 +146,59 @@
         {
           "action": "Create a Credits scene.",
           "where": "File ▸ New Scene",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Add a TextMeshPro text with the credits.",
           "where": "Hierarchy ▸ Right-click ▸ UI ▸ Text - TextMeshPro",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Hierarchy",
+              "box": [
+                0.04,
+                7.76,
+                18.79,
+                50.65
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Link it from the menu.",
           "where": "Code editor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         }
       ],
       "code": {
@@ -145,17 +218,50 @@
         {
           "action": "Create a Credits widget.",
           "where": "Content Browser ▸ Add ▸ User Interface ▸ Widget Blueprint",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg",
+          "highlight": [
+            {
+              "label": "Widget Blueprint Designer",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Add a Scroll Box with Text.",
           "where": "Widget Designer ▸ Palette",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg",
+          "highlight": [
+            {
+              "label": "Widget Blueprint Designer",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Open it from the menu.",
           "where": "Event Graph ▸ Create Widget",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg",
+          "highlight": [
+            {
+              "label": "Widget Blueprint Designer",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         }
       ],
       "check": "Credits show.",

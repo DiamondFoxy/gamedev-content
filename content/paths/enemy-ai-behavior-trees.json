@@ -6,7 +6,7 @@
   "pro": true,
   "position": 13,
   "difficulty": "Intermediate",
-  "cover": "",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/behavior-tree.jpg",
   "lessons": [
     {
       "id": "enemy-ai-behavior-trees-1",

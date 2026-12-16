@@ -8,7 +8,7 @@
     "goal": "Unreal's visual scripting asset.",
     "why": "Blueprints let you script gameplay without C++, so you can build interactions quickly in Unreal.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/unreal/r1c-bp-crate.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Node list and graph",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-node-list-and-graph.svg",
       "notes": "Our node graph is the closest equivalent to Blueprints.",
       "verified": true
     },
@@ -48,9 +48,29 @@
         ]
       ],
       "panel": "Project window",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Project window",
+          "box": [
+            0.04,
+            60.78,
+            76.33,
+            34.12
+          ]
+        },
+        {
+          "label": "Inspector",
+          "box": [
+            76.41,
+            7.76,
+            23.48,
+            87.21
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -63,7 +83,7 @@
         ]
       ],
       "panel": "Content Browser",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/unreal/r1c-bp-crate.jpg",
       "notes": "",
       "verified": true,
       "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprints-visual-scripting-in-unreal-engine?application_version=5.4"
@@ -79,7 +99,7 @@
         ]
       ],
       "panel": "Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-inspector.svg",
       "notes": "Godot 4 has no general visual scripting. Closest alternative: GDScript (VisualShader exists only for shaders).",
       "verified": true
     }
@@ -116,17 +136,59 @@
         {
           "action": "Create a Script Graph.",
           "where": "Project ▸ Right-click ▸ Create ▸ Visual Scripting ▸ Script Graph",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
+          "highlight": [
+            {
+              "label": "Project window",
+              "box": [
+                0.04,
+                60.78,
+                76.33,
+                34.12
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Add a Script Machine to an object and assign it.",
           "where": "Inspector ▸ Add Component ▸ Script Machine",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Press Play.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         }
       ],
       "check": "The graph runs in Play mode.",
@@ -142,22 +204,53 @@
         {
           "action": "Add a Blueprint Class.",
           "where": "Content Browser ▸ Add ▸ Blueprint Class",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/unreal/r1-add-blueprint-class.jpg",
+          "caption": [
+            "Click + Add in the Content Browser.",
+            "Choose Blueprint Class."
+          ]
         },
         {
           "action": "Pick Actor.",
           "where": "Pick Parent Class ▸ Actor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/unreal/r1b-pick-actor.jpg",
+          "caption": [
+            "Pick a parent class. Actor is the most common: an object you can place in a level."
+          ]
         },
         {
           "action": "Open it and add nodes to the Event Graph.",
           "where": "Blueprint editor ▸ Event Graph",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "Compile and Play.",
           "where": "Blueprint toolbar ▸ Compile",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/unreal/r4-compiled.jpg",
+          "caption": [
+            "Click Compile. A green check means Good to go. Press Ctrl+S to save.",
+            "The orange box lines show the collision wrapping the cube."
+          ]
         }
       ],
       "code": {
@@ -170,7 +263,12 @@
           "problem": "Changes ignored.",
           "fix": "Compile and Save."
         }
-      ]
+      ],
+      "video": {
+        "src": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/video/unreal-crate-blocks.mp4",
+        "poster": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/video/unreal-crate-blocks.jpg",
+        "caption": "The Third Person character walks straight at BP_Crate, stops at its Box Collision (BlockAll), then jumps against it. Nothing passes through."
+      }
     },
     "godot": {
       "steps": [

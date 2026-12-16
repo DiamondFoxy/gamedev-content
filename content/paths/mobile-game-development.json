@@ -6,7 +6,7 @@
   "pro": true,
   "position": 15,
   "difficulty": "Intermediate",
-  "cover": "",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/device-simulator.jpg",
   "lessons": [
     {
       "id": "mobile-game-development-1",

@@ -8,7 +8,7 @@
     "goal": "A program that determines rendering output.",
     "why": "Shaders decide how surfaces look, enabling water, glow and stylised effects.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/shader-graph.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -29,7 +29,7 @@
         ]
       ],
       "panel": "Assets",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-assets.svg",
       "notes": "Our editor has no shaders. Closest alternative: recoloured assets.",
       "verified": true
     },
@@ -47,9 +47,29 @@
         ]
       ],
       "panel": "Project window",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Project window",
+          "box": [
+            0.04,
+            60.78,
+            76.33,
+            34.12
+          ]
+        },
+        {
+          "label": "Inspector",
+          "box": [
+            76.41,
+            7.76,
+            23.48,
+            87.21
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -62,10 +82,21 @@
         ]
       ],
       "panel": "Content Browser",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-materials?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-materials?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Content Browser",
+          "box": [
+            0,
+            65.52,
+            79.77,
+            30.32
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -78,7 +109,7 @@
         ]
       ],
       "panel": "Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-inspector.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/tutorials/shaders/introduction_to_shaders.html"
@@ -116,17 +147,59 @@
         {
           "action": "Create a Shader Graph.",
           "where": "Project ▸ Right-click ▸ Create ▸ Shader Graph",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/shader-graph.jpg",
+          "highlight": [
+            {
+              "label": "Shader Graph",
+              "box": [
+                18.83,
+                7.76,
+                57.42,
+                50.65
+              ]
+            }
+          ]
         },
         {
           "action": "Edit nodes and Save Asset.",
           "where": "Shader Graph",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/shader-graph.jpg",
+          "highlight": [
+            {
+              "label": "Shader Graph",
+              "box": [
+                18.83,
+                7.76,
+                57.42,
+                50.65
+              ]
+            }
+          ]
         },
         {
           "action": "Make a material from it.",
           "where": "Project ▸ Right-click ▸ Create ▸ Material",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
+          "highlight": [
+            {
+              "label": "Project window",
+              "box": [
+                0.04,
+                60.78,
+                76.33,
+                34.12
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         }
       ],
       "check": "The material uses your shader.",
@@ -142,17 +215,50 @@
         {
           "action": "Create a Material.",
           "where": "Content Browser ▸ Add ▸ Material",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/material-editor.jpg",
+          "highlight": [
+            {
+              "label": "Material Editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Edit the graph.",
           "where": "Material Editor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/material-editor.jpg",
+          "highlight": [
+            {
+              "label": "Material Editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Apply and assign.",
           "where": "Details panel ▸ Materials",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/material-editor.jpg",
+          "highlight": [
+            {
+              "label": "Material Editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         }
       ],
       "check": "The surface changes.",

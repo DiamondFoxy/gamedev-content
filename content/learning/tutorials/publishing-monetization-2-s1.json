@@ -8,7 +8,7 @@
     "goal": "Make a release checklist with a date, a build version, and test steps.",
     "why": "Releases fail on small things: a wrong version, a missing file. A checklist catches them.",
     "result": "A dated checklist and a versioned build you tested from a clean install.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
     "difficulty": "Intermediate",
     "minutes": 9,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "",
       "verified": true
     },
@@ -51,9 +51,20 @@
         ]
       ],
       "panel": "Project Settings and Build Profiles",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Build Profiles",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -71,9 +82,20 @@
         ]
       ],
       "panel": "Platforms menu",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/platforms-menu.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Platforms menu",
+          "box": [
+            16.25,
+            1.87,
+            12.34,
+            29.45
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -92,7 +114,7 @@
         ]
       ],
       "panel": "Export dialog",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-export-dialog.svg",
       "notes": "",
       "verified": false
     }
@@ -129,17 +151,50 @@
         {
           "action": "Set the Version (e.g. 1.0.0).",
           "where": "Edit ▸ Project Settings ▸ Player ▸ Version",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/project-settings-player.jpg",
+          "highlight": [
+            {
+              "label": "Project Settings ▸ Player",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Build the release.",
           "where": "File ▸ Build Profiles ▸ Build",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
+          "highlight": [
+            {
+              "label": "Build Profiles",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Install it on a clean machine and test.",
           "where": "Your checklist",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         }
       ],
       "code": {
@@ -159,17 +214,50 @@
         {
           "action": "Set Project Version.",
           "where": "Edit ▸ Project Settings ▸ Project ▸ Description ▸ Project Version",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/project-settings.jpg",
+          "highlight": [
+            {
+              "label": "Project Settings",
+              "box": [
+                17.38,
+                17.24,
+                64.77,
+                61.06
+              ]
+            }
+          ]
         },
         {
           "action": "Choose Shipping configuration.",
           "where": "Platforms ▸ Windows ▸ Shipping",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/platforms-menu.jpg",
+          "highlight": [
+            {
+              "label": "Platforms menu",
+              "box": [
+                16.25,
+                1.87,
+                12.34,
+                29.45
+              ]
+            }
+          ]
         },
         {
           "action": "Package and test on a clean machine.",
           "where": "Platforms ▸ Windows ▸ Package Project",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/platforms-menu.jpg",
+          "highlight": [
+            {
+              "label": "Platforms menu",
+              "box": [
+                16.25,
+                1.87,
+                12.34,
+                29.45
+              ]
+            }
+          ]
         }
       ],
       "check": "A Shipping build with the right version runs.",

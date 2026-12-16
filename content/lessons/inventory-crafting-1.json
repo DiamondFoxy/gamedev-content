@@ -1,0 +1,34 @@
+{
+  "id": "inventory-crafting-1",
+  "path_id": "inventory-crafting",
+  "title": "Items as data",
+  "position": 0,
+  "duration": 12,
+  "pro": false,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Create Wood, Stone and Torch item assets with names, icons and stack sizes.",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for items as data twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Items as data”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

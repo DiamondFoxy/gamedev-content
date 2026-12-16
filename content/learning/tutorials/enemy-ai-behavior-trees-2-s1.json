@@ -8,7 +8,7 @@
     "goal": "Store the player's last known location so the enemy searches there after losing sight.",
     "why": "A blackboard is the AI's memory. Remembering the last sighting makes enemies feel smart, not psychic.",
     "result": "An enemy that walks to where it last saw you before giving up.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/behavior-tree.jpg",
     "difficulty": "Intermediate",
     "minutes": 9,
     "reward": {
@@ -33,7 +33,7 @@
         ]
       ],
       "panel": "Node list",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-node-list.svg",
       "notes": "",
       "verified": true
     },
@@ -50,9 +50,20 @@
         ]
       ],
       "panel": "Code editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
       "notes": "Unity has no built-in blackboard; a field (or the Behavior package's Blackboard) does the job.",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Code editor",
+          "box": [
+            0,
+            7.18,
+            82.42,
+            71.84
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -70,10 +81,21 @@
         ]
       ],
       "panel": "Blackboard editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blackboard.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---user-guide?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---user-guide?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Blackboard editor",
+          "box": [
+            0,
+            2.87,
+            100,
+            93.03
+          ]
+        }
+      ]
     },
     "godot": {
       "available": false,
@@ -84,7 +106,7 @@
         ]
       ],
       "panel": "Script editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-script-editor.svg",
       "notes": "Godot has no built-in blackboard. Closest alternative: a variable in the enemy script or a shared Dictionary.",
       "verified": true
     }
@@ -121,16 +143,38 @@
         {
           "action": "Add a lastSeen field.",
           "where": "Code editor",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
           "code": {
             "lang": "csharp",
             "text": "Vector3? lastSeen;\n\nvoid Update()\n{\n    if (CanSee(player)) lastSeen = player.position;\n    else if (lastSeen.HasValue)\n    {\n        agent.SetDestination(lastSeen.Value);\n        if (agent.remainingDistance < 0.5f) lastSeen = null;\n    }\n}"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         },
         {
           "action": "Play, break line of sight and watch.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         }
       ],
       "check": "The enemy goes to your last position, then stops searching.",
@@ -146,26 +190,70 @@
         {
           "action": "Add a Vector key LastKnownLocation.",
           "where": "Blackboard editor ▸ New Key ▸ Vector",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blackboard.jpg",
+          "highlight": [
+            {
+              "label": "Blackboard editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Set it when the player is seen.",
           "where": "AI Controller ▸ Event Graph",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/ai-controller.jpg",
           "code": {
             "lang": "blueprint",
             "text": "On Target Perception Updated (Successfully Sensed)\n  → Get Blackboard → Set Value as Vector (LastKnownLocation, Stimulus Location)"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Components and Details",
+              "box": [
+                0,
+                8.76,
+                100,
+                87.07
+              ]
+            }
+          ]
         },
         {
           "action": "Add a Move To task using LastKnownLocation.",
           "where": "Behavior Tree ▸ Tasks ▸ Move To",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/behavior-tree.jpg",
+          "highlight": [
+            {
+              "label": "Behavior Tree editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Play.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         }
       ],
       "check": "The enemy moves to your last known location.",

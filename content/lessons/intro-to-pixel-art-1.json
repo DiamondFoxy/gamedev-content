@@ -9,14 +9,14 @@
     {
       "title": "Try it",
       "text": "Draw a 16 by 16 character using one color and check it at native size.",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-import.jpg",
       "code": "",
       "language": "plaintext"
     },
     {
       "title": "Review your result",
       "text": "Run the exercise for silhouette first twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
       "code": "",
       "language": "plaintext"
     }

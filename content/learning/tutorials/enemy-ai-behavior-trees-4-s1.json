@@ -8,7 +8,7 @@
     "goal": "Give the enemy a sight range and angle, and tune them so sneaking feels fair.",
     "why": "Perception decides when the enemy notices you. Fair, readable values make stealth fun.",
     "result": "An enemy that sees you only inside a cone in front of it.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/behavior-tree.jpg",
     "difficulty": "Intermediate",
     "minutes": 13,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "Our editor has no perception. Closest alternative: use On Collision with a larger collider as a simple detection zone.",
       "verified": true
     },
@@ -48,9 +48,20 @@
         ]
       ],
       "panel": "Code editor and Scene view Gizmos",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
       "notes": "",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Code editor",
+          "box": [
+            0,
+            7.18,
+            82.42,
+            71.84
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -70,10 +81,21 @@
         ]
       ],
       "panel": "AI Controller Components and Details",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/ai-controller.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/ai-perception-in-unreal-engine?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/ai-perception-in-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Components and Details",
+          "box": [
+            0,
+            8.76,
+            100,
+            87.07
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -86,7 +108,7 @@
         ]
       ],
       "panel": "Scene dock and Script editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-scene-dock-and-script-editor.svg",
       "notes": "",
       "verified": true
     }
@@ -123,21 +145,63 @@
         {
           "action": "Check distance and angle.",
           "where": "Code editor",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
           "code": {
             "lang": "csharp",
             "text": "[SerializeField] float range = 10, angle = 60;\nbool CanSee(Transform t)\n{\n    Vector3 to = t.position - transform.position;\n    return to.magnitude < range\n        && Vector3.Angle(transform.forward, to) < angle / 2\n        && !Physics.Linecast(transform.position, t.position, obstacles);\n}"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         },
         {
           "action": "Draw the cone with OnDrawGizmos.",
           "where": "Scene view ▸ Gizmos",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-ground.jpg",
+          "highlight": [
+            {
+              "label": "Hierarchy",
+              "box": [
+                0.04,
+                7.76,
+                18.79,
+                50.65
+              ]
+            },
+            {
+              "label": "Scene view",
+              "box": [
+                18.91,
+                7.76,
+                57.42,
+                50.65
+              ]
+            }
+          ]
         },
         {
           "action": "Play and sneak around it.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         }
       ],
       "check": "The enemy notices you only inside its cone with clear line of sight.",
@@ -153,17 +217,68 @@
         {
           "action": "Add an AIPerception component to the AI Controller.",
           "where": "Components ▸ Add ▸ AIPerception",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
+          "highlight": [
+            {
+              "label": "Components",
+              "box": [
+                0,
+                8.76,
+                15.31,
+                26.72
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                75.08,
+                8.76,
+                24.92,
+                87.07
+              ]
+            }
+          ]
         },
         {
           "action": "Add AI Sight config; set Sight Radius and Peripheral Vision Half Angle.",
           "where": "Details panel ▸ AI Perception ▸ Senses Config",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                79.88,
+                34.05,
+                20.12,
+                61.78
+              ]
+            }
+          ]
         },
         {
           "action": "Show perception debug: press ' then 4 during Play.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         }
       ],
       "check": "The enemy senses you only within the cone.",

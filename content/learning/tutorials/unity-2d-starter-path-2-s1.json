@@ -8,7 +8,7 @@
     "goal": "Make the player move left and right with the keyboard using a physics body.",
     "why": "Moving through the physics body keeps collisions working. Reading input every frame and applying it in the physics step gives smooth, fair movement.",
     "result": "A player that walks left and right with A/D or the arrow keys and still falls with gravity.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
     "difficulty": "Beginner",
     "minutes": 9,
     "reward": {
@@ -40,7 +40,7 @@
         ]
       ],
       "panel": "Node list, Inspector and graph",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-node-list-inspector-and-graph.svg",
       "notes": "",
       "verified": true
     },
@@ -62,10 +62,30 @@
         ]
       ],
       "panel": "Inspector and Project window",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Rigidbody2D-linearVelocity.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Rigidbody2D-linearVelocity.html",
+      "highlight": [
+        {
+          "label": "Project window",
+          "box": [
+            0.04,
+            60.78,
+            76.33,
+            34.12
+          ]
+        },
+        {
+          "label": "Inspector",
+          "box": [
+            76.41,
+            7.76,
+            23.48,
+            87.21
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -83,10 +103,30 @@
         ]
       ],
       "panel": "Content Browser, Components and Details",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-character-movement?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-character-movement?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Components",
+          "box": [
+            0,
+            8.76,
+            15.31,
+            26.72
+          ]
+        },
+        {
+          "label": "Details",
+          "box": [
+            75.08,
+            8.76,
+            24.92,
+            87.07
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -104,7 +144,7 @@
         ]
       ],
       "panel": "Scene dock and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-scene-dock-and-inspector.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/classes/class_characterbody2d.html"
@@ -157,27 +197,89 @@
         {
           "action": "Select Player and check it has a Rigidbody 2D. Tick Constraints ▸ Freeze Rotation Z.",
           "where": "Inspector ▸ Rigidbody 2D ▸ Constraints",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Create a script named PlayerMove.",
           "where": "Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
           "code": {
             "lang": "csharp",
             "text": "using UnityEngine;\nusing UnityEngine.InputSystem;\n\npublic class PlayerMove : MonoBehaviour\n{\n    [SerializeField] float speed = 5f;\n    Rigidbody2D body;\n    float input;\n\n    void Awake() => body = GetComponent<Rigidbody2D>();\n\n    void Update()\n    {\n        var keys = Keyboard.current;\n        input = (keys.dKey.isPressed || keys.rightArrowKey.isPressed ? 1 : 0)\n              - (keys.aKey.isPressed || keys.leftArrowKey.isPressed ? 1 : 0);\n    }\n\n    void FixedUpdate()\n    {\n        // Keep the vertical speed so gravity still works.\n        body.linearVelocity = new Vector2(input * speed, body.linearVelocity.y);\n    }\n}"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Project window",
+              "box": [
+                0.04,
+                60.78,
+                76.33,
+                34.12
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Drag the script onto Player.",
           "where": "Hierarchy ▸ Player ▸ Inspector",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Hierarchy",
+              "box": [
+                0.04,
+                7.76,
+                18.79,
+                50.65
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Press Play and use A/D.",
           "where": "Toolbar ▸ Play",
-          "image": "",
-          "see": "The player slides left and right and still falls."
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "see": "The player slides left and right and still falls.",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         }
       ],
       "check": "The player moves with A/D and still falls with gravity.",
@@ -197,26 +299,97 @@
         {
           "action": "Create a Character Blueprint named BP_Player.",
           "where": "Content Browser ▸ Add ▸ Blueprint Class ▸ Character",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            }
+          ]
         },
         {
           "action": "Select Character Movement and set Max Walk Speed to 500.",
           "where": "Components ▸ Character Movement ▸ Details",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
+          "highlight": [
+            {
+              "label": "Components",
+              "box": [
+                0,
+                8.76,
+                15.31,
+                26.72
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                75.08,
+                8.76,
+                24.92,
+                87.07
+              ]
+            }
+          ]
         },
         {
           "action": "In the Event Graph, use the IA_Move action to call Add Movement Input.",
           "where": "My Blueprint ▸ Event Graph",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
           "code": {
             "lang": "blueprint",
             "text": "EnhancedInputAction IA_Move (Triggered)\n  → Add Movement Input (World Direction = Get Actor Right Vector, Scale = Action Value X)"
-          }
+          },
+          "highlight": [
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                75.08,
+                8.76,
+                24.92,
+                87.07
+              ]
+            }
+          ]
         },
         {
           "action": "Set BP_Player as Default Pawn Class and press Play.",
           "where": "World Settings ▸ GameMode Override ▸ Default Pawn Class",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         }
       ],
       "check": "The character walks left and right with your move keys.",

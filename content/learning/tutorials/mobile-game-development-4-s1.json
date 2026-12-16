@@ -8,7 +8,7 @@
     "goal": "Pause the game and save when the app goes to the background.",
     "why": "Phones interrupt apps with calls and app switches. Pausing and saving prevents lost progress.",
     "result": "A game that pauses and saves on background, and resumes paused.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/device-simulator.jpg",
     "difficulty": "Intermediate",
     "minutes": 13,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "Our editor has no lifecycle events. Closest alternative: keep levels short so an interruption loses little progress.",
       "verified": true
     },
@@ -48,10 +48,21 @@
         ]
       ],
       "panel": "Code editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/MonoBehaviour.OnApplicationPause.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/MonoBehaviour.OnApplicationPause.html",
+      "highlight": [
+        {
+          "label": "Code editor",
+          "box": [
+            0,
+            7.18,
+            82.42,
+            71.84
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -69,9 +80,29 @@
         ]
       ],
       "panel": "Components and Details",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Components",
+          "box": [
+            0,
+            8.76,
+            15.31,
+            26.72
+          ]
+        },
+        {
+          "label": "Details",
+          "box": [
+            75.08,
+            8.76,
+            24.92,
+            87.07
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -82,7 +113,7 @@
         ]
       ],
       "panel": "Script editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-script-editor.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/classes/class_mainloop.html"
@@ -120,21 +151,54 @@
         {
           "action": "Handle pause.",
           "where": "Code editor",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
           "code": {
             "lang": "csharp",
             "text": "void OnApplicationPause(bool paused)\n{\n    if (!paused) return;\n    Time.timeScale = 0;\n    PlayerPrefs.SetInt(\"score\", score);\n    PlayerPrefs.Save();\n}"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         },
         {
           "action": "Build to a phone.",
           "where": "File ▸ Build Profiles ▸ Build And Run",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
+          "highlight": [
+            {
+              "label": "Build Profiles",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Switch apps, come back, check it's paused and saved.",
           "where": "Phone",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         }
       ],
       "check": "Progress is saved and the game is paused on return.",
@@ -150,21 +214,72 @@
         {
           "action": "Add an Application Lifecycle component to the Game Mode or Player Controller.",
           "where": "Components ▸ Add ▸ Application Lifecycle",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
+          "highlight": [
+            {
+              "label": "Components",
+              "box": [
+                0,
+                8.76,
+                15.31,
+                26.72
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                75.08,
+                8.76,
+                24.92,
+                87.07
+              ]
+            }
+          ]
         },
         {
           "action": "Bind Application Will Deactivate to pause and save.",
           "where": "Details panel ▸ Events",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
           "code": {
             "lang": "blueprint",
             "text": "Application Will Deactivate → Set Game Paused (true) → Save Game to Slot"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                79.88,
+                34.05,
+                20.12,
+                61.78
+              ]
+            }
+          ]
         },
         {
           "action": "Test on device.",
           "where": "Platforms ▸ Android ▸ Package Project",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/platforms-menu.jpg",
+          "highlight": [
+            {
+              "label": "Platforms menu",
+              "box": [
+                16.25,
+                1.87,
+                12.34,
+                29.45
+              ]
+            }
+          ]
         }
       ],
       "check": "The game pauses and saves on background.",

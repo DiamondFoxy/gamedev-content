@@ -8,7 +8,7 @@
     "goal": "Plan the key poses of a jump (anticipation, take-off, peak, landing) and set them as keyframes.",
     "why": "Keyframes are the poses that tell the story. Getting them right first makes the in-betweens easy.",
     "result": "A four-key jump animation that plays in the engine.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/animation.jpg",
     "difficulty": "Intermediate",
     "minutes": 9,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Assets panel",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-assets-panel.svg",
       "notes": "Our editor has no keyframe timeline. Closest alternative: draw the four key poses on paper and test the timing by changing Jump height.",
       "verified": true
     },
@@ -50,10 +50,21 @@
         ]
       ],
       "panel": "Animation window",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/animation.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/AnimationEditorGuide.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/AnimationEditorGuide.html",
+      "highlight": [
+        {
+          "label": "Animation",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -70,10 +81,21 @@
         ]
       ],
       "panel": "Flipbook editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/flipbook-editor.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/paper-2d-flipbooks-in-unreal-engine?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/paper-2d-flipbooks-in-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Flipbook editor",
+          "box": [
+            0,
+            2.87,
+            100,
+            93.03
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -91,7 +113,7 @@
         ]
       ],
       "panel": "Animation panel",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-animation-panel.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/tutorials/animation/introduction.html"
@@ -129,22 +151,66 @@
         {
           "action": "Select the player and open the Animation window.",
           "where": "Window ▸ Animation ▸ Animation",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/animation.jpg",
+          "highlight": [
+            {
+              "label": "Animation",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Click Create and save Jump.anim.",
           "where": "Animation window ▸ Create",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/animation.jpg",
+          "highlight": [
+            {
+              "label": "Animation",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Press Record, then set a sprite or transform at 0, 0.1, 0.3 and 0.5 s.",
           "where": "Animation window ▸ Record",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/animation.jpg",
+          "highlight": [
+            {
+              "label": "Animation",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Press Play in the Animation window.",
           "where": "Animation window ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/animation.jpg",
+          "highlight": [
+            {
+              "label": "Animation",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         }
       ],
       "check": "The four poses play in order.",
@@ -160,17 +226,50 @@
         {
           "action": "Select the four pose sprites and create a Flipbook.",
           "where": "Content Browser ▸ Right-click sprites ▸ Create Flipbook",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/flipbook-editor.jpg",
+          "highlight": [
+            {
+              "label": "Flipbook editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Set Frames Run per keyframe for timing.",
           "where": "Flipbook editor ▸ Details ▸ Keyframes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/flipbook-editor.jpg",
+          "highlight": [
+            {
+              "label": "Flipbook editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Preview in the Flipbook editor.",
           "where": "Flipbook editor ▸ Viewport",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/flipbook-editor.jpg",
+          "highlight": [
+            {
+              "label": "Flipbook editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         }
       ],
       "check": "The jump plays with clear key poses.",

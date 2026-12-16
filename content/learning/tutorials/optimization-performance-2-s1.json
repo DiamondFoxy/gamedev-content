@@ -8,7 +8,7 @@
     "goal": "Use the profiler to decide whether the CPU or the GPU is limiting the frame rate.",
     "why": "Optimising the wrong side wastes time. Find the real bottleneck first.",
     "result": "A note saying CPU- or GPU-bound, with the top cost named.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/profiler.jpg",
     "difficulty": "Intermediate",
     "minutes": 9,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "Our editor has no profiler. Closest alternative: remove half the objects and see if the game runs smoother.",
       "verified": true
     },
@@ -51,9 +51,20 @@
         ]
       ],
       "panel": "Profiler window",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/profiler.jpg",
       "notes": "",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Profiler",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -71,9 +82,29 @@
         ]
       ],
       "panel": "Console",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Level viewport",
+          "box": [
+            0,
+            8.91,
+            79.77,
+            56.47
+          ]
+        },
+        {
+          "label": "Console (Cmd)",
+          "box": [
+            12.42,
+            95.98,
+            19.69,
+            3.02
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -86,7 +117,7 @@
         ]
       ],
       "panel": "Debugger panel",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-debugger-panel.svg",
       "notes": "",
       "verified": true
     }
@@ -123,17 +154,50 @@
         {
           "action": "Record a slow moment.",
           "where": "Window ▸ Analysis ▸ Profiler",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/profiler.jpg",
+          "highlight": [
+            {
+              "label": "Profiler",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Click a slow frame; sort Hierarchy by Total.",
           "where": "Profiler ▸ CPU Usage ▸ Hierarchy",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/profiler.jpg",
+          "highlight": [
+            {
+              "label": "Profiler",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "If Gfx.WaitForPresent dominates, you are GPU-bound.",
           "where": "Profiler ▸ CPU Usage",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/profiler.jpg",
+          "highlight": [
+            {
+              "label": "Profiler",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         }
       ],
       "check": "You can name the top cost and the bound side.",
@@ -149,17 +213,77 @@
         {
           "action": "Run stat unit and compare Game, Draw and GPU.",
           "where": "Console (`) ▸ stat unit",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Console (Cmd)",
+              "box": [
+                12.42,
+                95.98,
+                19.69,
+                3.02
+              ]
+            }
+          ]
         },
         {
           "action": "If GPU is highest, run ProfileGPU.",
           "where": "Console (`) ▸ ProfileGPU",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Console (Cmd)",
+              "box": [
+                12.42,
+                95.98,
+                19.69,
+                3.02
+              ]
+            }
+          ]
         },
         {
           "action": "Note the top pass or function.",
           "where": "GPU Visualizer",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         }
       ],
       "check": "You know which side limits the frame.",

@@ -8,7 +8,7 @@
     "goal": "Play your animation in the real game and fix one timing or scale problem.",
     "why": "Art that looks good in an art tool can feel wrong in motion. Reviewing it in the game shows its real speed, size and lighting.",
     "result": "An animation that plays at the right speed and size in the game, with one fix noted.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/animation.jpg",
     "difficulty": "Intermediate",
     "minutes": 13,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Create toolbar and scene preview",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar-and-scene-preview.svg",
       "notes": "",
       "verified": true
     },
@@ -50,10 +50,21 @@
         ]
       ],
       "panel": "Animator and Animation windows",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/animator.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/AnimatorControllers.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/AnimatorControllers.html",
+      "highlight": [
+        {
+          "label": "Animator",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -69,9 +80,20 @@
         ]
       ],
       "panel": "Flipbook editor Details",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/flipbook-editor.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Flipbook editor",
+          "box": [
+            0,
+            2.87,
+            100,
+            93.03
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -84,7 +106,7 @@
         ]
       ],
       "panel": "SpriteFrames panel",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-spriteframes-panel.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/tutorials/2d/2d_sprite_animation.html"
@@ -122,17 +144,50 @@
         {
           "action": "Press Play and watch the Game view.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         },
         {
           "action": "Adjust a clip's Speed in the Animator state.",
           "where": "Window ▸ Animation ▸ Animator ▸ select state ▸ Speed",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/animation.jpg",
+          "highlight": [
+            {
+              "label": "Animation",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Play again.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         }
       ],
       "check": "The animation speed matches the movement speed.",
@@ -148,17 +203,50 @@
         {
           "action": "Play and watch the character.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         },
         {
           "action": "Change Frames Per Second in the Flipbook.",
           "where": "Flipbook editor ▸ Details ▸ Frames Per Second",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/flipbook-editor.jpg",
+          "highlight": [
+            {
+              "label": "Flipbook editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Play again.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         }
       ],
       "check": "The flipbook timing feels right in play.",

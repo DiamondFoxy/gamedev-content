@@ -8,7 +8,7 @@
     "goal": "Place a camera looking at a cube and identify the X, Y and Z axes.",
     "why": "A position in three dimensions has X, Y and Z coordinates. The camera selects a view.",
     "result": "A 3D scene where you can name each axis on screen.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/play-output-log.jpg",
     "difficulty": "Easy",
     "minutes": 15,
     "reward": {
@@ -30,7 +30,7 @@
         ]
       ],
       "panel": "Create",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create.svg",
       "notes": "Our editor is 2D (X and Y). Closest alternative: plan depth (Z) on paper while using X and Y in the Platformer.",
       "verified": true
     },
@@ -52,9 +52,29 @@
         ]
       ],
       "panel": "Hierarchy and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
       "notes": "",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Hierarchy",
+          "box": [
+            0.04,
+            7.76,
+            18.79,
+            50.65
+          ]
+        },
+        {
+          "label": "Inspector",
+          "box": [
+            76.41,
+            7.76,
+            23.48,
+            87.21
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -68,9 +88,29 @@
         ]
       ],
       "panel": "Place Actors and Details",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-place-actors.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Place Actors",
+          "box": [
+            0,
+            8.91,
+            18.44,
+            56.47
+          ]
+        },
+        {
+          "label": "Details",
+          "box": [
+            79.88,
+            34.05,
+            20.12,
+            61.78
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -88,7 +128,7 @@
         ]
       ],
       "panel": "Scene dock and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-scene-dock-and-inspector.svg",
       "notes": "",
       "verified": true
     }
@@ -125,17 +165,77 @@
         {
           "action": "Create a 3D project (Universal 3D) and add a Cube.",
           "where": "Hierarchy ▸ Right-click ▸ 3D Object ▸ Cube",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Hierarchy",
+              "box": [
+                0.04,
+                7.76,
+                18.79,
+                50.65
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Set the camera to (0, 3, -8) looking at the cube.",
           "where": "Hierarchy ▸ Main Camera ▸ Inspector ▸ Transform",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Hierarchy",
+              "box": [
+                0.04,
+                7.76,
+                18.79,
+                50.65
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Use the Scene gizmo to see X (red), Y (green), Z (blue).",
           "where": "Scene view ▸ gizmo",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-ground.jpg",
+          "highlight": [
+            {
+              "label": "Hierarchy",
+              "box": [
+                0.04,
+                7.76,
+                18.79,
+                50.65
+              ]
+            },
+            {
+              "label": "Scene view",
+              "box": [
+                18.91,
+                7.76,
+                57.42,
+                50.65
+              ]
+            }
+          ]
         }
       ],
       "check": "The Game view shows the cube; you can name the axes.",
@@ -151,17 +251,77 @@
         {
           "action": "Place a Cube and a Camera Actor.",
           "where": "Quickly Add to the Project ▸ Place Actors ▸ All Classes ▸ Camera Actor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-place-actors.jpg",
+          "highlight": [
+            {
+              "label": "Place Actors",
+              "box": [
+                0,
+                8.91,
+                18.44,
+                56.47
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                79.88,
+                34.05,
+                20.12,
+                61.78
+              ]
+            }
+          ]
         },
         {
           "action": "Pilot the camera to frame the cube.",
           "where": "Viewport ▸ Right-click camera ▸ Pilot",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         },
         {
           "action": "Read X (red), Y (green), Z (blue, up).",
           "where": "Viewport ▸ axis gizmo",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         }
       ],
       "check": "You can name the axes; Z is up in Unreal.",

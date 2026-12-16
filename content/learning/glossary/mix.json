@@ -8,7 +8,7 @@
     "goal": "The balance between audio sources.",
     "why": "A good mix lets players hear what matters: footsteps, warnings and music all at the right level.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/audio-mixer.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-inspector.svg",
       "notes": "Our editor has no mixer. Closest alternative: adjust each Play Sound value.",
       "verified": true
     },
@@ -46,10 +46,21 @@
         ]
       ],
       "panel": "Audio Mixer",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/audio-mixer.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/AudioMixer.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/AudioMixer.html",
+      "highlight": [
+        {
+          "label": "Audio Mixer",
+          "box": [
+            25.55,
+            34.2,
+            74.41,
+            62.5
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -64,9 +75,20 @@
         ]
       ],
       "panel": "Content Browser",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Content Browser",
+          "box": [
+            0,
+            65.52,
+            79.77,
+            30.32
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -78,7 +100,7 @@
         ]
       ],
       "panel": "Audio bus panel",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-audio-bus-panel.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/tutorials/audio/audio_buses.html"
@@ -116,17 +138,50 @@
         {
           "action": "Create an Audio Mixer.",
           "where": "Project ▸ Create ▸ Audio ▸ Audio Mixer",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/audio-mixer.jpg",
+          "highlight": [
+            {
+              "label": "Audio Mixer",
+              "box": [
+                25.55,
+                34.2,
+                74.41,
+                62.5
+              ]
+            }
+          ]
         },
         {
           "action": "Add groups.",
           "where": "Audio Mixer ▸ Groups ▸ +",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/audio-mixer.jpg",
+          "highlight": [
+            {
+              "label": "Audio Mixer",
+              "box": [
+                25.55,
+                34.2,
+                74.41,
+                62.5
+              ]
+            }
+          ]
         },
         {
           "action": "Route sources and set faders.",
           "where": "Inspector ▸ Audio Source ▸ Output",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         }
       ],
       "check": "Groups balance correctly.",
@@ -142,17 +197,68 @@
         {
           "action": "Create Sound Classes.",
           "where": "Content Browser ▸ Add ▸ Audio ▸ Classes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            }
+          ]
         },
         {
           "action": "Assign classes to sounds.",
           "where": "Details panel ▸ Class",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                79.88,
+                34.05,
+                20.12,
+                61.78
+              ]
+            }
+          ]
         },
         {
           "action": "Set class volumes.",
           "where": "Details panel ▸ Volume",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                79.88,
+                34.05,
+                20.12,
+                61.78
+              ]
+            }
+          ]
         }
       ],
       "check": "Classes balance.",

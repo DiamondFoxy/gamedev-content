@@ -1,0 +1,443 @@
+{
+  "id": "puzzle-game-design-1-s1",
+  "kind": "tutorial",
+  "title": "Teach one rule: Build a room that teaches one rule",
+  "parent": "puzzle-game-design-1",
+  "order": 1,
+  "what": {
+    "goal": "Build a single room where the only way out uses one new rule, such as a switch that opens a door.",
+    "why": "Players learn best when a room asks one question. If the exit needs only the new rule, the player discovers it by doing, not by reading.",
+    "result": "A small room with one switch and one door that opens only when the switch is used.",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+    "difficulty": "Intermediate",
+    "minutes": 7,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "None"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "On Collision node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "On Collision",
+          "Add node"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Set Variable",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-node-list.svg",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Is Trigger",
+      "breadcrumb": [
+        [
+          "Inspector",
+          "Box Collider 2D",
+          "Is Trigger"
+        ],
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Scripting",
+          "MonoBehaviour Script"
+        ]
+      ],
+      "panel": "Inspector",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Collider2D-isTrigger.html",
+      "highlight": [
+        {
+          "label": "Inspector",
+          "box": [
+            76.41,
+            7.76,
+            23.48,
+            87.21
+          ]
+        }
+      ]
+    },
+    "unreal": {
+      "available": true,
+      "name": "Box Collision",
+      "breadcrumb": [
+        [
+          "Content Browser",
+          "Add",
+          "Blueprint Class",
+          "Actor"
+        ],
+        [
+          "Components",
+          "Add",
+          "Box Collision"
+        ]
+      ],
+      "panel": "Components panel",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/collision-in-unreal-engine---overview?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Components",
+          "box": [
+            0,
+            8.76,
+            15.31,
+            26.72
+          ]
+        },
+        {
+          "label": "Details",
+          "box": [
+            75.08,
+            8.76,
+            24.92,
+            87.07
+          ]
+        }
+      ]
+    },
+    "godot": {
+      "available": true,
+      "name": "Area2D",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "Area2D"
+        ],
+        [
+          "Scene dock",
+          "Right-click node",
+          "Attach Script"
+        ]
+      ],
+      "panel": "Scene dock",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-scene-dock.svg",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_area2d.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add a switch tile and a door tile to the scene.",
+          "where": "Create ▸ Assets",
+          "image": ""
+        },
+        {
+          "action": "Add On Collision for the switch and connect it to Set Variable (open = 1).",
+          "where": "Node ▸ On Collision ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Add If (open = 1) and connect it to Destroy on the door.",
+          "where": "Node ▸ If ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Play and step on the switch.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "The door disappears only after the player touches the switch.",
+      "mistakes": [
+        {
+          "problem": "The door opens at the start.",
+          "fix": "Wire Destroy through the If node, not straight from On Start."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create a Square sprite for the switch and add a Box Collider 2D with Is Trigger ticked.",
+          "where": "Inspector ▸ Add Component ▸ Box Collider 2D",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Create a Switch script that opens the door in OnTriggerEnter2D.",
+          "where": "Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
+          "code": {
+            "lang": "csharp",
+            "text": "public GameObject door;\nvoid OnTriggerEnter2D(Collider2D other) {\n  if (other.CompareTag(\"Player\")) door.SetActive(false);\n}"
+          },
+          "highlight": [
+            {
+              "label": "Project window",
+              "box": [
+                0.04,
+                60.78,
+                76.33,
+                34.12
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Drag the door object into the Door field.",
+          "where": "Inspector ▸ Switch ▸ Door",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Play and walk onto the switch.",
+          "where": "Toolbar ▸ Play",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
+        }
+      ],
+      "check": "The door hides when the player steps on the switch.",
+      "mistakes": [
+        {
+          "problem": "Nothing happens.",
+          "fix": "Tag the player Player and make sure one object has a Rigidbody 2D."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "Create a BP_Switch Actor Blueprint.",
+          "where": "Content Browser ▸ Add ▸ Blueprint Class ▸ Actor",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Add a Box Collision component.",
+          "where": "Components ▸ Add ▸ Box Collision",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
+          "highlight": [
+            {
+              "label": "Components",
+              "box": [
+                0,
+                8.76,
+                15.31,
+                26.72
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                75.08,
+                8.76,
+                24.92,
+                87.07
+              ]
+            }
+          ]
+        },
+        {
+          "action": "From On Component Begin Overlap, call Set Actor Hidden In Game and Set Actor Enable Collision (false) on a Door variable.",
+          "where": "Event Graph",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Set the Door variable to the door in the level, then Play.",
+          "where": "Details panel ▸ Door",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                79.88,
+                34.05,
+                20.12,
+                61.78
+              ]
+            }
+          ]
+        }
+      ],
+      "check": "The door vanishes when the player overlaps the switch.",
+      "mistakes": [
+        {
+          "problem": "Door variable is empty.",
+          "fix": "Tick Instance Editable on the variable and pick the door in the Details panel."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add an Area2D with a CollisionShape2D for the switch.",
+          "where": "Scene dock ▸ + ▸ Area2D",
+          "image": ""
+        },
+        {
+          "action": "Connect body_entered to the switch script.",
+          "where": "Node dock ▸ Signals ▸ body_entered",
+          "image": ""
+        },
+        {
+          "action": "Free the door when the player enters.",
+          "where": "Scene dock ▸ Right-click node ▸ Attach Script",
+          "image": "",
+          "code": {
+            "lang": "gdscript",
+            "text": "@export var door: Node2D\nfunc _on_body_entered(body):\n\tif body.name == \"Player\":\n\t\tdoor.queue_free()"
+          }
+        },
+        {
+          "action": "Run the scene.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The door disappears when the player enters the switch.",
+      "mistakes": [
+        {
+          "problem": "Signal never fires.",
+          "fix": "Check the switch's Mask includes the player's collision layer."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Why should a first puzzle room use only one new rule?",
+      "options": [
+        "So the player learns the rule by solving it",
+        "So the level is shorter",
+        "So you need fewer sprites"
+      ],
+      "correct": 0,
+      "explanation": "One question per room lets the player discover the rule without confusion.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unity, where do you find Is Trigger?",
+      "options": [
+        "Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script",
+        "GameObject ▸ 2D Object ▸ Tilemap ▸ Rectangular",
+        "Inspector ▸ Box Collider 2D ▸ Is Trigger"
+      ],
+      "correct": 2,
+      "explanation": "Unity: Inspector ▸ Box Collider 2D ▸ Is Trigger. It is in the Inspector.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Godot steps in order.",
+      "options": [
+        "Add an Area2D with a CollisionShape2D for the switch.",
+        "Connect body_entered to the switch script.",
+        "Free the door when the player enters.",
+        "Run the scene."
+      ],
+      "correct": 0,
+      "explanation": "In Godot: 1. Add an Area2D with a CollisionShape2D for the switch. 2. Connect body_entered to the switch script. 3. Free the door when the player enters. 4. Run the scene.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

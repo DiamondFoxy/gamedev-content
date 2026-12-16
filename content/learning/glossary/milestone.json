@@ -8,7 +8,7 @@
     "goal": "A scheduled checkpoint with a defined outcome.",
     "why": "Milestones break a project into checkable goals, so you notice early when you're behind.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/project-settings-player.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -28,7 +28,7 @@
         ]
       ],
       "panel": "Create",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create.svg",
       "notes": "Our editor has no planner. Closest alternative: notes plus an export at each milestone.",
       "verified": true
     },
@@ -44,9 +44,20 @@
         ]
       ],
       "panel": "Project Settings",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/project-settings-player.jpg",
       "notes": "Unity has no dedicated tool for this design idea. Closest alternative: version numbers and builds.",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Project Settings ▸ Player",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": false,
@@ -61,9 +72,20 @@
         ]
       ],
       "panel": "Project Settings",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/project-settings.jpg",
       "notes": "Unreal has no dedicated tool for this design idea. Closest alternative: project version and packages.",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Project Settings",
+          "box": [
+            17.38,
+            17.24,
+            64.77,
+            61.06
+          ]
+        }
+      ]
     },
     "godot": {
       "available": false,
@@ -78,7 +100,7 @@
         ]
       ],
       "panel": "Project Settings",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-project-settings.svg",
       "notes": "Godot has no dedicated tool for this design idea. Closest alternative: version setting and exports.",
       "verified": true
     }
@@ -115,17 +137,50 @@
         {
           "action": "Write milestones.",
           "where": "Your notes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Bump Version at each one.",
           "where": "Edit ▸ Project Settings ▸ Player ▸ Version",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/project-settings-player.jpg",
+          "highlight": [
+            {
+              "label": "Project Settings ▸ Player",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Build.",
           "where": "File ▸ Build Profiles ▸ Build",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
+          "highlight": [
+            {
+              "label": "Build Profiles",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         }
       ],
       "check": "Each milestone has a versioned build.",
@@ -141,17 +196,59 @@
         {
           "action": "Write milestones.",
           "where": "Your notes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         },
         {
           "action": "Bump Project Version.",
           "where": "Edit ▸ Project Settings ▸ Project ▸ Description",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/project-settings.jpg",
+          "highlight": [
+            {
+              "label": "Project Settings",
+              "box": [
+                17.38,
+                17.24,
+                64.77,
+                61.06
+              ]
+            }
+          ]
         },
         {
           "action": "Package.",
           "where": "Platforms ▸ Windows ▸ Package Project",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/platforms-menu.jpg",
+          "highlight": [
+            {
+              "label": "Platforms menu",
+              "box": [
+                16.25,
+                1.87,
+                12.34,
+                29.45
+              ]
+            }
+          ]
         }
       ],
       "check": "Versioned packages.",

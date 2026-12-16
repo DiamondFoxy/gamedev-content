@@ -8,7 +8,7 @@
     "goal": "The beginning of a sound as it reaches peak level.",
     "why": "A sharp attack makes hits feel punchy; a soft attack makes sounds feel gentle. It shapes how responsive actions feel.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/audio-mixer.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -30,7 +30,7 @@
         ]
       ],
       "panel": "Assets panel",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-assets-panel.svg",
       "notes": "",
       "verified": true
     },
@@ -48,9 +48,29 @@
         ]
       ],
       "panel": "Project and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
       "notes": "Unity has no envelope editor for clips. Closest alternative: edit the attack in an audio editor before importing.",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Project window",
+          "box": [
+            0.04,
+            60.78,
+            76.33,
+            34.12
+          ]
+        },
+        {
+          "label": "Inspector",
+          "box": [
+            76.41,
+            7.76,
+            23.48,
+            87.21
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -69,9 +89,20 @@
         ]
       ],
       "panel": "MetaSound editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/metasound.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "MetaSound editor",
+          "box": [
+            0,
+            2.87,
+            100,
+            93.03
+          ]
+        }
+      ]
     },
     "godot": {
       "available": false,
@@ -86,7 +117,7 @@
         ]
       ],
       "panel": "FileSystem and Import dock",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-filesystem-and-import-dock.svg",
       "notes": "Godot has no envelope editor. Closest alternative: shape the attack in an audio editor before importing.",
       "verified": true
     }
@@ -123,17 +154,59 @@
         {
           "action": "Select a WAV in the Project.",
           "where": "Project ▸ Select audio file",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
+          "highlight": [
+            {
+              "label": "Project window",
+              "box": [
+                0.04,
+                60.78,
+                76.33,
+                34.12
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Play the preview at the bottom of the Inspector.",
           "where": "Inspector ▸ Preview",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Trim the start in an audio editor if the attack is too soft.",
           "where": "Your audio editor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         }
       ],
       "code": {
@@ -153,17 +226,50 @@
         {
           "action": "Create a MetaSound Source.",
           "where": "Content Browser ▸ Add ▸ Audio ▸ MetaSound Source",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/metasound.jpg",
+          "highlight": [
+            {
+              "label": "MetaSound editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Add an ADSR Envelope node.",
           "where": "MetaSound editor ▸ Right-click ▸ ADSR Envelope (Audio)",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/metasound.jpg",
+          "highlight": [
+            {
+              "label": "MetaSound editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Set Attack Time.",
           "where": "MetaSound editor ▸ ADSR ▸ Attack Time",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/metasound.jpg",
+          "highlight": [
+            {
+              "label": "MetaSound editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         }
       ],
       "code": {

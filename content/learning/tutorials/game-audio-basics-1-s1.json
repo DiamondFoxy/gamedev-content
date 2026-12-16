@@ -8,7 +8,7 @@
     "goal": "Record or pick a short jump sound and play it when the player jumps.",
     "why": "Sound confirms actions. A short, clean jump sound makes controls feel responsive.",
     "result": "A jump sound that plays once on every jump.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/audio-mixer.jpg",
     "difficulty": "Beginner",
     "minutes": 7,
     "reward": {
@@ -39,7 +39,7 @@
         ]
       ],
       "panel": "Node list and Assets",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-node-list-and-assets.svg",
       "notes": "",
       "verified": true
     },
@@ -54,10 +54,21 @@
         ]
       ],
       "panel": "Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/AudioSource.PlayOneShot.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/AudioSource.PlayOneShot.html",
+      "highlight": [
+        {
+          "label": "Inspector",
+          "box": [
+            76.41,
+            7.76,
+            23.48,
+            87.21
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -74,10 +85,30 @@
         ]
       ],
       "panel": "Content Browser and Event Graph",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/audio-in-unreal-engine-5?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/audio-in-unreal-engine-5?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Event Graph",
+          "box": [
+            15.43,
+            8.76,
+            59.57,
+            87.07
+          ]
+        },
+        {
+          "label": "My Blueprint",
+          "box": [
+            0,
+            35.34,
+            15.31,
+            38.51
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -94,7 +125,7 @@
         ]
       ],
       "panel": "Scene dock and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-scene-dock-and-inspector.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/tutorials/audio/audio_streams.html"
@@ -141,26 +172,79 @@
         {
           "action": "Import a short WAV.",
           "where": "Project ▸ Right-click ▸ Import New Asset",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
+          "highlight": [
+            {
+              "label": "Project window",
+              "box": [
+                0.04,
+                60.78,
+                76.33,
+                34.12
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Add an Audio Source to Player. Untick Play On Awake.",
           "where": "Inspector ▸ Add Component ▸ Audio Source",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Play it when jumping.",
           "where": "Code editor",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
           "code": {
             "lang": "csharp",
             "text": "[SerializeField] AudioClip jumpClip;\nAudioSource source;\nvoid Awake() => source = GetComponent<AudioSource>();\n// inside your jump code:\nsource.PlayOneShot(jumpClip);"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         },
         {
           "action": "Play and jump.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         }
       ],
       "check": "The sound plays on each jump.",
@@ -176,21 +260,63 @@
         {
           "action": "Import the WAV.",
           "where": "Content Browser ▸ Import",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            }
+          ]
         },
         {
           "action": "After Jump, call Play Sound 2D.",
           "where": "Event Graph ▸ Right-click ▸ Play Sound 2D",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
           "code": {
             "lang": "blueprint",
             "text": "IA_Jump (Started) → Jump → Play Sound 2D (S_Jump)"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "Play and jump.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         }
       ],
       "check": "The sound plays on each jump.",

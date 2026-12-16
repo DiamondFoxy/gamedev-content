@@ -8,7 +8,7 @@
     "goal": "Make a burst of 30 sparks when a coin is collected.",
     "why": "Particles turn a simple event into a satisfying moment, which makes rewards feel rewarding.",
     "result": "A spark burst that plays once at the coin's position.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/material-editor.jpg",
     "difficulty": "Intermediate",
     "minutes": 11,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "Our editor has no particle system. Closest alternative: pair Play Sound and Show Text to celebrate a pickup.",
       "verified": true
     },
@@ -53,10 +53,30 @@
         ]
       ],
       "panel": "Hierarchy and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/PartSysEmissionModule.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/PartSysEmissionModule.html",
+      "highlight": [
+        {
+          "label": "Hierarchy",
+          "box": [
+            0.04,
+            7.76,
+            18.79,
+            50.65
+          ]
+        },
+        {
+          "label": "Inspector",
+          "box": [
+            76.41,
+            7.76,
+            23.48,
+            87.21
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -75,10 +95,21 @@
         ]
       ],
       "panel": "Content Browser and Niagara editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/niagara.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/creating-visual-effects-in-niagara-for-unreal-engine?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/creating-visual-effects-in-niagara-for-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Niagara editor",
+          "box": [
+            0,
+            2.87,
+            100,
+            93.03
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -96,7 +127,7 @@
         ]
       ],
       "panel": "Scene dock and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-scene-dock-and-inspector.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/tutorials/2d/particle_systems_2d.html"
@@ -134,26 +165,79 @@
         {
           "action": "Create a Particle System.",
           "where": "Hierarchy ▸ Right-click ▸ Effects ▸ Particle System",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Hierarchy",
+              "box": [
+                0.04,
+                7.76,
+                18.79,
+                50.65
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Untick Looping, set Rate over Time to 0, add a Burst of 30.",
           "where": "Inspector ▸ Particle System ▸ Emission ▸ Bursts ▸ +",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Set Start Lifetime 0.5 and Start Speed 4. Save it as a prefab.",
           "where": "Inspector ▸ Particle System",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Spawn it when the coin is collected.",
           "where": "Code editor",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
           "code": {
             "lang": "csharp",
             "text": "[SerializeField] ParticleSystem sparks;\n// in OnTriggerEnter2D:\nInstantiate(sparks, transform.position, Quaternion.identity);"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         }
       ],
       "check": "A short spark burst plays when you collect a coin.",
@@ -169,22 +253,75 @@
         {
           "action": "Create a Niagara System from the Simple Sprite Burst template.",
           "where": "Content Browser ▸ Add ▸ FX ▸ Niagara System",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/niagara.jpg",
+          "highlight": [
+            {
+              "label": "Niagara editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Set Spawn Burst Instantaneous Count to 30.",
           "where": "Niagara editor ▸ Emitter ▸ Spawn Burst Instantaneous",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/niagara.jpg",
+          "highlight": [
+            {
+              "label": "Niagara editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "On coin collect, spawn it.",
           "where": "Event Graph ▸ Right-click ▸ Spawn System at Location",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "Play.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         }
       ],
       "check": "Sparks burst at the coin.",

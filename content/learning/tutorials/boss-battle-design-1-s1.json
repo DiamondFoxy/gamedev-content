@@ -1,0 +1,412 @@
+{
+  "id": "boss-battle-design-1-s1",
+  "kind": "tutorial",
+  "title": "Telegraph attacks: Telegraph a boss attack",
+  "parent": "boss-battle-design-1",
+  "order": 1,
+  "what": {
+    "goal": "Warn the player half a second before a boss attack with a flash and a sound.",
+    "why": "A clear warning, or tell, makes a hard attack fair. Players lose because they missed the tell, not because the game hid it.",
+    "result": "A boss that flashes and plays a sound, then attacks 0.5 seconds later.",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/ai-controller.jpg",
+    "difficulty": "Intermediate",
+    "minutes": 7,
+    "reward": {
+      "xp": 15,
+      "gems": 2
+    },
+    "prerequisites": [
+      "None"
+    ]
+  },
+  "where": {
+    "visual": {
+      "available": true,
+      "name": "Timer node",
+      "breadcrumb": [
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Timer",
+          "Add node"
+        ],
+        [
+          "Create",
+          "Your project",
+          "Node",
+          "Play Sound",
+          "Add node"
+        ]
+      ],
+      "panel": "Node list",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-node-list.svg",
+      "notes": "",
+      "verified": true
+    },
+    "unity": {
+      "available": true,
+      "name": "Coroutine",
+      "breadcrumb": [
+        [
+          "Project",
+          "Right-click",
+          "Create",
+          "Scripting",
+          "MonoBehaviour Script"
+        ],
+        [
+          "Window",
+          "Animation",
+          "Animator"
+        ]
+      ],
+      "panel": "Script",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/Coroutines.html",
+      "highlight": [
+        {
+          "label": "Code editor",
+          "box": [
+            0,
+            7.18,
+            82.42,
+            71.84
+          ]
+        }
+      ]
+    },
+    "unreal": {
+      "available": true,
+      "name": "Delay",
+      "breadcrumb": [
+        [
+          "Event Graph",
+          "Right-click",
+          "Delay"
+        ]
+      ],
+      "panel": "Event Graph",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+      "notes": "",
+      "verified": true,
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/flow-control-in-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Event Graph",
+          "box": [
+            15.43,
+            8.76,
+            59.57,
+            87.07
+          ]
+        },
+        {
+          "label": "My Blueprint",
+          "box": [
+            0,
+            35.34,
+            15.31,
+            38.51
+          ]
+        }
+      ]
+    },
+    "godot": {
+      "available": true,
+      "name": "AnimationPlayer",
+      "breadcrumb": [
+        [
+          "Scene dock",
+          "+",
+          "AnimationPlayer"
+        ]
+      ],
+      "panel": "Scene dock",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-scene-dock.svg",
+      "notes": "",
+      "verified": true,
+      "docs": "https://docs.godotengine.org/en/4.3/classes/class_animationplayer.html"
+    }
+  },
+  "how": {
+    "visual": {
+      "steps": [
+        {
+          "action": "Add Every X Seconds (3) for the boss attack loop.",
+          "where": "Node ▸ Every X Seconds ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "First connect Play Sound and Show Text (\"!\") above the boss.",
+          "where": "Node ▸ Play Sound ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Then a Timer (0.5) before Spawn creates the attack.",
+          "where": "Node ▸ Timer ▸ Add node",
+          "image": ""
+        },
+        {
+          "action": "Play and dodge.",
+          "where": "Create toolbar ▸ Play",
+          "image": ""
+        }
+      ],
+      "check": "You always see and hear the warning before the attack lands.",
+      "mistakes": [
+        {
+          "problem": "The attack lands with the warning.",
+          "fix": "Wire Spawn after the Timer, not in parallel with the sound."
+        }
+      ]
+    },
+    "unity": {
+      "steps": [
+        {
+          "action": "Create a Boss script with an attack coroutine.",
+          "where": "Project ▸ Right-click ▸ Create ▸ Scripting ▸ MonoBehaviour Script",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
+          "code": {
+            "lang": "csharp",
+            "text": "IEnumerator Attack() {\n  sprite.color = Color.red; warnSound.Play();\n  yield return new WaitForSeconds(0.5f);\n  sprite.color = Color.white; Instantiate(shockwave, transform.position, Quaternion.identity);\n}"
+          },
+          "highlight": [
+            {
+              "label": "Project window",
+              "box": [
+                0.04,
+                60.78,
+                76.33,
+                34.12
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Start it every 3 seconds with StartCoroutine.",
+          "where": "Script",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Play and watch for the red flash.",
+          "where": "Toolbar ▸ Play",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
+        }
+      ],
+      "check": "The boss flashes red and plays a sound 0.5 s before each attack.",
+      "mistakes": [
+        {
+          "problem": "The warning is too short to react to.",
+          "fix": "Use at least 0.4 s; increase it for attacks that do more damage."
+        }
+      ]
+    },
+    "unreal": {
+      "steps": [
+        {
+          "action": "In BP_Boss, make an Attack custom event.",
+          "where": "Event Graph ▸ Right-click ▸ Add Custom Event",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Spawn a warning Niagara effect and Play Sound at Location.",
+          "where": "Event Graph",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Add Delay 0.5, then spawn the attack.",
+          "where": "Event Graph ▸ Right-click ▸ Delay",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
+        },
+        {
+          "action": "Play and watch the warning.",
+          "where": "Toolbar ▸ Play",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
+        }
+      ],
+      "check": "Every attack is preceded by a visible and audible tell.",
+      "mistakes": [
+        {
+          "problem": "Attacks overlap.",
+          "fix": "Call Attack from a looping timer longer than the attack itself."
+        }
+      ]
+    },
+    "godot": {
+      "steps": [
+        {
+          "action": "Add an AnimationPlayer to the boss.",
+          "where": "Scene dock ▸ + ▸ AnimationPlayer",
+          "image": ""
+        },
+        {
+          "action": "Make an attack animation: key modulate red at 0 s and white at 0.5 s.",
+          "where": "Bottom panel ▸ Animation",
+          "image": ""
+        },
+        {
+          "action": "Add a Call Method track at 0.5 s that spawns the attack.",
+          "where": "Bottom panel ▸ Animation ▸ Add Track ▸ Call Method Track",
+          "image": ""
+        },
+        {
+          "action": "Run and dodge.",
+          "where": "Run bar ▸ Run Current Scene (F6)",
+          "image": ""
+        }
+      ],
+      "check": "The boss flashes, then attacks half a second later.",
+      "mistakes": [
+        {
+          "problem": "Call Method doesn't run.",
+          "fix": "Pick the boss node as the track target and type the method name exactly."
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "What is a telegraph in a boss fight?",
+      "options": [
+        "A warning just before an attack",
+        "The boss's health bar",
+        "A cutscene before the fight"
+      ],
+      "correct": 0,
+      "explanation": "A telegraph (tell) warns the player so they can react.",
+      "review": 0
+    },
+    {
+      "type": "location",
+      "prompt": "In Unreal, where do you find Delay?",
+      "options": [
+        "Event Graph ▸ Right-click ▸ Delay",
+        "Edit ▸ Editor Preferences ▸ Level Editor ▸ Play ▸ Multiplayer Options ▸ Enable Network Emulation",
+        "My Blueprint ▸ Custom Event"
+      ],
+      "correct": 0,
+      "explanation": "Unreal: Event Graph ▸ Right-click ▸ Delay. It is in the Event Graph.",
+      "review": 0
+    },
+    {
+      "type": "order",
+      "prompt": "Put these our Visual Editor steps in order.",
+      "options": [
+        "Add Every X Seconds (3) for the boss attack loop.",
+        "First connect Play Sound and Show Text (\"!\") above the boss.",
+        "Then a Timer (0.5) before Spawn creates the attack.",
+        "Play and dodge."
+      ],
+      "correct": 0,
+      "explanation": "In our Visual Editor: 1. Add Every X Seconds (3) for the boss attack loop. 2. First connect Play Sound and Show Text (\"!\") above the boss. 3. Then a Timer (0.5) before Spawn creates the attack. 4. Play and dodge.",
+      "review": 1
+    }
+  ],
+  "links": []
+}

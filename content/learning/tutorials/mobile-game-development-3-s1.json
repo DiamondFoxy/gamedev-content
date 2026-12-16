@@ -8,7 +8,7 @@
     "goal": "Connect the profiler to a real phone and find what costs the most each frame.",
     "why": "Phones are much slower than PCs. Profiling on the device shows the real bottleneck.",
     "result": "A screenshot of the device profile and the top cost written down.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/device-simulator.jpg",
     "difficulty": "Intermediate",
     "minutes": 11,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "Our editor has no device profiler. Closest alternative: export to Web and test on your phone's browser, noting any slowdowns.",
       "verified": true
     },
@@ -52,10 +52,21 @@
         ]
       ],
       "panel": "Build Profiles and Profiler",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/profiler.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/profiler-profiling-applications.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/profiler-profiling-applications.html",
+      "highlight": [
+        {
+          "label": "Profiler",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -72,10 +83,21 @@
         ]
       ],
       "panel": "Unreal Insights",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/session-frontend.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-insights-in-unreal-engine?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-insights-in-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Session Frontend",
+          "box": [
+            25.39,
+            22.27,
+            48.98,
+            53.88
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -92,7 +114,7 @@
         ]
       ],
       "panel": "Debug menu and Profiler",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-debug-menu-and-profiler.svg",
       "notes": "",
       "verified": false,
       "docs": "https://docs.godotengine.org/en/4.3/tutorials/scripting/debug/the_profiler.html"
@@ -130,22 +152,66 @@
         {
           "action": "Tick Development Build and Autoconnect Profiler.",
           "where": "File ▸ Build Profiles ▸ Android",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
+          "highlight": [
+            {
+              "label": "Build Profiles",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Build And Run to the phone.",
           "where": "File ▸ Build Profiles ▸ Build And Run",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
+          "highlight": [
+            {
+              "label": "Build Profiles",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Pick the device in the Profiler's target list.",
           "where": "Window ▸ Analysis ▸ Profiler ▸ target dropdown",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/profiler.jpg",
+          "highlight": [
+            {
+              "label": "Profiler",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Record and find the most expensive marker.",
           "where": "Profiler ▸ CPU Usage ▸ Hierarchy",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/profiler.jpg",
+          "highlight": [
+            {
+              "label": "Profiler",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         }
       ],
       "check": "You can name the top cost on the device.",
@@ -161,17 +227,50 @@
         {
           "action": "Package a Development build for Android.",
           "where": "Platforms ▸ Android ▸ Package Project",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/platforms-menu.jpg",
+          "highlight": [
+            {
+              "label": "Platforms menu",
+              "box": [
+                16.25,
+                1.87,
+                12.34,
+                29.45
+              ]
+            }
+          ]
         },
         {
           "action": "Run with -trace=cpu,gpu,frame and connect Insights.",
           "where": "Tools ▸ Run Unreal Insights",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/session-frontend.jpg",
+          "highlight": [
+            {
+              "label": "Session Frontend",
+              "box": [
+                25.39,
+                22.27,
+                48.98,
+                53.88
+              ]
+            }
+          ]
         },
         {
           "action": "Find the longest timer in a slow frame.",
           "where": "Unreal Insights ▸ Timing Insights",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/session-frontend.jpg",
+          "highlight": [
+            {
+              "label": "Session Frontend",
+              "box": [
+                25.39,
+                22.27,
+                48.98,
+                53.88
+              ]
+            }
+          ]
         }
       ],
       "check": "You know the top cost on the device.",

@@ -8,7 +8,7 @@
     "goal": "Make the server decide the score so clients can't cheat it.",
     "why": "If every player decides shared values, they disagree or cheat. One authority keeps the game fair.",
     "result": "A score that only the server changes; clients see the server's value.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
     "difficulty": "Intermediate",
     "minutes": 7,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "Our editor has no multiplayer. Closest alternative: write down which values a server would own (score, health) and which a player may control (input).",
       "verified": true
     },
@@ -52,10 +52,21 @@
         ]
       ],
       "panel": "Package Manager and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/package-manager.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://docs-multiplayer.unity3d.com/netcode/current/basics/networkobject/"
+      "docs": "https://docs-multiplayer.unity3d.com/netcode/current/basics/networkobject/",
+      "highlight": [
+        {
+          "label": "Package Manager",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -68,10 +79,30 @@
         ]
       ],
       "panel": "Event Graph",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/networking-overview-for-unreal-engine?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/networking-overview-for-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Event Graph",
+          "box": [
+            15.43,
+            8.76,
+            59.57,
+            87.07
+          ]
+        },
+        {
+          "label": "My Blueprint",
+          "box": [
+            0,
+            35.34,
+            15.31,
+            38.51
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -86,7 +117,7 @@
         ]
       ],
       "panel": "Script editor and Debug menu",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-script-editor-and-debug-menu.svg",
       "notes": "",
       "verified": false,
       "docs": "https://docs.godotengine.org/en/4.3/tutorials/networking/high_level_multiplayer.html"
@@ -124,26 +155,70 @@
         {
           "action": "Install Netcode for GameObjects.",
           "where": "Window ▸ Package Manager ▸ Unity Registry ▸ Netcode for GameObjects",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/package-manager.jpg",
+          "highlight": [
+            {
+              "label": "Package Manager",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Add a NetworkManager and NetworkObject.",
           "where": "Inspector ▸ Add Component ▸ NetworkObject",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Only change score on the server.",
           "where": "Code editor",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
           "code": {
             "lang": "csharp",
             "text": "public class Score : NetworkBehaviour\n{\n    public NetworkVariable<int> value = new();\n    public void Add(int amount)\n    {\n        if (!IsServer) return; // server is the authority\n        value.Value += amount;\n    }\n}"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         },
         {
           "action": "Start Host and a Client to test.",
           "where": "NetworkManager ▸ Start Host",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         }
       ],
       "check": "Clients see the server's score and can't change it locally.",
@@ -159,21 +234,81 @@
         {
           "action": "Before changing score, add Switch Has Authority.",
           "where": "Event Graph ▸ Right-click ▸ Switch Has Authority",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "Change score only on Authority.",
           "where": "Event Graph",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
           "code": {
             "lang": "blueprint",
             "text": "On Coin Collected → Switch Has Authority\n  Authority → Set Score (Score + 1)\n  Remote → (do nothing)"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "Play as Listen Server with 2 players.",
           "where": "Play ▸ ⋮ ▸ Net Mode ▸ Play As Listen Server",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         }
       ],
       "check": "Only the server changes the score.",

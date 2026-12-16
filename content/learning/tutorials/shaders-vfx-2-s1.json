@@ -8,7 +8,7 @@
     "goal": "Scroll a texture over time using a Time input in the shader.",
     "why": "Time-driven shaders animate water, lava and energy fields cheaply on the GPU without any script.",
     "result": "A surface whose texture scrolls smoothly and loops.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/material-editor.jpg",
     "difficulty": "Intermediate",
     "minutes": 9,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "Our editor has no shaders. Closest alternative: use Every X Seconds with Move to animate an object.",
       "verified": true
     },
@@ -55,10 +55,21 @@
         ]
       ],
       "panel": "Shader Graph",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/shader-graph.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://docs.unity3d.com/Packages/com.unity.shadergraph@17.0/manual/Time-Node.html"
+      "docs": "https://docs.unity3d.com/Packages/com.unity.shadergraph@17.0/manual/Time-Node.html",
+      "highlight": [
+        {
+          "label": "Shader Graph",
+          "box": [
+            18.83,
+            7.76,
+            57.42,
+            50.65
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -71,10 +82,21 @@
         ]
       ],
       "panel": "Material Editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/material-editor.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/animation-material-expressions-in-unreal-engine?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/animation-material-expressions-in-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Material Editor",
+          "box": [
+            0,
+            2.87,
+            100,
+            93.03
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -88,7 +110,7 @@
         ]
       ],
       "panel": "Shader editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-shader-editor.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/tutorials/shaders/shader_reference/canvas_item_shader.html"
@@ -126,17 +148,50 @@
         {
           "action": "Add Time, Multiply and Tiling And Offset nodes.",
           "where": "Shader Graph ▸ Right-click ▸ Create Node",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/shader-graph.jpg",
+          "highlight": [
+            {
+              "label": "Shader Graph",
+              "box": [
+                18.83,
+                7.76,
+                57.42,
+                50.65
+              ]
+            }
+          ]
         },
         {
           "action": "Feed Time × speed into Offset; feed the result into Sample Texture 2D UV.",
           "where": "Shader Graph",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/shader-graph.jpg",
+          "highlight": [
+            {
+              "label": "Shader Graph",
+              "box": [
+                18.83,
+                7.76,
+                57.42,
+                50.65
+              ]
+            }
+          ]
         },
         {
           "action": "Connect to Base Color, save and view.",
           "where": "Shader Graph ▸ Save Asset",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/shader-graph.jpg",
+          "highlight": [
+            {
+              "label": "Shader Graph",
+              "box": [
+                18.83,
+                7.76,
+                57.42,
+                50.65
+              ]
+            }
+          ]
         }
       ],
       "code": {
@@ -156,17 +211,50 @@
         {
           "action": "Add a Panner and set Speed X to 0.1.",
           "where": "Material Graph ▸ Right-click ▸ Panner",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/material-editor.jpg",
+          "highlight": [
+            {
+              "label": "Material Editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Connect Panner to the Texture Sample UVs.",
           "where": "Material Graph",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/material-editor.jpg",
+          "highlight": [
+            {
+              "label": "Material Editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Apply and view.",
           "where": "Material Editor toolbar ▸ Apply",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/material-editor.jpg",
+          "highlight": [
+            {
+              "label": "Material Editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         }
       ],
       "code": {

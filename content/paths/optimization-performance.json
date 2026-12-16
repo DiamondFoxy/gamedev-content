@@ -6,7 +6,7 @@
   "pro": true,
   "position": 17,
   "difficulty": "Intermediate",
-  "cover": "",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/profiler.jpg",
   "lessons": [
     {
       "id": "optimization-performance-1",

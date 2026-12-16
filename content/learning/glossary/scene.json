@@ -8,7 +8,7 @@
     "goal": "A saved collection of objects or nodes.",
     "why": "Scenes organise your game into levels and menus you can load, save and reuse.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-ground.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -29,7 +29,7 @@
         ]
       ],
       "panel": "Create",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create.svg",
       "notes": "",
       "verified": true
     },
@@ -48,9 +48,20 @@
         ]
       ],
       "panel": "File menu",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-ground.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Menu bar and toolbar",
+          "box": [
+            0.04,
+            4.45,
+            99.92,
+            3.23
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -62,9 +73,20 @@
         ]
       ],
       "panel": "File menu",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/file-menu.jpg",
       "notes": "Unreal calls scenes Levels (Maps).",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "File menu",
+          "box": [
+            2.58,
+            1.87,
+            16.72,
+            50.86
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -76,7 +98,7 @@
         ]
       ],
       "panel": "Scene menu",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-scene-menu.svg",
       "notes": "",
       "verified": true
     }
@@ -113,17 +135,50 @@
         {
           "action": "Create a scene.",
           "where": "File ▸ New Scene",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Save it.",
           "where": "File ▸ Save",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Add it to the Scene List.",
           "where": "File ▸ Build Profiles ▸ Scene List",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
+          "highlight": [
+            {
+              "label": "Build Profiles",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         }
       ],
       "code": {
@@ -143,17 +198,77 @@
         {
           "action": "Create a level.",
           "where": "File ▸ New Level",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         },
         {
           "action": "Save it.",
           "where": "File ▸ Save Current Level",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         },
         {
           "action": "Open it with Open Level.",
           "where": "Event Graph ▸ Open Level (by Name)",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         }
       ],
       "check": "The level loads.",

@@ -8,7 +8,7 @@
     "goal": "Export a build that someone else can run, and test it on another computer.",
     "why": "A jam entry only counts if others can play it. Exporting early finds problems while you still have time.",
     "result": "A build file that runs on a computer without the engine installed.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/project-browser.jpg",
     "difficulty": "Beginner",
     "minutes": 9,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "",
       "verified": true
     },
@@ -50,10 +50,21 @@
         ]
       ],
       "panel": "Build Profiles window",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/build-profiles.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/build-profiles.html",
+      "highlight": [
+        {
+          "label": "Build Profiles",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -66,10 +77,21 @@
         ]
       ],
       "panel": "Platforms menu",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/platforms-menu.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Platforms menu",
+          "box": [
+            16.25,
+            1.87,
+            12.34,
+            29.45
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -81,7 +103,7 @@
         ]
       ],
       "panel": "Export dialog",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-export-dialog.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/tutorials/export/exporting_projects.html"
@@ -119,17 +141,50 @@
         {
           "action": "Add your scene to the scene list.",
           "where": "File ▸ Build Profiles ▸ Scene List",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
+          "highlight": [
+            {
+              "label": "Build Profiles",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Pick Windows or Web and Build.",
           "where": "File ▸ Build Profiles ▸ Build",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
+          "highlight": [
+            {
+              "label": "Build Profiles",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Test on another computer.",
           "where": "Your checklist",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         }
       ],
       "check": "The build runs on another computer.",
@@ -145,17 +200,59 @@
         {
           "action": "Set Game Default Map.",
           "where": "Edit ▸ Project Settings ▸ Maps & Modes ▸ Game Default Map",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/project-settings.jpg",
+          "highlight": [
+            {
+              "label": "Project Settings",
+              "box": [
+                17.38,
+                17.24,
+                64.77,
+                61.06
+              ]
+            }
+          ]
         },
         {
           "action": "Package for Windows.",
           "where": "Platforms ▸ Windows ▸ Package Project",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/platforms-menu.jpg",
+          "highlight": [
+            {
+              "label": "Platforms menu",
+              "box": [
+                16.25,
+                1.87,
+                12.34,
+                29.45
+              ]
+            }
+          ]
         },
         {
           "action": "Test on another computer.",
           "where": "Your checklist",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         }
       ],
       "check": "The packaged game runs elsewhere.",

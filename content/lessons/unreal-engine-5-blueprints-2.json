@@ -9,14 +9,14 @@
     {
       "title": "Try it",
       "text": "Map movement input and feed the forward and right vectors into Add Movement Input.",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
       "code": "",
       "language": "plaintext"
     },
     {
       "title": "Review your result",
       "text": "Run the exercise for third-person character blueprint twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/play-output-log.jpg",
       "code": "",
       "language": "plaintext"
     }

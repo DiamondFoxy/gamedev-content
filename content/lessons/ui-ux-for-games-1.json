@@ -9,14 +9,14 @@
     {
       "title": "Try it",
       "text": "Sketch the shortest path from pause to changing volume.",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg",
       "code": "",
       "language": "plaintext"
     },
     {
       "title": "Review your result",
       "text": "Run the exercise for map a player task twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
       "code": "",
       "language": "plaintext"
     }

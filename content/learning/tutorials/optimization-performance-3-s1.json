@@ -8,7 +8,7 @@
     "goal": "Reuse bullets with an object pool instead of creating and destroying them.",
     "why": "Creating and destroying objects every frame causes garbage-collection stutters. Pools reuse objects.",
     "result": "Shooting that creates no new objects after warm-up.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/profiler.jpg",
     "difficulty": "Intermediate",
     "minutes": 11,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "Our editor has no object pooling. Closest alternative: limit Spawn with a Timer so few objects exist at once.",
       "verified": true
     },
@@ -54,10 +54,21 @@
         ]
       ],
       "panel": "Code editor and Profiler",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/profiler.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Pool.ObjectPool_1.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Pool.ObjectPool_1.html",
+      "highlight": [
+        {
+          "label": "Profiler",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -70,9 +81,29 @@
         ]
       ],
       "panel": "Event Graph",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
       "notes": "Unreal has no general Blueprint pool; reuse actors by hiding and disabling them.",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Event Graph",
+          "box": [
+            15.43,
+            8.76,
+            59.57,
+            87.07
+          ]
+        },
+        {
+          "label": "My Blueprint",
+          "box": [
+            0,
+            35.34,
+            15.31,
+            38.51
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -83,7 +114,7 @@
         ]
       ],
       "panel": "Script editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-script-editor.svg",
       "notes": "Godot uses reference counting for most objects, but reusing nodes still avoids instantiate costs.",
       "verified": true
     }
@@ -120,21 +151,54 @@
         {
           "action": "Create a pool.",
           "where": "Code editor",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
           "code": {
             "lang": "csharp",
             "text": "using UnityEngine.Pool;\n\nObjectPool<GameObject> pool;\nvoid Awake() => pool = new ObjectPool<GameObject>(\n    () => Instantiate(bullet),\n    b => b.SetActive(true),\n    b => b.SetActive(false));\n\npublic GameObject Fire() => pool.Get();\npublic void Return(GameObject b) => pool.Release(b);"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         },
         {
           "action": "Release bullets instead of destroying them.",
           "where": "Code editor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         },
         {
           "action": "Check GC Alloc in the Profiler while firing.",
           "where": "Window ▸ Analysis ▸ Profiler ▸ CPU Usage ▸ GC Alloc",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/profiler.jpg",
+          "highlight": [
+            {
+              "label": "Profiler",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         }
       ],
       "check": "GC Alloc stays at 0 while shooting after warm-up.",
@@ -150,17 +214,77 @@
         {
           "action": "Spawn 20 bullets at BeginPlay into an array.",
           "where": "Event Graph ▸ Right-click ▸ Spawn Actor from Class",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "To fire, take a hidden one, unhide and enable it.",
           "where": "Event Graph ▸ Right-click ▸ Set Actor Hidden In Game",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "On hit, hide and disable instead of Destroy.",
           "where": "Event Graph",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         }
       ],
       "check": "No new bullets spawn during play.",

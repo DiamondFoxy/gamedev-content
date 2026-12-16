@@ -8,7 +8,7 @@
     "goal": "Temporarily lowering one sound when another needs attention.",
     "why": "Ducking keeps important sounds (dialogue, warnings) clear by lowering music for a moment.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/audio-mixer.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-inspector.svg",
       "notes": "Our editor has no automatic ducking. Closest alternative: lower background sound values.",
       "verified": true
     },
@@ -52,10 +52,21 @@
         ]
       ],
       "panel": "Audio Mixer",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/audio-mixer.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/AudioMixer.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/AudioMixer.html",
+      "highlight": [
+        {
+          "label": "Audio Mixer",
+          "box": [
+            25.55,
+            34.2,
+            74.41,
+            62.5
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -70,9 +81,20 @@
         ]
       ],
       "panel": "Content Browser",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Content Browser",
+          "box": [
+            0,
+            65.52,
+            79.77,
+            30.32
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -87,7 +109,7 @@
         ]
       ],
       "panel": "Audio bus panel",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-audio-bus-panel.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/classes/class_audioeffectcompressor.html"
@@ -125,17 +147,50 @@
         {
           "action": "Add Duck Volume to the Music group.",
           "where": "Audio Mixer ▸ Music ▸ Add Effect ▸ Duck Volume",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/audio-mixer.jpg",
+          "highlight": [
+            {
+              "label": "Audio Mixer",
+              "box": [
+                25.55,
+                34.2,
+                74.41,
+                62.5
+              ]
+            }
+          ]
         },
         {
           "action": "Add Send on SFX/Voice to the Duck Volume.",
           "where": "Audio Mixer ▸ Voice ▸ Add Effect ▸ Send",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/audio-mixer.jpg",
+          "highlight": [
+            {
+              "label": "Audio Mixer",
+              "box": [
+                25.55,
+                34.2,
+                74.41,
+                62.5
+              ]
+            }
+          ]
         },
         {
           "action": "Tune Threshold and Attenuation.",
           "where": "Inspector ▸ Duck Volume",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         }
       ],
       "check": "Music dips when voice plays.",
@@ -151,17 +206,68 @@
         {
           "action": "Create a Sound Mix that lowers SC_Music.",
           "where": "Content Browser ▸ Add ▸ Audio ▸ Mix",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            }
+          ]
         },
         {
           "action": "Push it when dialogue starts.",
           "where": "Event Graph ▸ Push Sound Mix Modifier",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "Pop it after.",
           "where": "Event Graph ▸ Pop Sound Mix Modifier",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         }
       ],
       "code": {

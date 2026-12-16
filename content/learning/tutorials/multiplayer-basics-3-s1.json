@@ -8,7 +8,7 @@
     "goal": "Play your multiplayer game with 150 ms simulated latency and fix one thing that feels wrong.",
     "why": "Your local test has no delay, but real players do. Simulating latency reveals jitter and lag early.",
     "result": "A note of what broke at 150 ms and one fix you tested.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
     "difficulty": "Intermediate",
     "minutes": 11,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "Our editor has no network simulation. Closest alternative: note how a 150 ms delay would affect each action in your game.",
       "verified": true
     },
@@ -51,10 +51,21 @@
         ]
       ],
       "panel": "Inspector (Unity Transport)",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/package-manager.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://docs-multiplayer.unity3d.com/tools/current/tools-network-simulator/"
+      "docs": "https://docs-multiplayer.unity3d.com/tools/current/tools-network-simulator/",
+      "highlight": [
+        {
+          "label": "Package Manager",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -70,10 +81,21 @@
         ]
       ],
       "panel": "Editor Preferences",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/editor-preferences.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-network-emulation-in-unreal-engine?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-network-emulation-in-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Editor Preferences",
+          "box": [
+            17.38,
+            17.24,
+            64.77,
+            61.06
+          ]
+        }
+      ]
     },
     "godot": {
       "available": false,
@@ -85,7 +107,7 @@
         ]
       ],
       "panel": "Debug menu",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-debug-menu.svg",
       "notes": "Godot has no built-in latency simulator. Closest alternative: an OS-level tool (e.g. clumsy on Windows) or a timer that delays applying received state.",
       "verified": true
     }
@@ -122,22 +144,66 @@
         {
           "action": "Install Multiplayer Tools.",
           "where": "Window ▸ Package Manager ▸ Multiplayer Tools",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/package-manager.jpg",
+          "highlight": [
+            {
+              "label": "Package Manager",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Add a Network Simulator and choose a preset with ~150 ms.",
           "where": "Inspector ▸ Add Component ▸ Network Simulator",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Play as Host + Client.",
           "where": "NetworkManager ▸ Start Host",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Note what feels laggy and fix one thing.",
           "where": "Your notes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         }
       ],
       "check": "The game stays playable at 150 ms.",
@@ -153,17 +219,68 @@
         {
           "action": "Enable Network Emulation and choose the Average profile.",
           "where": "Edit ▸ Editor Preferences ▸ Level Editor ▸ Play ▸ Multiplayer Options",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/editor-preferences.jpg",
+          "highlight": [
+            {
+              "label": "Editor Preferences",
+              "box": [
+                17.38,
+                17.24,
+                64.77,
+                61.06
+              ]
+            }
+          ]
         },
         {
           "action": "Play as Client with 2 players.",
           "where": "Play ▸ ⋮ ▸ Net Mode ▸ Play As Client",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         },
         {
           "action": "Fix one laggy thing.",
           "where": "Your notes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         }
       ],
       "check": "The game remains playable with emulated latency.",

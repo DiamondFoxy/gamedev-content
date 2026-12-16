@@ -8,7 +8,7 @@
     "goal": "A session in which players try a game and share feedback.",
     "why": "Playtests show what players actually do, which is often not what you planned.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/play-output-log.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -29,7 +29,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "",
       "verified": true
     },
@@ -43,9 +43,20 @@
         ]
       ],
       "panel": "Build Profiles",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
       "notes": "Unity has no dedicated tool for this design idea. Closest alternative: share a build and observe.",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Build Profiles",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": false,
@@ -58,9 +69,20 @@
         ]
       ],
       "panel": "Platforms menu",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/platforms-menu.jpg",
       "notes": "Unreal has no dedicated tool for this design idea. Closest alternative: share a package and observe.",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Platforms menu",
+          "box": [
+            16.25,
+            1.87,
+            12.34,
+            29.45
+          ]
+        }
+      ]
     },
     "godot": {
       "available": false,
@@ -72,7 +94,7 @@
         ]
       ],
       "panel": "Export dialog",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-export-dialog.svg",
       "notes": "Godot has no dedicated tool for this design idea. Closest alternative: share an export and observe.",
       "verified": true
     }
@@ -109,17 +131,50 @@
         {
           "action": "Build the game.",
           "where": "File ▸ Build Profiles ▸ Build",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
+          "highlight": [
+            {
+              "label": "Build Profiles",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Watch testers.",
           "where": "Your notes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Fix one issue.",
           "where": "Inspector",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         }
       ],
       "check": "Notes from testers.",
@@ -135,17 +190,68 @@
         {
           "action": "Package.",
           "where": "Platforms ▸ Windows ▸ Package Project",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/platforms-menu.jpg",
+          "highlight": [
+            {
+              "label": "Platforms menu",
+              "box": [
+                16.25,
+                1.87,
+                12.34,
+                29.45
+              ]
+            }
+          ]
         },
         {
           "action": "Watch testers.",
           "where": "Your notes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         },
         {
           "action": "Fix one issue.",
           "where": "Blueprint editor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         }
       ],
       "check": "Notes from testers.",

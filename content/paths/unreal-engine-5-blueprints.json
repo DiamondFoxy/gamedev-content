@@ -6,7 +6,7 @@
   "pro": true,
   "position": 1,
   "difficulty": "Intermediate",
-  "cover": "",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
   "lessons": [
     {
       "id": "unreal-engine-5-blueprints-1",

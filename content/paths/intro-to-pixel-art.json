@@ -6,7 +6,7 @@
   "pro": false,
   "position": 7,
   "difficulty": "Beginner",
-  "cover": "",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-import.jpg",
   "lessons": [
     {
       "id": "intro-to-pixel-art-1",

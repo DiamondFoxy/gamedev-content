@@ -8,7 +8,7 @@
     "goal": "Open a door only when the player looks at it and presses the interact key.",
     "why": "Line traces let you interact with what the player is aiming at. The same idea powers doors, buttons, pickups and shooting.",
     "result": "A door that opens when you look at it and press E, and ignores you when you look away.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
     "difficulty": "Intermediate",
     "minutes": 11,
     "reward": {
@@ -33,7 +33,7 @@
         ]
       ],
       "panel": "Node list",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-node-list.svg",
       "notes": "Our editor has no ray traces. Closest alternative: use On Collision to react when the player touches the door.",
       "verified": true
     },
@@ -55,10 +55,30 @@
         ]
       ],
       "panel": "Project and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Physics.Raycast.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Physics.Raycast.html",
+      "highlight": [
+        {
+          "label": "Project window",
+          "box": [
+            0.04,
+            60.78,
+            76.33,
+            34.12
+          ]
+        },
+        {
+          "label": "Inspector",
+          "box": [
+            76.41,
+            7.76,
+            23.48,
+            87.21
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -77,10 +97,30 @@
         ]
       ],
       "panel": "Blueprint Event Graph",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-a-single-line-trace-raycast-by-channel-in-unreal-engine?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-a-single-line-trace-raycast-by-channel-in-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Event Graph",
+          "box": [
+            15.43,
+            8.76,
+            59.57,
+            87.07
+          ]
+        },
+        {
+          "label": "My Blueprint",
+          "box": [
+            0,
+            35.34,
+            15.31,
+            38.51
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -98,7 +138,7 @@
         ]
       ],
       "panel": "Scene dock and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-scene-dock-and-inspector.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/classes/class_raycast3d.html"
@@ -136,21 +176,54 @@
         {
           "action": "Give the door a Box Collider and a Door script with an Open() method.",
           "where": "Inspector ▸ Add Component ▸ Box Collider",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Add an Interact script to the camera.",
           "where": "Inspector ▸ Add Component ▸ Interact",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
           "code": {
             "lang": "csharp",
             "text": "using UnityEngine;\nusing UnityEngine.InputSystem;\n\npublic class Interact : MonoBehaviour\n{\n    void Update()\n    {\n        if (!Keyboard.current.eKey.wasPressedThisFrame) return;\n        if (Physics.Raycast(transform.position, transform.forward, out var hit, 3f)\n            && hit.collider.TryGetComponent(out Door door))\n            door.Open();\n    }\n}"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Press Play, look at the door and press E.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         }
       ],
       "check": "The door opens only when you look at it within 3 m.",
@@ -166,26 +239,88 @@
         {
           "action": "Create BPI_Interact with a function Interact.",
           "where": "Content Browser ▸ Add ▸ Blueprints ▸ Blueprint Interface",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            }
+          ]
         },
         {
           "action": "In BP_Door, add the interface (Class Settings ▸ Interfaces) and implement Interact to rotate the door.",
           "where": "Class Settings ▸ Details ▸ Interfaces ▸ Add",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                79.88,
+                34.05,
+                20.12,
+                61.78
+              ]
+            }
+          ]
         },
         {
           "action": "In BP_Player, on IA_Interact, trace from the camera.",
           "where": "Event Graph ▸ Right-click ▸ Line Trace By Channel",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
           "code": {
             "lang": "blueprint",
             "text": "IA_Interact (Started)\n  → Line Trace By Channel (Start = Camera World Location,\n                          End = Start + Camera Forward × 300)\n  → Break Hit Result → Hit Actor\n  → Does Implement Interface (BPI_Interact) → Branch\n  → Interact (Message)"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "Press Play and look at the door.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         }
       ],
       "check": "Looking at the door and pressing E opens it; looking away does nothing.",

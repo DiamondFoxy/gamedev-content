@@ -8,7 +8,7 @@
     "goal": "Two-dimensional coordinates that locate a point on a texture.",
     "why": "UVs map a texture onto a surface. Understanding them helps you fix stretched textures and write shaders.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/material-editor.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -29,7 +29,7 @@
         ]
       ],
       "panel": "Assets",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-assets.svg",
       "notes": "Our editor has no UV editing. Closest alternative: observe how sprites map their image.",
       "verified": true
     },
@@ -45,9 +45,20 @@
         ]
       ],
       "panel": "Shader Graph",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/shader-graph.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Shader Graph",
+          "box": [
+            18.83,
+            7.76,
+            57.42,
+            50.65
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -60,9 +71,20 @@
         ]
       ],
       "panel": "Material Editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/material-editor.jpg",
       "notes": "",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Material Editor",
+          "box": [
+            0,
+            2.87,
+            100,
+            93.03
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -73,7 +95,7 @@
         ]
       ],
       "panel": "Shader editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-shader-editor.svg",
       "notes": "",
       "verified": true
     }
@@ -110,17 +132,59 @@
         {
           "action": "Open a Shader Graph.",
           "where": "Project ▸ double-click",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
+          "highlight": [
+            {
+              "label": "Project window",
+              "box": [
+                0.04,
+                60.78,
+                76.33,
+                34.12
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Add a UV node.",
           "where": "Shader Graph ▸ Create Node ▸ UV",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/shader-graph.jpg",
+          "highlight": [
+            {
+              "label": "Shader Graph",
+              "box": [
+                18.83,
+                7.76,
+                57.42,
+                50.65
+              ]
+            }
+          ]
         },
         {
           "action": "Connect to Base Color.",
           "where": "Shader Graph",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/shader-graph.jpg",
+          "highlight": [
+            {
+              "label": "Shader Graph",
+              "box": [
+                18.83,
+                7.76,
+                57.42,
+                50.65
+              ]
+            }
+          ]
         }
       ],
       "check": "A red-green gradient shows.",
@@ -136,17 +200,50 @@
         {
           "action": "Open a Material.",
           "where": "Content Browser",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            }
+          ]
         },
         {
           "action": "Add TexCoord.",
           "where": "Material Graph ▸ Right-click ▸ TexCoord",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/material-editor.jpg",
+          "highlight": [
+            {
+              "label": "Material Editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Connect to Base Color.",
           "where": "Material Graph",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/material-editor.jpg",
+          "highlight": [
+            {
+              "label": "Material Editor",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         }
       ],
       "check": "A gradient shows.",

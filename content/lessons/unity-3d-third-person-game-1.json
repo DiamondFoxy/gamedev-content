@@ -9,14 +9,14 @@
     {
       "title": "Try it",
       "text": "Create a capsule with a CharacterController and move on the ground plane.",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/play-output-log.jpg",
       "code": "",
       "language": "plaintext"
     },
     {
       "title": "Review your result",
       "text": "Run the exercise for set up a controller twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/play-output-log.jpg",
       "code": "",
       "language": "plaintext"
     }

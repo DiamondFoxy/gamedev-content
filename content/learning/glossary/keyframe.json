@@ -8,7 +8,7 @@
     "goal": "A pose or value that anchors an animation.",
     "why": "Keyframes set the important poses; the engine fills the frames between. Good keys make animation readable.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/animation.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -29,7 +29,7 @@
         ]
       ],
       "panel": "Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-inspector.svg",
       "notes": "Our editor has no timeline. Closest alternative: plan keys on paper.",
       "verified": true
     },
@@ -44,10 +44,21 @@
         ]
       ],
       "panel": "Animation window",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/animation.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/AnimationEditorGuide.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/AnimationEditorGuide.html",
+      "highlight": [
+        {
+          "label": "Animation",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -60,9 +71,20 @@
         ]
       ],
       "panel": "Sequencer",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/sequencer.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Sequencer",
+          "box": [
+            0,
+            2.87,
+            100,
+            93.03
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -78,7 +100,7 @@
         ]
       ],
       "panel": "Animation panel and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-animation-panel-and-inspector.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/tutorials/animation/introduction.html"
@@ -116,17 +138,50 @@
         {
           "action": "Open the Animation window.",
           "where": "Window ▸ Animation ▸ Animation",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/animation.jpg",
+          "highlight": [
+            {
+              "label": "Animation",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Press Record.",
           "where": "Animation window ▸ Record",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/animation.jpg",
+          "highlight": [
+            {
+              "label": "Animation",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Change a value at a time to add a key.",
           "where": "Inspector",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         }
       ],
       "check": "Keys appear on the timeline.",
@@ -142,17 +197,50 @@
         {
           "action": "Add a Level Sequence.",
           "where": "Toolbar ▸ Cinematics ▸ Add Level Sequence",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         },
         {
           "action": "Add an actor track.",
           "where": "Sequencer ▸ + Track",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/sequencer.jpg",
+          "highlight": [
+            {
+              "label": "Sequencer",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Press Enter to key a value.",
           "where": "Sequencer",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/sequencer.jpg",
+          "highlight": [
+            {
+              "label": "Sequencer",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         }
       ],
       "check": "Keys appear on the track.",

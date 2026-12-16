@@ -8,7 +8,7 @@
     "goal": "Choose premium, free with ads, or free with purchases, and set it up for one item.",
     "why": "Pricing shapes design. A premium game sells the whole experience; free games must earn trust before asking for money.",
     "result": "A written pricing choice with reasons and one priced item or store price.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
     "difficulty": "Intermediate",
     "minutes": 11,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "Our editor has no store or in-app purchase tools. Closest alternative: export to Web and set the price on your store page (e.g. itch.io).",
       "verified": true
     },
@@ -47,10 +47,21 @@
         ]
       ],
       "panel": "Package Manager",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/package-manager.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://docs.unity.com/ugs/en-us/manual/iap/manual/overview"
+      "docs": "https://docs.unity.com/ugs/en-us/manual/iap/manual/overview",
+      "highlight": [
+        {
+          "label": "Package Manager",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -63,9 +74,20 @@
         ]
       ],
       "panel": "Plugins window",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/plugins.jpg",
       "notes": "Unreal sells through each platform's online subsystem.",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Plugins",
+          "box": [
+            17.38,
+            17.24,
+            64.77,
+            61.06
+          ]
+        }
+      ]
     },
     "godot": {
       "available": false,
@@ -78,7 +100,7 @@
         ]
       ],
       "panel": "AssetLib",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-assetlib.svg",
       "notes": "Godot has no built-in purchases. Closest alternative: an official store plugin (e.g. the Google Play Billing plugin) or a premium price on the store page.",
       "verified": true
     }
@@ -115,17 +137,50 @@
         {
           "action": "Write your model and why.",
           "where": "Your notes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "If you sell items, install In-App Purchasing.",
           "where": "Window ▸ Package Manager ▸ Unity Registry ▸ In-App Purchasing",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/package-manager.jpg",
+          "highlight": [
+            {
+              "label": "Package Manager",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Define one product ID that matches your store.",
           "where": "IAP Catalog",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         }
       ],
       "check": "One product is defined, or a premium price is set in the store.",
@@ -141,17 +196,68 @@
         {
           "action": "Write your model and why.",
           "where": "Your notes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         },
         {
           "action": "Enable your store's Online Subsystem plugin.",
           "where": "Edit ▸ Plugins ▸ Online Platform",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/plugins.jpg",
+          "highlight": [
+            {
+              "label": "Plugins",
+              "box": [
+                17.38,
+                17.24,
+                64.77,
+                61.06
+              ]
+            }
+          ]
         },
         {
           "action": "Set the price on the store dashboard.",
           "where": "Store dashboard",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         }
       ],
       "check": "The store page shows your chosen price model.",

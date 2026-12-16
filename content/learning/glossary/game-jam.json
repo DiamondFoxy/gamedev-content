@@ -8,7 +8,7 @@
     "goal": "A time-limited event for making a game.",
     "why": "Jams teach you to scope small and finish. Finished small games build skills faster than unfinished big ones.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/project-browser.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -28,7 +28,7 @@
         ]
       ],
       "panel": "Create",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create.svg",
       "notes": "",
       "verified": true
     },
@@ -43,7 +43,7 @@
         ]
       ],
       "panel": "Unity Hub",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/unity/u1-hub.jpg",
       "notes": "Unity has no dedicated tool for this design idea. Closest alternative: start from a template.",
       "verified": true
     },
@@ -57,9 +57,20 @@
         ]
       ],
       "panel": "Project Browser",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/project-browser.jpg",
       "notes": "Unreal has no dedicated tool for this design idea. Closest alternative: start from a template.",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "New Project (Project Browser)",
+          "box": [
+            20.94,
+            11.14,
+            58.01,
+            76.01
+          ]
+        }
+      ]
     },
     "godot": {
       "available": false,
@@ -71,7 +82,7 @@
         ]
       ],
       "panel": "Project Manager",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-project-manager.svg",
       "notes": "Godot has no dedicated tool for this design idea. Closest alternative: start a small new project.",
       "verified": true
     }
@@ -108,17 +119,39 @@
         {
           "action": "Start from a template.",
           "where": "Unity Hub ▸ New project",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/unity/u1-hub.jpg"
         },
         {
           "action": "Build the core mechanic.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         },
         {
           "action": "Build for Web.",
           "where": "File ▸ Build Profiles ▸ Web",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
+          "highlight": [
+            {
+              "label": "Build Profiles",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         }
       ],
       "check": "Submitted build.",
@@ -134,17 +167,50 @@
         {
           "action": "Start from a template.",
           "where": "Unreal Project Browser ▸ Games",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/project-browser.jpg",
+          "highlight": [
+            {
+              "label": "New Project (Project Browser)",
+              "box": [
+                20.94,
+                11.14,
+                58.01,
+                76.01
+              ]
+            }
+          ]
         },
         {
           "action": "Build the core mechanic.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         },
         {
           "action": "Package.",
           "where": "Platforms ▸ Windows ▸ Package Project",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/platforms-menu.jpg",
+          "highlight": [
+            {
+              "label": "Platforms menu",
+              "box": [
+                16.25,
+                1.87,
+                12.34,
+                29.45
+              ]
+            }
+          ]
         }
       ],
       "check": "Submitted build.",

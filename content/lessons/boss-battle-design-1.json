@@ -1,0 +1,34 @@
+{
+  "id": "boss-battle-design-1",
+  "path_id": "boss-battle-design",
+  "title": "Telegraph attacks",
+  "position": 0,
+  "duration": 12,
+  "pro": false,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Flash and play a sound half a second before each boss attack.",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/ai-controller.jpg",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for telegraph attacks twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Telegraph attacks”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

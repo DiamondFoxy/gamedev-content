@@ -6,7 +6,7 @@
   "pro": true,
   "position": 11,
   "difficulty": "Intermediate",
-  "cover": "",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/play-output-log.jpg",
   "lessons": [
     {
       "id": "unity-3d-third-person-game-1",

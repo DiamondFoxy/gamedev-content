@@ -6,7 +6,7 @@
   "pro": true,
   "position": 12,
   "difficulty": "Intermediate",
-  "cover": "",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/material-editor.jpg",
   "lessons": [
     {
       "id": "shaders-vfx-1",

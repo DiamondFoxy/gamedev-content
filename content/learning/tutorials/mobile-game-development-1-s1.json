@@ -8,7 +8,7 @@
     "goal": "Add on-screen touch buttons for move and jump with thumb-sized hit areas.",
     "why": "Touch has no keys. Big, well-placed buttons make mobile controls feel good.",
     "result": "Left/right and jump buttons at least 48 dp wide that work on a phone.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/device-simulator.jpg",
     "difficulty": "Intermediate",
     "minutes": 7,
     "reward": {
@@ -40,7 +40,7 @@
         ]
       ],
       "panel": "Node list",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-node-list.svg",
       "notes": "",
       "verified": true
     },
@@ -61,10 +61,30 @@
         ]
       ],
       "panel": "Hierarchy and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.11/manual/OnScreen.html"
+      "docs": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.11/manual/OnScreen.html",
+      "highlight": [
+        {
+          "label": "Hierarchy",
+          "box": [
+            0.04,
+            7.76,
+            18.79,
+            50.65
+          ]
+        },
+        {
+          "label": "Inspector",
+          "box": [
+            76.41,
+            7.76,
+            23.48,
+            87.21
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -80,10 +100,21 @@
         ]
       ],
       "panel": "Project Settings",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/project-settings.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-touch-interface-in-unreal-engine?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-touch-interface-in-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Project Settings",
+          "box": [
+            17.38,
+            17.24,
+            64.77,
+            61.06
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -103,7 +134,7 @@
         ]
       ],
       "panel": "Scene dock and Project Settings",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-scene-dock-and-project-settings.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/classes/class_touchscreenbutton.html"
@@ -141,22 +172,75 @@
         {
           "action": "Create a UI Button for Jump.",
           "where": "Hierarchy ▸ Right-click ▸ UI ▸ Button - TextMeshPro",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Hierarchy",
+              "box": [
+                0.04,
+                7.76,
+                18.79,
+                50.65
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Add On-Screen Button and set Control Path to <Keyboard>/space.",
           "where": "Inspector ▸ Add Component ▸ On-Screen Button",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Add an On-Screen Stick for movement.",
           "where": "Inspector ▸ Add Component ▸ On-Screen Stick",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Test with the Device Simulator.",
           "where": "Window ▸ General ▸ Device Simulator",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/device-simulator.jpg",
+          "highlight": [
+            {
+              "label": "Device Simulator",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         }
       ],
       "check": "Touching the buttons moves and jumps.",
@@ -172,17 +256,59 @@
         {
           "action": "Set Default Touch Interface (e.g. DefaultVirtualJoysticks).",
           "where": "Edit ▸ Project Settings ▸ Engine ▸ Input ▸ Mobile",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/project-settings.jpg",
+          "highlight": [
+            {
+              "label": "Project Settings",
+              "box": [
+                17.38,
+                17.24,
+                64.77,
+                61.06
+              ]
+            }
+          ]
         },
         {
           "action": "Tick Always Show Touch Interface to test on desktop.",
           "where": "Edit ▸ Project Settings ▸ Engine ▸ Input ▸ Mobile",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/project-settings.jpg",
+          "highlight": [
+            {
+              "label": "Project Settings",
+              "box": [
+                17.38,
+                17.24,
+                64.77,
+                61.06
+              ]
+            }
+          ]
         },
         {
           "action": "Play in Mobile Preview.",
           "where": "Play ▸ ⋮ ▸ Mobile Preview ES3.1",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         }
       ],
       "check": "Virtual joysticks control the character.",

@@ -1,0 +1,37 @@
+{
+  "id": "boss-battle-design",
+  "title": "Boss Battle Design",
+  "category": "Game Design",
+  "description": "Build a boss with clear warnings, phases and openings to strike back.",
+  "pro": false,
+  "position": 21,
+  "difficulty": "Intermediate",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/ai-controller.jpg",
+  "reward": true,
+  "lessons": [
+    {
+      "id": "boss-battle-design-1",
+      "path_id": "boss-battle-design",
+      "title": "Telegraph attacks",
+      "position": 0,
+      "duration": 12,
+      "pro": false
+    },
+    {
+      "id": "boss-battle-design-2",
+      "path_id": "boss-battle-design",
+      "title": "Phases at thresholds",
+      "position": 1,
+      "duration": 15,
+      "pro": false
+    },
+    {
+      "id": "boss-battle-design-3",
+      "path_id": "boss-battle-design",
+      "title": "Openings to strike",
+      "position": 2,
+      "duration": 18,
+      "pro": false
+    }
+  ]
+}

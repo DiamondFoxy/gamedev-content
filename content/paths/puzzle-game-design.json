@@ -1,0 +1,37 @@
+{
+  "id": "puzzle-game-design",
+  "title": "Puzzle Game Design",
+  "category": "Game Design",
+  "description": "Design puzzles that teach one rule at a time and hint without spoiling.",
+  "pro": false,
+  "position": 19,
+  "difficulty": "Intermediate",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+  "reward": true,
+  "lessons": [
+    {
+      "id": "puzzle-game-design-1",
+      "path_id": "puzzle-game-design",
+      "title": "Teach one rule",
+      "position": 0,
+      "duration": 12,
+      "pro": false
+    },
+    {
+      "id": "puzzle-game-design-2",
+      "path_id": "puzzle-game-design",
+      "title": "Combine two rules",
+      "position": 1,
+      "duration": 15,
+      "pro": false
+    },
+    {
+      "id": "puzzle-game-design-3",
+      "path_id": "puzzle-game-design",
+      "title": "Hint without spoiling",
+      "position": 2,
+      "duration": 18,
+      "pro": false
+    }
+  ]
+}

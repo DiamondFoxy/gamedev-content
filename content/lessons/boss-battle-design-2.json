@@ -1,0 +1,34 @@
+{
+  "id": "boss-battle-design-2",
+  "path_id": "boss-battle-design",
+  "title": "Phases at thresholds",
+  "position": 1,
+  "duration": 15,
+  "pro": false,
+  "steps": [
+    {
+      "title": "Try it",
+      "text": "Switch to a faster pattern when the boss drops below half health.",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/ai-controller.jpg",
+      "code": "",
+      "language": "plaintext"
+    },
+    {
+      "title": "Review your result",
+      "text": "Run the exercise for phases at thresholds twice. Record what you expect, compare it with what happens, and change one thing based on your observations.",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+      "code": "",
+      "language": "plaintext"
+    }
+  ],
+  "quiz": {
+    "question": "How can you verify your result in “Phases at thresholds”?",
+    "choices": [
+      "Assume the first result is correct",
+      "Compare what happens with an expectation",
+      "Add unrelated features first"
+    ],
+    "answer": 1
+  },
+  "video": ""
+}

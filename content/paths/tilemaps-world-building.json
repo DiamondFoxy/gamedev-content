@@ -1,0 +1,37 @@
+{
+  "id": "tilemaps-world-building",
+  "title": "Tilemaps & World Building",
+  "category": "Art",
+  "description": "Paint levels with tiles, auto-tiling rules and parallax backgrounds.",
+  "pro": false,
+  "position": 23,
+  "difficulty": "Intermediate",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/tile-map-editor.jpg",
+  "reward": true,
+  "lessons": [
+    {
+      "id": "tilemaps-world-building-1",
+      "path_id": "tilemaps-world-building",
+      "title": "Paint a tilemap",
+      "position": 0,
+      "duration": 12,
+      "pro": false
+    },
+    {
+      "id": "tilemaps-world-building-2",
+      "path_id": "tilemaps-world-building",
+      "title": "Auto-tiling rules",
+      "position": 1,
+      "duration": 15,
+      "pro": false
+    },
+    {
+      "id": "tilemaps-world-building-3",
+      "path_id": "tilemaps-world-building",
+      "title": "Parallax backgrounds",
+      "position": 2,
+      "duration": 18,
+      "pro": false
+    }
+  ]
+}

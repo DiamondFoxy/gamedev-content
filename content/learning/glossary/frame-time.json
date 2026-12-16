@@ -8,7 +8,7 @@
     "goal": "The elapsed time needed to produce a frame.",
     "why": "Frame time shows how long each frame takes. 16.6 ms or less means 60 FPS.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/profiler.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -29,7 +29,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "Our editor has no frame-time display. Closest alternative: watch for stutters and reduce objects.",
       "verified": true
     },
@@ -44,10 +44,21 @@
         ]
       ],
       "panel": "Profiler",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/profiler.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/Profiler.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/Profiler.html",
+      "highlight": [
+        {
+          "label": "Profiler",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -60,10 +71,30 @@
         ]
       ],
       "panel": "Console",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/stat-commands-in-unreal-engine?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/stat-commands-in-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Level viewport",
+          "box": [
+            0,
+            8.91,
+            79.77,
+            56.47
+          ]
+        },
+        {
+          "label": "Console (Cmd)",
+          "box": [
+            12.42,
+            95.98,
+            19.69,
+            3.02
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -76,7 +107,7 @@
         ]
       ],
       "panel": "Debugger panel",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-debugger-panel.svg",
       "notes": "",
       "verified": true
     }
@@ -113,17 +144,50 @@
         {
           "action": "Open the Profiler.",
           "where": "Window ▸ Analysis ▸ Profiler",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/profiler.jpg",
+          "highlight": [
+            {
+              "label": "Profiler",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Play and record.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         },
         {
           "action": "Read CPU frame time.",
           "where": "Profiler ▸ CPU Usage",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/profiler.jpg",
+          "highlight": [
+            {
+              "label": "Profiler",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         }
       ],
       "code": {
@@ -143,17 +207,68 @@
         {
           "action": "Play.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         },
         {
           "action": "Open the console with `.",
           "where": "Viewport ▸ `",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         },
         {
           "action": "Type stat unit.",
           "where": "Console ▸ stat unit",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Console (Cmd)",
+              "box": [
+                12.42,
+                95.98,
+                19.69,
+                3.02
+              ]
+            }
+          ]
         }
       ],
       "check": "Frame, Game, Draw and GPU times show.",

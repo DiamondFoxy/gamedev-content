@@ -6,7 +6,7 @@
   "pro": false,
   "position": 3,
   "difficulty": "Beginner",
-  "cover": "",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/art/godot-4-fundamentals.svg",
   "lessons": [
     {
       "id": "godot-4-fundamentals-1",

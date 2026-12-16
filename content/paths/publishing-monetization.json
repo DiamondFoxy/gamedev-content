@@ -6,7 +6,7 @@
   "pro": true,
   "position": 5,
   "difficulty": "Intermediate",
-  "cover": "",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg",
   "lessons": [
     {
       "id": "publishing-monetization-1",

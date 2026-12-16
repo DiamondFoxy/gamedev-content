@@ -8,7 +8,7 @@
     "goal": "Write a one-page plan with one mechanic, one level and a must/nice list that fits 48 hours.",
     "why": "Most jam games fail by being too big. A tiny scope you finish beats a big one you don't.",
     "result": "A one-page plan with must-haves you can build by Saturday night.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/project-browser.jpg",
     "difficulty": "Beginner",
     "minutes": 7,
     "reward": {
@@ -38,7 +38,7 @@
         ]
       ],
       "panel": "Create",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create.svg",
       "notes": "",
       "verified": true
     },
@@ -53,7 +53,7 @@
         ]
       ],
       "panel": "Unity Hub",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/unity/u1-hub.jpg",
       "notes": "",
       "verified": true
     },
@@ -68,9 +68,20 @@
         ]
       ],
       "panel": "Project Browser",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/project-browser.jpg",
       "notes": "",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "New Project (Project Browser)",
+          "box": [
+            20.94,
+            11.14,
+            58.01,
+            76.01
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -82,7 +93,7 @@
         ]
       ],
       "panel": "Project Manager",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-project-manager.svg",
       "notes": "",
       "verified": true
     }
@@ -119,17 +130,39 @@
         {
           "action": "Start from a template.",
           "where": "Unity Hub ▸ New project ▸ Universal 2D",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/unity/u1-hub.jpg"
         },
         {
           "action": "Write the one-page plan.",
           "where": "Your notes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Build the core mechanic first.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         }
       ],
       "check": "Core mechanic is playable on day one.",
@@ -145,17 +178,59 @@
         {
           "action": "Start from a template.",
           "where": "Unreal Project Browser ▸ Games ▸ Third Person",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/project-browser.jpg",
+          "highlight": [
+            {
+              "label": "New Project (Project Browser)",
+              "box": [
+                20.94,
+                11.14,
+                58.01,
+                76.01
+              ]
+            }
+          ]
         },
         {
           "action": "Write the plan.",
           "where": "Your notes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         },
         {
           "action": "Build the core mechanic first.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         }
       ],
       "check": "Core mechanic works on day one.",

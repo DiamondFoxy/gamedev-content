@@ -8,7 +8,7 @@
     "goal": "Move damage into a method that returns the new health, and test it with a quick check.",
     "why": "Methods give one name to one job. Small methods are easy to test and reuse.",
     "result": "A Damage method with a test that proves health never goes below 0.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
     "difficulty": "Beginner",
     "minutes": 11,
     "reward": {
@@ -33,7 +33,7 @@
         ]
       ],
       "panel": "Node list",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-node-list.svg",
       "notes": "Our editor has no custom methods or tests. Closest alternative: use Compare to check a value and Show Text to display the result.",
       "verified": true
     },
@@ -55,10 +55,21 @@
         ]
       ],
       "panel": "Test Runner window",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/test-runner.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://docs.unity3d.com/Packages/com.unity.test-framework@1.4/manual/index.html"
+      "docs": "https://docs.unity3d.com/Packages/com.unity.test-framework@1.4/manual/index.html",
+      "highlight": [
+        {
+          "label": "Test Runner",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -76,10 +87,30 @@
         ]
       ],
       "panel": "My Blueprint",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprint-functions-in-unreal-engine?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprint-functions-in-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "My Blueprint",
+          "box": [
+            0,
+            35.34,
+            15.31,
+            38.51
+          ]
+        },
+        {
+          "label": "Details",
+          "box": [
+            75.08,
+            8.76,
+            24.92,
+            87.07
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -94,7 +125,7 @@
         ]
       ],
       "panel": "Script editor and Output",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-script-editor-and-output.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/tutorials/scripting/gdscript/gdscript_basics.html#functions"
@@ -132,26 +163,59 @@
         {
           "action": "Write a static method.",
           "where": "Code editor",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
           "code": {
             "lang": "csharp",
             "text": "public static class Rules\n{\n    public static int Damage(int health, int amount) =>\n        Mathf.Max(0, health - amount);\n}"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         },
         {
           "action": "Create an Edit Mode test assembly and test.",
           "where": "Window ▸ General ▸ Test Runner ▸ Create EditMode Test Assembly Folder",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/test-runner.jpg",
           "code": {
             "lang": "csharp",
             "text": "using NUnit.Framework;\n\npublic class RulesTests\n{\n    [Test]\n    public void HealthStopsAtZero() =>\n        Assert.AreEqual(0, Rules.Damage(5, 10));\n}"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Test Runner",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Click Run All.",
           "where": "Test Runner ▸ Run All",
-          "image": "",
-          "see": "A green tick next to HealthStopsAtZero."
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/test-runner.jpg",
+          "see": "A green tick next to HealthStopsAtZero.",
+          "highlight": [
+            {
+              "label": "Test Runner",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         }
       ],
       "check": "The test passes with a green tick.",
@@ -167,26 +231,97 @@
         {
           "action": "Add a function Damage with inputs Health and Amount and output NewHealth.",
           "where": "My Blueprint ▸ Functions ▸ +",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg",
+          "highlight": [
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                75.08,
+                8.76,
+                24.92,
+                87.07
+              ]
+            }
+          ]
         },
         {
           "action": "Return Max(0, Health − Amount).",
           "where": "Function graph",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
           "code": {
             "lang": "blueprint",
             "text": "Damage(Health, Amount) → Max (Integer)(0, Health − Amount) → Return Node (NewHealth)"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         },
         {
           "action": "On BeginPlay, call Damage(5, 10) and print the result.",
           "where": "Event Graph ▸ Right-click ▸ Print String",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "Play and check it prints 0.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         }
       ],
       "check": "It prints 0.",

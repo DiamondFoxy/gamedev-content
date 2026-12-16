@@ -6,7 +6,7 @@
   "pro": false,
   "position": 6,
   "difficulty": "Beginner",
-  "cover": "",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
   "lessons": [
     {
       "id": "c-for-game-developers-1",

@@ -8,7 +8,7 @@
     "goal": "Record a 30–60 s gameplay clip and 3 screenshots for each project.",
     "why": "Many reviewers won't download a build. A short clip proves the game works in seconds.",
     "result": "A clip and three screenshots per project.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/project-settings-player.jpg",
     "difficulty": "Intermediate",
     "minutes": 9,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "",
       "verified": true
     },
@@ -47,10 +47,21 @@
         ]
       ],
       "panel": "Recorder window",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/recorder.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://docs.unity3d.com/Packages/com.unity.recorder@5.1/manual/index.html"
+      "docs": "https://docs.unity3d.com/Packages/com.unity.recorder@5.1/manual/index.html",
+      "highlight": [
+        {
+          "label": "Recorder",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -63,9 +74,29 @@
         ]
       ],
       "panel": "Console",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
       "notes": "",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Level viewport",
+          "box": [
+            0,
+            8.91,
+            79.77,
+            56.47
+          ]
+        },
+        {
+          "label": "Console (Cmd)",
+          "box": [
+            12.42,
+            95.98,
+            19.69,
+            3.02
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -83,7 +114,7 @@
         ]
       ],
       "panel": "Run bar and Project Settings",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-run-bar-and-project-settings.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/tutorials/animation/creating_movies.html"
@@ -121,17 +152,50 @@
         {
           "action": "Install Recorder and open the window.",
           "where": "Window ▸ General ▸ Recorder ▸ Recorder Window",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/recorder.jpg",
+          "highlight": [
+            {
+              "label": "Recorder",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Add a Movie recorder and an Image recorder.",
           "where": "Recorder ▸ Add Recorder",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/recorder.jpg",
+          "highlight": [
+            {
+              "label": "Recorder",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Play and record.",
           "where": "Recorder ▸ Start Recording",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/recorder.jpg",
+          "highlight": [
+            {
+              "label": "Recorder",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         }
       ],
       "check": "You have an MP4 and screenshots.",
@@ -147,17 +211,68 @@
         {
           "action": "Play and record with your OS recorder.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         },
         {
           "action": "Take screenshots with HighResShot 1.",
           "where": "Console (`) ▸ HighResShot 1",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Console (Cmd)",
+              "box": [
+                12.42,
+                95.98,
+                19.69,
+                3.02
+              ]
+            }
+          ]
         },
         {
           "action": "Find them in Saved/Screenshots.",
           "where": "Project folder ▸ Saved ▸ Screenshots",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         }
       ],
       "check": "Clip and screenshots captured.",

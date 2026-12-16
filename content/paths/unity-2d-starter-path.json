@@ -6,7 +6,7 @@
   "pro": false,
   "position": 0,
   "difficulty": "Beginner",
-  "cover": "",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
   "lessons": [
     {
       "id": "unity-2d-starter-path-1",

@@ -1,0 +1,37 @@
+{
+  "id": "roguelike-dungeons",
+  "title": "Roguelike Dungeons",
+  "category": "Programming",
+  "description": "Generate seeded dungeons, connect every room and keep each run fair.",
+  "pro": false,
+  "position": 20,
+  "difficulty": "Intermediate",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/tile-palette.jpg",
+  "reward": true,
+  "lessons": [
+    {
+      "id": "roguelike-dungeons-1",
+      "path_id": "roguelike-dungeons",
+      "title": "Seeded rooms",
+      "position": 0,
+      "duration": 12,
+      "pro": false
+    },
+    {
+      "id": "roguelike-dungeons-2",
+      "path_id": "roguelike-dungeons",
+      "title": "Connect the rooms",
+      "position": 1,
+      "duration": 15,
+      "pro": false
+    },
+    {
+      "id": "roguelike-dungeons-3",
+      "path_id": "roguelike-dungeons",
+      "title": "Fair runs",
+      "position": 2,
+      "duration": 18,
+      "pro": false
+    }
+  ]
+}

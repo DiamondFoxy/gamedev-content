@@ -8,7 +8,7 @@
     "goal": "Measure the player's jump distance and height and build gaps that fit them.",
     "why": "If gaps don't match the player's abilities, levels feel unfair. Measurements turn guesswork into rules.",
     "result": "A note with max jump distance and height, and a test gap at each size.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-place-actors.jpg",
     "difficulty": "Beginner",
     "minutes": 11,
     "reward": {
@@ -37,7 +37,7 @@
         ]
       ],
       "panel": "Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-inspector.svg",
       "notes": "",
       "verified": true
     },
@@ -57,9 +57,29 @@
         ]
       ],
       "panel": "Scene view and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-ground.jpg",
       "notes": "",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Hierarchy",
+          "box": [
+            0.04,
+            7.76,
+            18.79,
+            50.65
+          ]
+        },
+        {
+          "label": "Scene view",
+          "box": [
+            18.91,
+            7.76,
+            57.42,
+            50.65
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -76,9 +96,29 @@
         ]
       ],
       "panel": "Level viewport",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Level viewport",
+          "box": [
+            0,
+            8.91,
+            79.77,
+            56.47
+          ]
+        },
+        {
+          "label": "Outliner",
+          "box": [
+            79.88,
+            8.76,
+            20.12,
+            25.14
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -91,7 +131,7 @@
         ]
       ],
       "panel": "2D viewport",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-2d-viewport.svg",
       "notes": "",
       "verified": false,
       "docs": "https://docs.godotengine.org/en/4.3/tutorials/editor/inspector_dock.html"
@@ -129,26 +169,70 @@
         {
           "action": "Place blocks 2, 3, 4 and 5 units apart.",
           "where": "Inspector ▸ Transform ▸ Position",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Play and try each gap.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         },
         {
           "action": "Log the jump apex in code.",
           "where": "Code editor",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
           "code": {
             "lang": "csharp",
             "text": "float apex;\nvoid Update() { apex = Mathf.Max(apex, transform.position.y); }"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         },
         {
           "action": "Write down the max distance and height.",
           "where": "Your notes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         }
       ],
       "check": "You have measured limits.",
@@ -164,17 +248,68 @@
         {
           "action": "In an orthographic view, middle-mouse drag to measure distances.",
           "where": "Viewport ▸ Middle-mouse drag",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         },
         {
           "action": "Place platforms at 200, 300, 400 cm gaps.",
           "where": "Details panel ▸ Transform",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            },
+            {
+              "label": "Details",
+              "box": [
+                79.88,
+                34.05,
+                20.12,
+                61.78
+              ]
+            }
+          ]
         },
         {
           "action": "Play and test each gap.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         }
       ],
       "check": "You know which gaps work.",

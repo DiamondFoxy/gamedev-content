@@ -8,7 +8,7 @@
     "goal": "Move a third-person character with Enhanced Input and Add Movement Input.",
     "why": "Enhanced Input separates keys from actions, so players can rebind controls and you can support gamepads without new logic.",
     "result": "A character that walks forward, back, left and right relative to the camera.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
     "difficulty": "Intermediate",
     "minutes": 9,
     "reward": {
@@ -40,7 +40,7 @@
         ]
       ],
       "panel": "Node list and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-node-list-and-inspector.svg",
       "notes": "",
       "verified": true
     },
@@ -61,10 +61,30 @@
         ]
       ],
       "panel": "Project and Inspector",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
       "notes": "",
       "verified": false,
-      "docs": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.11/manual/Actions.html"
+      "docs": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.11/manual/Actions.html",
+      "highlight": [
+        {
+          "label": "Project window",
+          "box": [
+            0.04,
+            60.78,
+            76.33,
+            34.12
+          ]
+        },
+        {
+          "label": "Inspector",
+          "box": [
+            76.41,
+            7.76,
+            23.48,
+            87.21
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -84,10 +104,30 @@
         ]
       ],
       "panel": "Content Browser and Blueprint Event Graph",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Event Graph",
+          "box": [
+            15.43,
+            8.76,
+            59.57,
+            87.07
+          ]
+        },
+        {
+          "label": "My Blueprint",
+          "box": [
+            0,
+            35.34,
+            15.31,
+            38.51
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -105,7 +145,7 @@
         ]
       ],
       "panel": "Project Settings and Scene dock",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-project-settings-and-scene-dock.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/tutorials/inputs/input_examples.html"
@@ -147,26 +187,79 @@
         {
           "action": "Open the project's InputSystem_Actions asset (or create one).",
           "where": "Project ▸ Assets ▸ InputSystem_Actions",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg",
+          "highlight": [
+            {
+              "label": "Project window",
+              "box": [
+                0.04,
+                60.78,
+                76.33,
+                34.12
+              ]
+            },
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Check the Player map has a Move action bound to WASD.",
           "where": "Input Actions editor ▸ Player ▸ Move",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Read Move in a script and move a CharacterController.",
           "where": "Inspector ▸ Add Component ▸ Character Controller",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
           "code": {
             "lang": "csharp",
             "text": "using UnityEngine;\nusing UnityEngine.InputSystem;\n\npublic class Walk : MonoBehaviour\n{\n    [SerializeField] float speed = 4f;\n    InputAction move;\n    CharacterController controller;\n\n    void Awake()\n    {\n        move = InputSystem.actions.FindAction(\"Move\");\n        controller = GetComponent<CharacterController>();\n    }\n\n    void Update()\n    {\n        Vector2 v = move.ReadValue<Vector2>();\n        controller.Move(new Vector3(v.x, 0, v.y) * speed * Time.deltaTime);\n    }\n}"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Press Play and use WASD.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         }
       ],
       "check": "WASD moves the character on the ground plane.",
@@ -182,35 +275,108 @@
         {
           "action": "Create IA_Move and set Value Type to Axis2D (Vector2D).",
           "where": "Content Browser ▸ Add ▸ Input ▸ Input Action",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            }
+          ]
         },
         {
           "action": "Create IMC_Default and map W/S to Y and A/D to X (use Swizzle and Negate modifiers).",
           "where": "Content Browser ▸ Add ▸ Input ▸ Input Mapping Context",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Content Browser",
+              "box": [
+                0,
+                65.52,
+                79.77,
+                30.32
+              ]
+            }
+          ]
         },
         {
           "action": "In BP_Player BeginPlay, add the mapping context.",
           "where": "Event Graph ▸ Event BeginPlay",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
           "code": {
             "lang": "blueprint",
             "text": "Event BeginPlay → Get Player Controller → Enhanced Input Local Player Subsystem → Add Mapping Context (IMC_Default)"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "Feed forward and right vectors into Add Movement Input.",
           "where": "Event Graph ▸ EnhancedInputAction IA_Move",
-          "image": "",
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
           "code": {
             "lang": "blueprint",
             "text": "IA_Move (Triggered)\n  → Add Movement Input (Get Forward Vector(Get Control Rotation Yaw), Action Value Y)\n  → Add Movement Input (Get Right Vector(Get Control Rotation Yaw), Action Value X)"
-          }
+          },
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "Press Play.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         }
       ],
       "check": "The character walks in the direction the camera faces.",

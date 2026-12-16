@@ -8,7 +8,7 @@
     "goal": "Check text size, colour contrast and subtitles, and fix one issue.",
     "why": "Accessible games reach more players and are easier for everyone to read.",
     "result": "A HUD with readable text and at least 4.5:1 contrast, plus one fix.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg",
     "difficulty": "Intermediate",
     "minutes": 13,
     "reward": {
@@ -33,7 +33,7 @@
         ]
       ],
       "panel": "Node list and Settings",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-node-list-and-settings.svg",
       "notes": "Settings ▸ Appearance in this app also has text size and a dyslexia-friendly font to compare.",
       "verified": true
     },
@@ -52,9 +52,38 @@
         ]
       ],
       "panel": "Inspector and Game view",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
       "notes": "",
-      "verified": true
+      "verified": true,
+      "highlight": [
+        {
+          "label": "Toolbar",
+          "box": [
+            0.04,
+            4.45,
+            99.92,
+            3.23
+          ]
+        },
+        {
+          "label": "Game view",
+          "box": [
+            18.83,
+            7.76,
+            57.42,
+            50.65
+          ]
+        },
+        {
+          "label": "Console",
+          "box": [
+            0.04,
+            60.78,
+            76.33,
+            34.12
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -73,9 +102,20 @@
         ]
       ],
       "panel": "Event Graph and Widget Designer",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Widget Blueprint Designer",
+          "box": [
+            0,
+            2.87,
+            100,
+            93.03
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -95,7 +135,7 @@
         ]
       ],
       "panel": "Inspector and Project Settings",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-inspector-and-project-settings.svg",
       "notes": "",
       "verified": true
     }
@@ -132,22 +172,66 @@
         {
           "action": "Raise HUD Font Size to at least 28 at 1080p.",
           "where": "Inspector ▸ TextMeshPro ▸ Font Size",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Check text/background contrast ≥ 4.5:1 with a contrast checker.",
           "where": "Your notes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Add a subtitles option.",
           "where": "Code editor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         },
         {
           "action": "Play at a small window size.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         }
       ],
       "check": "Text is readable at small sizes; contrast ≥ 4.5:1.",
@@ -163,17 +247,59 @@
         {
           "action": "Raise font sizes in widgets.",
           "where": "Widget Blueprint ▸ Details panel ▸ Font ▸ Size",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg",
+          "highlight": [
+            {
+              "label": "Widget Blueprint Designer",
+              "box": [
+                0,
+                2.87,
+                100,
+                93.03
+              ]
+            }
+          ]
         },
         {
           "action": "Preview with Set Color Deficiency Type.",
           "where": "Event Graph ▸ Right-click ▸ Set Color Deficiency Type",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "Play and check readability.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         }
       ],
       "check": "HUD is readable for colour-blind previews.",

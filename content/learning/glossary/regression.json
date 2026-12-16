@@ -8,7 +8,7 @@
     "goal": "A problem introduced after a change.",
     "why": "Regressions are bugs that come back. Catching them early stops old problems returning.",
     "result": "",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/test-runner.jpg",
     "difficulty": "Beginner",
     "minutes": 3,
     "reward": {
@@ -29,7 +29,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "",
       "verified": true
     },
@@ -44,9 +44,20 @@
         ]
       ],
       "panel": "Test Runner",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/test-runner.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Test Runner",
+          "box": [
+            3.48,
+            13.51,
+            93.05,
+            79.31
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -59,9 +70,20 @@
         ]
       ],
       "panel": "Session Frontend",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/session-frontend.jpg",
       "notes": "",
-      "verified": false
+      "verified": false,
+      "highlight": [
+        {
+          "label": "Session Frontend",
+          "box": [
+            25.39,
+            22.27,
+            48.98,
+            53.88
+          ]
+        }
+      ]
     },
     "godot": {
       "available": false,
@@ -72,7 +94,7 @@
         ]
       ],
       "panel": "Script editor",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-script-editor.svg",
       "notes": "Godot has no built-in test runner. Closest alternative: asserts or a test add-on like GUT.",
       "verified": true
     }
@@ -109,17 +131,50 @@
         {
           "action": "Write a test for the bug.",
           "where": "Code editor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         },
         {
           "action": "Run it.",
           "where": "Window ▸ General ▸ Test Runner ▸ Run All",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/test-runner.jpg",
+          "highlight": [
+            {
+              "label": "Test Runner",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         },
         {
           "action": "Keep it to catch the bug if it returns.",
           "where": "Test Runner",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/test-runner.jpg",
+          "highlight": [
+            {
+              "label": "Test Runner",
+              "box": [
+                3.48,
+                13.51,
+                93.05,
+                79.31
+              ]
+            }
+          ]
         }
       ],
       "check": "The test fails if the bug returns.",
@@ -135,17 +190,59 @@
         {
           "action": "Open Session Frontend.",
           "where": "Tools ▸ Session Frontend",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/session-frontend.jpg",
+          "highlight": [
+            {
+              "label": "Session Frontend",
+              "box": [
+                25.39,
+                22.27,
+                48.98,
+                53.88
+              ]
+            }
+          ]
         },
         {
           "action": "Run automation tests.",
           "where": "Session Frontend ▸ Automation",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/session-frontend.jpg",
+          "highlight": [
+            {
+              "label": "Session Frontend",
+              "box": [
+                25.39,
+                22.27,
+                48.98,
+                53.88
+              ]
+            }
+          ]
         },
         {
           "action": "Add a test for the bug.",
           "where": "C++ or Functional Test actor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         }
       ],
       "check": "Tests catch the regression.",

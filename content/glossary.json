@@ -4,342 +4,342 @@
     "term": "Actor",
     "definition": "An Unreal object that can be placed in a level.",
     "category": "Engines",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/unreal/r1b-pick-actor.jpg"
   },
   {
     "id": "attack",
     "term": "Attack",
     "definition": "The beginning of a sound as it reaches peak level.",
     "category": "Audio",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/audio-mixer.jpg"
   },
   {
     "id": "authority",
     "term": "Authority",
     "definition": "The participant that decides shared state.",
     "category": "Programming",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg"
   },
   {
     "id": "blueprint",
     "term": "Blueprint",
     "definition": "Unreal's visual scripting asset.",
     "category": "Engines",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/unreal/r1c-bp-crate.jpg"
   },
   {
     "id": "boolean",
     "term": "Boolean",
     "definition": "A value that is either true or false.",
     "category": "Programming",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg"
   },
   {
     "id": "build",
     "term": "Build",
     "definition": "An exported version of a game.",
     "category": "Publishing",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/build-profiles.jpg"
   },
   {
     "id": "clip",
     "term": "Clip",
     "definition": "A saved audio recording or segment.",
     "category": "Audio",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-audio-clip.jpg"
   },
   {
     "id": "collider",
     "term": "Collider",
     "definition": "A shape used for collision or overlap tests.",
     "category": "Engines",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/unity/u3b-collider-added.jpg"
   },
   {
     "id": "condition",
     "term": "Condition",
     "definition": "An expression that controls whether code runs.",
     "category": "Programming",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg"
   },
   {
     "id": "contrast",
     "term": "Contrast",
     "definition": "The difference in brightness or color between details.",
     "category": "Art",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/material-editor.jpg"
   },
   {
     "id": "core-loop",
     "term": "Core loop",
     "definition": "A sequence of player actions and outcomes that repeats.",
     "category": "Design",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/play-output-log.jpg"
   },
   {
     "id": "credits",
     "term": "Credits",
     "definition": "A record of contributors and sources.",
     "category": "Publishing",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg"
   },
   {
     "id": "difficulty-curve",
     "term": "Difficulty curve",
     "definition": "How challenge changes over the course of a game.",
     "category": "Design",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/curve-editor.jpg"
   },
   {
     "id": "ducking",
     "term": "Ducking",
     "definition": "Temporarily lowering one sound when another needs attention.",
     "category": "Audio",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/audio-mixer.jpg"
   },
   {
     "id": "feedback",
     "term": "Feedback",
     "definition": "A cue that tells the player what an action accomplished.",
     "category": "Design",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/scene-particles.jpg"
   },
   {
     "id": "frame-time",
     "term": "Frame time",
     "definition": "The elapsed time needed to produce a frame.",
     "category": "Programming",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/profiler.jpg"
   },
   {
     "id": "game-jam",
     "term": "Game jam",
     "definition": "A time-limited event for making a game.",
     "category": "Publishing",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/project-browser.jpg"
   },
   {
     "id": "game-loop",
     "term": "Game loop",
     "definition": "The cycle that reads input, updates state, and draws a frame.",
     "category": "Programming",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg"
   },
   {
     "id": "graybox",
     "term": "Graybox",
     "definition": "A test level made with temporary geometry.",
     "category": "Design",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-place-actors.jpg"
   },
   {
     "id": "keyframe",
     "term": "Keyframe",
     "definition": "A pose or value that anchors an animation.",
     "category": "Art",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/animation.jpg"
   },
   {
     "id": "landmark",
     "term": "Landmark",
     "definition": "A recognizable point that helps players orient themselves.",
     "category": "Design",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg"
   },
   {
     "id": "latency",
     "term": "Latency",
     "definition": "Delay between an action and its observable result.",
     "category": "Programming",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/session-frontend.jpg"
   },
   {
     "id": "loop",
     "term": "Loop",
     "definition": "Instructions that repeat until their condition changes.",
     "category": "Programming",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg"
   },
   {
     "id": "mechanic",
     "term": "Mechanic",
     "definition": "A rule or action that changes game state.",
     "category": "Design",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-script.jpg"
   },
   {
     "id": "method",
     "term": "Method",
     "definition": "A named block of code attached to a type or object.",
     "category": "Programming",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg"
   },
   {
     "id": "milestone",
     "term": "Milestone",
     "definition": "A scheduled checkpoint with a defined outcome.",
     "category": "Publishing",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/project-settings-player.jpg"
   },
   {
     "id": "mix",
     "term": "Mix",
     "definition": "The balance between audio sources.",
     "category": "Audio",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/audio-mixer.jpg"
   },
   {
     "id": "node",
     "term": "Node",
     "definition": "A building block in a Godot scene.",
     "category": "Engines",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg"
   },
   {
     "id": "object-pool",
     "term": "Object pool",
     "definition": "A collection of reusable instances.",
     "category": "Programming",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/scene-coin.jpg"
   },
   {
     "id": "palette",
     "term": "Palette",
     "definition": "A selected set of colors.",
     "category": "Art",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/tile-palette.jpg"
   },
   {
     "id": "particle",
     "term": "Particle",
     "definition": "A small visual element used in a larger effect.",
     "category": "Art",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/niagara.jpg"
   },
   {
     "id": "playtest",
     "term": "Playtest",
     "definition": "A session in which players try a game and share feedback.",
     "category": "Design",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/play-output-log.jpg"
   },
   {
     "id": "prefab",
     "term": "Prefab",
     "definition": "A reusable Unity object setup saved as an asset.",
     "category": "Engines",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-coin-prefab.jpg"
   },
   {
     "id": "prototype",
     "term": "Prototype",
     "definition": "A quick model used to test an idea.",
     "category": "Design",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-place-actors.jpg"
   },
   {
     "id": "raycast",
     "term": "Raycast",
     "definition": "A line test that finds what its path intersects.",
     "category": "Engines",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg"
   },
   {
     "id": "regression",
     "term": "Regression",
     "definition": "A problem introduced after a change.",
     "category": "Publishing",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/test-runner.jpg"
   },
   {
     "id": "replication",
     "term": "Replication",
     "definition": "Copying relevant state between network participants.",
     "category": "Programming",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg"
   },
   {
     "id": "rigidbody",
     "term": "Rigidbody",
     "definition": "An object whose movement is simulated by the physics engine.",
     "category": "Engines",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/unity/u4b-rigidbody-added.jpg"
   },
   {
     "id": "safe-area",
     "term": "Safe area",
     "definition": "The part of a display clear of cutouts and system gestures.",
     "category": "Design",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/device-simulator.jpg"
   },
   {
     "id": "scene",
     "term": "Scene",
     "definition": "A saved collection of objects or nodes.",
     "category": "Engines",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-ground.jpg"
   },
   {
     "id": "shader",
     "term": "Shader",
     "definition": "A program that determines rendering output.",
     "category": "Art",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/shader-graph.jpg"
   },
   {
     "id": "signal",
     "term": "Signal",
     "definition": "A Godot notification emitted when something happens.",
     "category": "Engines",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg"
   },
   {
     "id": "silhouette",
     "term": "Silhouette",
     "definition": "The outline of a shape without its internal details.",
     "category": "Art",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/play-output-log.jpg"
   },
   {
     "id": "sprite",
     "term": "Sprite",
     "definition": "A two-dimensional image used in a game.",
     "category": "Engines",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/unity/u2b-ground.jpg"
   },
   {
     "id": "texture-atlas",
     "term": "Texture atlas",
     "definition": "One image holding several smaller textures.",
     "category": "Art",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/inspector-sprite-atlas.jpg"
   },
   {
     "id": "transform",
     "term": "Transform",
     "definition": "Position, rotation, and scale of an object.",
     "category": "Engines",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/unity/u4-add-rigidbody.jpg"
   },
   {
     "id": "trigger",
     "term": "Trigger",
     "definition": "A collider that reports overlaps without physically blocking movement.",
     "category": "Engines",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-place-actors.jpg"
   },
   {
     "id": "uv-coordinates",
     "term": "UV coordinates",
     "definition": "Two-dimensional coordinates that locate a point on a texture.",
     "category": "Art",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/material-editor.jpg"
   },
   {
     "id": "variable",
     "term": "Variable",
     "definition": "A named value stored by a program.",
     "category": "Programming",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/blueprint-variable.jpg"
   }
 ]

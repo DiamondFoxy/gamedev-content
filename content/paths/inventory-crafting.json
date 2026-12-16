@@ -1,0 +1,37 @@
+{
+  "id": "inventory-crafting",
+  "title": "Inventory & Crafting",
+  "category": "Programming",
+  "description": "Store items as data, stack them in slots and craft from recipes.",
+  "pro": false,
+  "position": 22,
+  "difficulty": "Intermediate",
+  "cover": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/widget-designer.jpg",
+  "reward": true,
+  "lessons": [
+    {
+      "id": "inventory-crafting-1",
+      "path_id": "inventory-crafting",
+      "title": "Items as data",
+      "position": 0,
+      "duration": 12,
+      "pro": false
+    },
+    {
+      "id": "inventory-crafting-2",
+      "path_id": "inventory-crafting",
+      "title": "Stack items in slots",
+      "position": 1,
+      "duration": 15,
+      "pro": false
+    },
+    {
+      "id": "inventory-crafting-3",
+      "path_id": "inventory-crafting",
+      "title": "Craft from a recipe",
+      "position": 2,
+      "duration": 18,
+      "pro": false
+    }
+  ]
+}

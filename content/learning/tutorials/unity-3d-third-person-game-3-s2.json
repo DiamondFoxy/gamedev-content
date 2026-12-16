@@ -8,7 +8,7 @@
     "goal": "Test your “build a jump” result and improve one thing.",
     "why": "Testing straight after you build something shows whether it works the way you planned. Changing one value per run tells you exactly which change made it better.",
     "result": "A tested build a jump result, plus one improvement you noted.",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/play-output-log.jpg",
     "difficulty": "Intermediate",
     "minutes": 7,
     "reward": {
@@ -31,7 +31,7 @@
         ]
       ],
       "panel": "Create toolbar",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/visual-create-toolbar.svg",
       "notes": "",
       "verified": true
     },
@@ -50,10 +50,39 @@
         ]
       ],
       "panel": "Toolbar, Game view and Console",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/GameView.html"
+      "docs": "https://docs.unity3d.com/6000.0/Documentation/Manual/GameView.html",
+      "highlight": [
+        {
+          "label": "Toolbar",
+          "box": [
+            0.04,
+            4.45,
+            99.92,
+            3.23
+          ]
+        },
+        {
+          "label": "Game view",
+          "box": [
+            18.83,
+            7.76,
+            57.42,
+            50.65
+          ]
+        },
+        {
+          "label": "Console",
+          "box": [
+            0.04,
+            60.78,
+            76.33,
+            34.12
+          ]
+        }
+      ]
     },
     "unreal": {
       "available": true,
@@ -69,10 +98,30 @@
         ]
       ],
       "panel": "Level Editor toolbar and Output Log",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/play-output-log.jpg",
       "notes": "",
       "verified": true,
-      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/playing-and-simulating-in-unreal-engine?application_version=5.4"
+      "docs": "https://dev.epicgames.com/documentation/en-us/unreal-engine/playing-and-simulating-in-unreal-engine?application_version=5.4",
+      "highlight": [
+        {
+          "label": "Level Editor toolbar",
+          "box": [
+            0,
+            5.03,
+            79.77,
+            3.59
+          ]
+        },
+        {
+          "label": "Output Log",
+          "box": [
+            0.39,
+            63.22,
+            98.83,
+            32.69
+          ]
+        }
+      ]
     },
     "godot": {
       "available": true,
@@ -88,7 +137,7 @@
         ]
       ],
       "panel": "Run bar and Output panel",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/where/godot-run-bar-and-output-panel.svg",
       "notes": "",
       "verified": true,
       "docs": "https://docs.godotengine.org/en/4.3/getting_started/step_by_step/scripting_first_script.html"
@@ -142,29 +191,102 @@
         {
           "action": "Write one sentence about what you expect to see: The player jumps 1.5 m and only from the ground.",
           "where": "Your notes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/main-player.jpg",
+          "highlight": [
+            {
+              "label": "Inspector",
+              "box": [
+                76.41,
+                7.76,
+                23.48,
+                87.21
+              ]
+            }
+          ]
         },
         {
           "action": "Start a test run with Toolbar ▸ Play.",
           "where": "Toolbar ▸ Play",
-          "image": "",
-          "see": "The game runs and responds to input."
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "see": "The game runs and responds to input.",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         },
         {
           "action": "Repeat the action from the previous task and watch the result.",
           "where": "Toolbar, Game view and Console",
-          "image": "",
-          "see": "The player jumps 1.5 m and only from the ground."
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "see": "The player jumps 1.5 m and only from the ground.",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            },
+            {
+              "label": "Game view",
+              "box": [
+                18.83,
+                7.76,
+                57.42,
+                50.65
+              ]
+            },
+            {
+              "label": "Console",
+              "box": [
+                0.04,
+                60.78,
+                76.33,
+                34.12
+              ]
+            }
+          ]
         },
         {
           "action": "Stop the run and change one value you set in the previous task, in Code editor.",
           "where": "Code editor",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/code-editor.jpg",
+          "highlight": [
+            {
+              "label": "Code editor",
+              "box": [
+                0,
+                7.18,
+                82.42,
+                71.84
+              ]
+            }
+          ]
         },
         {
           "action": "Run it again and write down what changed. Keep the version that plays better.",
           "where": "Toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unity/play-game-console.jpg",
+          "highlight": [
+            {
+              "label": "Toolbar",
+              "box": [
+                0.04,
+                4.45,
+                99.92,
+                3.23
+              ]
+            }
+          ]
         }
       ],
       "check": "The player jumps 1.5 m and only from the ground.",
@@ -184,29 +306,111 @@
         {
           "action": "Write one sentence about what you expect to see: The character jumps and can't double jump.",
           "where": "Your notes",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level viewport",
+              "box": [
+                0,
+                8.91,
+                79.77,
+                56.47
+              ]
+            },
+            {
+              "label": "Outliner",
+              "box": [
+                79.88,
+                8.76,
+                20.12,
+                25.14
+              ]
+            }
+          ]
         },
         {
           "action": "Start a test run with Level Editor toolbar ▸ Play.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": "",
-          "see": "The game runs and responds to input."
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "see": "The game runs and responds to input.",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         },
         {
           "action": "Repeat the action from the previous task and watch the result.",
           "where": "Level Editor toolbar and Output Log",
-          "image": "",
-          "see": "The character jumps and can't double jump."
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/play-output-log.jpg",
+          "see": "The character jumps and can't double jump.",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            },
+            {
+              "label": "Output Log",
+              "box": [
+                0.39,
+                63.22,
+                98.83,
+                32.69
+              ]
+            }
+          ]
         },
         {
           "action": "Stop the run and change one value you set in the previous task, in Event Graph ▸ Right-click ▸ Jump.",
           "where": "Event Graph ▸ Right-click ▸ Jump",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/event-graph.jpg",
+          "highlight": [
+            {
+              "label": "Event Graph",
+              "box": [
+                15.43,
+                8.76,
+                59.57,
+                87.07
+              ]
+            },
+            {
+              "label": "My Blueprint",
+              "box": [
+                0,
+                35.34,
+                15.31,
+                38.51
+              ]
+            }
+          ]
         },
         {
           "action": "Run it again and write down what changed. Keep the version that plays better.",
           "where": "Level Editor toolbar ▸ Play",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/DiamondFoxy/gamedev-content/main/public/learning/photo/unreal/level-crate.jpg",
+          "highlight": [
+            {
+              "label": "Level Editor toolbar",
+              "box": [
+                0,
+                5.03,
+                79.77,
+                3.59
+              ]
+            }
+          ]
         }
       ],
       "check": "The character jumps and can't double jump.",
