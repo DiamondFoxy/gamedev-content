@@ -30,6 +30,7 @@ function render(settings) {
   // The external classic script loads Phaser before the runner.
   instance = new window.Phaser.Game({
     type: window.Phaser.CANVAS,
+    autoFocus: false,
     width: 600,
     height: 280,
     parent: host,
